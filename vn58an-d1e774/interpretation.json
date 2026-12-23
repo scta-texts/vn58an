@@ -1,0 +1,271 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e774.xml"
+  },
+  "vn58an-d1e774": {
+    "summary": "Is theology necessary to human beings? Henry answers that it is supremely necessary: they alone among bodily creatures are ordered to an end above their nature, the clear vision of God, and can come to it only step by step, starting from things believed before they are understood. To need such help is a sign of a higher calling, not of imperfection.",
+    "claims": [
+      "Theology is supremely necessary to human beings.",
+      "Human beings are naturally ordered to an end that they can attain only by grace.",
+      "The knowledge of faith is the necessary first stage on the way to the vision of God."
+    ],
+    "concepts": [
+      "necessity of theology",
+      "supernatural end",
+      "nature and grace",
+      "faith",
+      "vision of God"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e774-d1e110",
+        "vn58an-d1e774-d1e121",
+        "vn58an-d1e774-d1e143",
+        "vn58an-d1e774-d1e152",
+        "vn58an-d1e774-d1e159",
+        "vn58an-d1e774-d1e168",
+        "vn58an-d1e774-d1e184",
+        "vn58an-d1e774-d1e208",
+        "vn58an-d1e774-d1e342",
+        "vn58an-d1e774-d1e395",
+        "vn58an-d1e774-d1e407",
+        "vn58an-d1e774-d1e418",
+        "vn58an-d1e774-d1e430"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e110": {
+    "summary": "First objection: what exceeds a thing's nature is not necessary to it, as sight is not to a mole, and theology exceeds the power of human reason.",
+    "claims": [],
+    "concepts": [
+      "necessity of theology",
+      "natural reason",
+      "human nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e774-d1e121": {
+    "summary": "Second objection: we can reach our last end without theology, because God makes up what is lacking and does not let perish those who do what they can by human reason; Christ promised such help in the hour of need.",
+    "claims": [],
+    "concepts": [
+      "necessity of theology",
+      "doing what is in one's power",
+      "divine aid"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e774-d1e143": {
+    "summary": "Third objection: God's works are perfect, and what cannot by itself reach what it needs is not perfect. Human beings, being among God's more perfect works, must therefore be able by themselves to reach what they need, and theology is not something they can so reach.",
+    "claims": [],
+    "concepts": [
+      "necessity of theology",
+      "perfection of creatures",
+      "human nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e774-d1e152": {
+    "summary": "Fourth objection: a human being is not less perfect than other creatures, all of which can reach what they need by their natural powers.",
+    "claims": [],
+    "concepts": [
+      "necessity of theology",
+      "natural powers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e774-d1e159": {
+    "summary": "Argument to the contrary: a science without which one cannot please God and must be damned is necessary, and theology is the science of faith, without which it is impossible to please God.",
+    "claims": [],
+    "concepts": [
+      "necessity of theology",
+      "faith",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e774-d1e168": {
+    "summary": "Henry distinguishes two grounds of theology's necessity: the insufficiency of the other sciences, already treated where he showed that not everything can be known through philosophy, and our own need, which is the only point left for this question.",
+    "claims": [
+      "Theology is necessary both because of our need and because of the insufficiency of the other sciences."
+    ],
+    "concepts": [
+      "necessity of theology",
+      "insufficiency of philosophy",
+      "human need"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e774-d1e184": {
+    "summary": "Henry lays the ground: human beings alone among bodily creatures are ordered to a good beyond what their natural powers can reach, being naturally fit to be raised to it by grace. Whatever is ordered to such a perfection must be moved to it by the action of something higher that already has it, and since the recipient is weak and badly disposed, it receives that action first imperfectly and then by degrees more perfectly.",
+    "claims": [
+      "Human beings alone among bodily creatures are naturally fit to be raised by grace to a good that nature cannot attain.",
+      "What is ordered to a perfection above its nature must be moved to it by a higher agent, and gradually."
+    ],
+    "concepts": [
+      "necessity of theology",
+      "nature and grace",
+      "supernatural end",
+      "gradual perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e208": {
+    "summary": "Henry applies the principle to knowledge. Just as pupils must first believe things whose reasons they cannot yet grasp, so human beings, ordered to the clear knowledge of God, must first be steeped in an imperfect and shadowed knowledge, through things proposed for belief, and advance from it until the vision that succeeds faith. Theology teaches these things and is therefore supremely necessary. Without it we should not even have the means to think of divine things, and so could not love or strive for them, since no one loves what is wholly unknown. A quotation from Augustine runs on into the next paragraph.",
+    "claims": [
+      "Theology is supremely necessary to human beings, because they can reach the clear knowledge of God only by first believing what they cannot yet understand.",
+      "The imperfect knowledge of faith is given so that human beings may love and strive for perfect knowledge, since what is wholly unknown is not loved."
+    ],
+    "concepts": [
+      "necessity of theology",
+      "faith",
+      "vision of God",
+      "learning by belief",
+      "love and knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e184"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e342": {
+    "summary": "The quotation from Augustine is completed: those who advance in charity will be led by the inner teacher to see with the mind what they learned from outside, but 'all truth' is not reached in this life. Henry concludes that the little we now know in part should be valued highly. The philosophers did the same: against Simonides Aristotle urged human beings to draw themselves towards the immortal and divine, and held that a slight knowledge of higher substances is more desirable than all knowledge of lower ones.",
+    "claims": [
+      "Not all truth can be grasped in this life.",
+      "The small and imperfect knowledge of divine things is to be valued more than all knowledge of lower things."
+    ],
+    "concepts": [
+      "knowledge of God",
+      "inner teacher",
+      "charity",
+      "separate substances",
+      "imperfect knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e208"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e395": {
+    "summary": "Reply to the first objection: theology exceeds human nature in that it cannot be attained by purely natural powers. But human nature is ordered to attain it by grace, for, as Augustine says, the ability to have faith and charity belongs to nature, having them to the grace of the faithful.",
+    "claims": [
+      "Human nature is naturally ordered to attain this science by grace, though not by its own powers."
+    ],
+    "concepts": [
+      "nature and grace",
+      "faith",
+      "necessity of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e110",
+        "vn58an-d1e774-d1e184"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e407": {
+    "summary": "Reply to the second objection: Henry grants that a person can do what lies in them without this science, but it is necessary all the same, because it is the means by which God does his part. By the knowledge of faith God leads everyone who is disposed to it, and perseveres in it, to the perfect vision, which philosophy gained by natural powers could not attain.",
+    "claims": [
+      "Theology is the means by which God does his part in leading human beings to the vision of him.",
+      "Philosophy acquired by purely natural powers cannot lead to the perfect vision of God."
+    ],
+    "concepts": [
+      "doing what is in one's power",
+      "faith",
+      "vision of God",
+      "insufficiency of philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e418": {
+    "summary": "Reply to the third objection: a human being is God's work in two ways. As a work of nature they are perfect with respect to what perfects them in the state of nature; as a work of grace they are to be perfected by God, first by the gratuitous gifts of this life and then by those of the next.",
+    "claims": [
+      "Human beings are perfect as works of nature but still to be perfected by God as works of grace."
+    ],
+    "concepts": [
+      "nature and grace",
+      "perfection of creatures",
+      "gratuitous gifts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e774-d1e430": {
+    "summary": "Reply to the fourth objection: that human beings cannot reach their last perfection by natural powers alone comes not from imperfection but from perfection, since they are ordered to something higher than other creatures and so need higher and more help. Henry adds that theology is necessary not only for what reason cannot reach but also for what it can reach in some way, a point he puts off.",
+    "claims": [
+      "It is a mark of human perfection, not imperfection, to be ordered to an end that natural powers cannot attain.",
+      "Theology is necessary also for some truths that natural reason can in some way attain."
+    ],
+    "concepts": [
+      "supernatural end",
+      "nature and grace",
+      "natural reason",
+      "necessity of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e774-d1e152",
+        "vn58an-d1e774-d1e184"
+      ]
+    }
+  }
+}

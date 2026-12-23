@@ -1,0 +1,143 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1521.xml"
+  },
+  "vn58an-d1e1521": {
+    "summary": "Asks whether Scripture should signify divine things equally by things and by words. Henry holds that its most proper speech is by things and deeds, which carry a truer image of the supernatural, come directly from God's wisdom, and both reveal mysteries to the devout and hide them from the unworthy. Words suit the simple and what is necessary for all.",
+    "claims": [
+      "The most proper speech of Scripture is by things and deeds.",
+      "Things express the divine more truly and distinctly than words.",
+      "What is necessary for all is expressed in words."
+    ],
+    "concepts": [
+      "signification of things",
+      "signification of words",
+      "creation as writing of divine wisdom",
+      "mysteries"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1521-d1e110",
+        "vn58an-d1e1521-d1e130",
+        "vn58an-d1e1521-d1e149",
+        "vn58an-d1e1521-d1e161",
+        "vn58an-d1e1521-d1e239",
+        "vn58an-d1e1521-d1e262"
+      ]
+    }
+  },
+  "vn58an-d1e1521-d1e110": {
+    "summary": "First argument that Scripture should signify divine things more by words than by things: what has more of the character of a sign makes another thing better known, and a word is by nature a sign while a thing is something absolute.",
+    "claims": [],
+    "concepts": [
+      "signification of words",
+      "signification of things",
+      "signs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1521-d1e130": {
+    "summary": "Second argument that divine things should be signified by words alone: whatever things signify can be signified by words, and things are not understood as signs unless words explain them, as the sacrifice of an ox would not convey Christ's sacrifice without words. To signify by things is therefore superfluous.",
+    "claims": [],
+    "concepts": [
+      "signification of things",
+      "signification of words",
+      "sacrifice of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1521-d1e149": {
+    "summary": "Argument to the contrary: Augustine says that Christ's deeds are words, since they are divine works that direct the mind from visible things to God, and the work of God is a language.",
+    "claims": [],
+    "concepts": [
+      "deeds of Christ",
+      "signification of things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1521-d1e161": {
+    "summary": "Henry's determination: the most proper way of speaking for Scripture is by things and deeds, for three reasons. On the side of what is known, things contain the real properties by which they image the supernatural, while words represent them only confusedly and by institution. On the side of the author, God's wisdom causes things directly but not human words, so that the whole of creation is like a writing of divine wisdom. On the side of the knower, words disclose their meaning to everyone, while a thing can hold the mind in itself and signifies many things indeterminately, so that only the studious, helped by grace, grasp it, and mysteries stay hidden from the unworthy. Scripture still uses words alone for what is necessary to everyone, and in places mixes the two.",
+    "claims": [
+      "The most proper way of speaking in Scripture is by things and deeds.",
+      "Things represent the divine more truly than words, because they contain the properties by which they are images of it.",
+      "God's wisdom is the immediate cause of things, so that creation is a kind of writing of divine wisdom.",
+      "Scripture uses words alone for what is common and necessary to all."
+    ],
+    "concepts": [
+      "signification of things",
+      "signification of words",
+      "creation as writing of divine wisdom",
+      "mysteries",
+      "image of the supernatural"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1521-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e1521-d1e239": {
+    "summary": "Reply to the first argument: words are better signs for simple people and for simple knowledge of a thing. For the advanced, and for complete knowledge of a thing in its conditions and properties, things are better signs and lead further to the divine. For the same reason Scripture often teaches morals by the deeds of the saints, since deeds, which are particular, show better how to act.",
+    "claims": [
+      "Words signify better to the simple, but things signify better to the advanced and for complete knowledge.",
+      "Deeds show the manner of acting better than words."
+    ],
+    "concepts": [
+      "signification of things",
+      "signification of words",
+      "deeds of the saints",
+      "simple and advanced"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1521-d1e110",
+        "vn58an-d1e1521-d1e161"
+      ]
+    }
+  },
+  "vn58an-d1e1521-d1e262": {
+    "summary": "Reply to the second argument: words express more clearly for the simple and in an undifferentiated way, but for the advanced things express more distinctly what is to be known of the divine. Words can partly explain mysteries signified by things but never as fully as the things show them; as Augustine says, speech sometimes fails where understanding goes forward.",
+    "claims": [
+      "Words never explain the mysteries signified by things as perfectly as the things themselves indicate them."
+    ],
+    "concepts": [
+      "signification of things",
+      "signification of words",
+      "mysteries",
+      "limits of speech"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1521-d1e130",
+        "vn58an-d1e1521-d1e161"
+      ]
+    }
+  }
+}

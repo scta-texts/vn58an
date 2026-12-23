@@ -1,0 +1,135 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:43Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e676.xml"
+  },
+  "vn58an-d1e676": {
+    "summary": "Is theology the first of all the sciences? Henry distinguishes four kinds of priority. Theology is first in time, in origin and in dignity, but last in the order of teaching, because its objects are most hidden from us and the other sciences lead us to it.",
+    "claims": [
+      "Theology is prior to all other sciences in time, origin and dignity.",
+      "Theology is posterior to all other sciences in the order of teaching.",
+      "What is prior in nature is not always prior for us."
+    ],
+    "concepts": [
+      "priority of theology",
+      "order of the sciences",
+      "dignity of theology",
+      "order of learning",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e676-d1e110",
+        "vn58an-d1e676-d1e121",
+        "vn58an-d1e676-d1e129",
+        "vn58an-d1e676-d1e138",
+        "vn58an-d1e676-d1e221",
+        "vn58an-d1e676-d1e364"
+      ]
+    }
+  },
+  "vn58an-d1e676-d1e110": {
+    "summary": "First objection: theology is not the first of the sciences, because the others teach what is understood and theology what is believed, and according to the gloss one must understand before believing.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences",
+      "faith and understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e676-d1e121": {
+    "summary": "Second objection: the way comes before its end, and the other sciences are ways by which we must pass to theology as their end.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e676-d1e129": {
+    "summary": "Argument to the contrary: sciences are ordered as their objects are, and theology has the prior subject, God the first principle. All the others concern something after him, whether the common notion of being or some part of it in creatures.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences",
+      "subject of theology",
+      "first principle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e676-d1e138": {
+    "summary": "Henry begins his reply by distinguishing four kinds of priority: in time, in origin, in dignity and in the order of teaching. In time theology comes first, because the preaching of Christ began with the human race (Augustine), whereas philosophy arose later, first in Egypt and then in Greece. He uses the chronology of the City of God to show that no philosopher was renowned before the times of the prophets, so the philosophers have no reason to boast of the age of their wisdom.",
+    "claims": [
+      "Theology is prior in time to all other sciences, because it began with the human race.",
+      "No philosopher is recorded to have been renowned before the times of the prophets."
+    ],
+    "concepts": [
+      "priority of theology",
+      "order of the sciences",
+      "history of philosophy",
+      "antiquity of wisdom",
+      "prophets"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e676-d1e221": {
+    "summary": "Henry treats the three remaining kinds of priority. In origin theology is first, since all the others arise from it and are led back to it. In dignity it is first on six counts: certainty of truth, greatness of authority, nobility of subject, usefulness of its end, richness of speech and completeness; Scripture has the highest authority and nowhere contains falsehood, and in the same words it feeds the simple and exercises the wise. In the order of teaching, however, theology comes last, because it concerns what is most hidden from us and the other sciences lead us towards it, just as metaphysics is learned last among the philosophical sciences.",
+    "claims": [
+      "Theology is first in origin and in dignity among all the sciences.",
+      "In the order of teaching theology comes after all the other sciences, because it concerns what is most hidden from us.",
+      "The dignity of theology rests on its certainty, authority, subject, end, manner of speech and completeness."
+    ],
+    "concepts": [
+      "priority of theology",
+      "dignity of theology",
+      "authority of Scripture",
+      "order of learning",
+      "metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e676-d1e138"
+      ]
+    }
+  },
+  "vn58an-d1e676-d1e364": {
+    "summary": "Brief conclusion: the distinctions just made answer the arguments of both sides.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e676-d1e138",
+        "vn58an-d1e676-d1e221"
+      ]
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1479.xml"
+  },
+  "vn58an-d1e1479": {
+    "summary": "Asks whether God or something else is the subject of theology. Henry holds that God, taken simply and absolutely, is its subject, because the science intends knowledge of him first and considers everything else only by relation to him. Restoration, the whole Christ, and things and signs belong to its matter; metaphysics, by contrast, begins from creatures and has being, not God, as its subject.",
+    "claims": [
+      "God, taken simply and absolutely, is the subject of theology.",
+      "Everything else belongs to theology only by relation to God.",
+      "God is both subject and end of theology, as imperfectly and as perfectly known.",
+      "God is not the subject of metaphysics, in which his existence is sought."
+    ],
+    "concepts": [
+      "subject of theology",
+      "attribution",
+      "matter of theology",
+      "subject of metaphysics",
+      "end of theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1479-d1e110",
+        "vn58an-d1e1479-d1e126",
+        "vn58an-d1e1479-d1e134",
+        "vn58an-d1e1479-d1e145",
+        "vn58an-d1e1479-d1e159",
+        "vn58an-d1e1479-d1e164",
+        "vn58an-d1e1479-d1e172",
+        "vn58an-d1e1479-d1e183",
+        "vn58an-d1e1479-d1e196",
+        "vn58an-d1e1479-d1e203",
+        "vn58an-d1e1479-d1e210",
+        "vn58an-d1e1479-d1e217",
+        "vn58an-d1e1479-d1e237",
+        "vn58an-d1e1479-d1e332",
+        "vn58an-d1e1479-d1e385",
+        "vn58an-d1e1479-d1e398",
+        "vn58an-d1e1479-d1e461",
+        "vn58an-d1e1479-d1e509",
+        "vn58an-d1e1479-d1e585",
+        "vn58an-d1e1479-d1e611",
+        "vn58an-d1e1479-d1e629",
+        "vn58an-d1e1479-d1e653",
+        "vn58an-d1e1479-d1e690",
+        "vn58an-d1e1479-d1e707"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e110": {
+    "summary": "First argument that God is not the subject of this science: knowledge of the subject is presupposed in a science, but knowledge of God is sought in this one as its end, since eternal life consists in it.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "end of theology",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e126": {
+    "summary": "Second argument: the subject is a kind of matter, and matter does not coincide with the other causes; but God is the end of this science, so he cannot be its subject.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "end of theology",
+      "coincidence of causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e134": {
+    "summary": "Third argument, by comparison with first philosophy: that too is called divine science and seeks knowledge of God, by natural reason, yet Avicenna proves that God cannot be its subject; so it seems he cannot be the subject here.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "first philosophy",
+      "subject of metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e145": {
+    "summary": "Fourth argument: the subject of a science must have principles, parts and attributes that the science considers, according to the Posterior Analytics; God has none.",
+    "claims": [],
+    "concepts": [
+      "subject of a science",
+      "principles, parts and attributes",
+      "divine simplicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e159": {
+    "summary": "Fifth argument: a science must presuppose what its subject is, but of God, Damascene says, it is impossible to say what he is.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "quiddity of God",
+      "foreknowledge of the subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e164": {
+    "summary": "Sixth argument: Boethius says that a simple form cannot be a subject, and God is a simple form.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "simple form",
+      "divine simplicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e172": {
+    "summary": "Seventh argument: a science does not go beyond its subject, as sight does not go beyond colour; but this science considers much besides God, notably creatures and human acts.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "object of a power",
+      "creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e183": {
+    "summary": "Eighth argument, from Hugh: the matter of divine science is the works of restoration, as the works of the first creation are the matter, and hence the subject, of the other sciences.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "work of restoration",
+      "work of creation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e196": {
+    "summary": "Ninth argument, from Cassiodorus: the matter of Scripture is the whole Christ, head and members; and matter that contains everything in a science must be its subject.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "whole Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e203": {
+    "summary": "Tenth argument, from Augustine: the Old and New Law contain things and signs, and what a science contains must be its subject.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "things and signs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e196"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e210": {
+    "summary": "Eleventh argument: the common notion that contains everything a science treats is its subject, and in this science that is divine being. Since each of the subjects proposed in these last arguments is other than God, God cannot be the proper subject.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "divine being",
+      "common subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e183",
+        "vn58an-d1e1479-d1e196",
+        "vn58an-d1e1479-d1e203"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e217": {
+    "summary": "Argument to the contrary: sciences are distinguished by their subjects, and Boethius distinguishes theology from physics and mathematics because it concerns what is without motion, abstract and separable, as God is. So God is its subject, as abstract forms are of mathematics and mobile bodies of physics.",
+    "claims": [],
+    "concepts": [
+      "subject of theology",
+      "division of the sciences",
+      "separation from matter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1479-d1e237": {
+    "summary": "Henry's determination. A science may treat things of quite different natures if all are attributed to one thing it principally considers, as medicine treats everything related to health. Metaphysics considers each thing as a being, so its subject is being as such and not substance; but this science intends the knowledge of God principally and considers everything else on his account, so nothing but God can be its subject. The subject of a science is also to the intellect what the proper object is to a sense: as sight is moved by colour and by other things only as coloured, so here the mind is moved by God first and by other things only as they are from him, lead to him, please him or bear his likeness. Two signs confirm this: the first articles of faith, the principles of this science, are about God, and its name means discourse about God.",
+    "claims": [
+      "God is the subject of this science per se.",
+      "Whatever else this science considers falls under it only through some relation to God.",
+      "The subject of a science is what first and per se moves the intellect to its act of knowing, as the proper object moves a sense.",
+      "The subject of metaphysics is being as being, neither substance nor God."
+    ],
+    "concepts": [
+      "subject of theology",
+      "attribution",
+      "object of a power",
+      "articles of faith",
+      "subject of metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e217"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e332": {
+    "summary": "Reply to the first argument: the same thing can be subject and end in different respects. God is the subject as presupposed in a most imperfect knowledge and the end as known perfectly, just as in any science the internal end is perfect knowledge of its subject. From this Henry argues against those who say that God is the subject only under a special aspect, as the principle of our restoration and the end of our glorification: the science would then have to presuppose these aspects and could not teach them for belief. God taken simply and absolutely is the subject, even if his work of restoration is chiefly treated, just as metaphysics is about being as such although it treats substance more.",
+    "claims": [
+      "God is the subject of theology as imperfectly known and its end as perfectly known.",
+      "God is the subject of theology taken simply and absolutely, not only as restorer and glorifier."
+    ],
+    "concepts": [
+      "subject of theology",
+      "end of theology",
+      "God taken absolutely",
+      "restoration and glorification",
+      "subject of metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e110",
+        "vn58an-d1e1479-d1e237"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e385": {
+    "summary": "Rejects a first answer to the second argument, which some would give: that end and matter coincide in different respects. This is not enough, since other causes too coincide only in different respects, as form is also the end of the agent, and matter would then not be the exception Aristotle makes it. The reply runs on into the next paragraph.",
+    "claims": [
+      "That end and subject coincide in different respects does not explain why Aristotle excepts matter from coinciding with the other causes."
+    ],
+    "concepts": [
+      "coincidence of causes",
+      "matter",
+      "end of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e126",
+        "vn58an-d1e1479-d1e332"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e398": {
+    "summary": "Henry's own reply to the second argument, distinguishing two kinds of matter. The matter out of which something is made, like the weaver's wool, belongs to making; it is part of the product and cannot coincide with the end, and this is what Aristotle means. The matter about which an activity is exercised, like the harp string for the musician, belongs to doing, and the subject of a science is matter in this sense. Such a subject must coincide with the end, since everything in the science is inquired into so as to know it. God is thus both object and end of faith, and both subject and end of the science of faith.",
+    "claims": [
+      "The subject of a science is the matter about which it works, not matter out of which something is made.",
+      "The subject of a science necessarily coincides with its end.",
+      "God is both subject and end of this science, since all of it is ordered to perfect knowledge of him."
+    ],
+    "concepts": [
+      "subject of theology",
+      "matter about which",
+      "making and doing",
+      "end of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e126",
+        "vn58an-d1e1479-d1e385"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e461": {
+    "summary": "Reply to the third argument: the order of consideration differs. This science begins from God, since its first principles, the articles of faith, are about him, and considers creatures afterwards. Philosophical sciences begin from sensible creatures, better known to us, and reach God last, which is why metaphysics is learned last. A subject must be what is first known in a science; God is first known here and last known there. Avicenna is therefore right that God is not the subject of metaphysics but one of the things sought in it, since that God exists is not self-evident there.",
+    "claims": [
+      "In theology God is known first and creatures afterwards; in the philosophical sciences creatures come first and God last.",
+      "God can be the subject of theology but not of any philosophical science.",
+      "In metaphysics the existence of God is sought, not presupposed."
+    ],
+    "concepts": [
+      "subject of theology",
+      "order of knowledge",
+      "subject of metaphysics",
+      "existence of God",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e134",
+        "vn58an-d1e1479-d1e237"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e509": {
+    "summary": "Reply to the fourth argument: only some sciences consider principles of their subject. Those about a composite, particular being do; one about being simply, or about the first principle of all being, does not, since such a subject has no principles. Likewise a subject need have only quasi-parts and quasi-attributes: in this science the Father, the Son and the Holy Spirit are like parts insofar as they are considered distinctly, and wisdom, goodness and the other divine attributes are like accidents, not really but because they lie outside the first notion of the subject. Real attributes may be considered of the things that belong only to its matter, such as the resurrection of human bodies.",
+    "claims": [
+      "A science whose subject is being simply or the first principle has no principles of its subject to consider.",
+      "The divine persons are like parts of the subject of theology and the divine attributes like its accidents, without being so in reality."
+    ],
+    "concepts": [
+      "principles, parts and attributes",
+      "subject of a science",
+      "divine persons",
+      "divine attributes",
+      "subject of metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e585": {
+    "summary": "Reply to the fifth argument: what must be presupposed of the subject is only what its name means, not its quiddity, which is sought. Of God this can be had: the name means something than which nothing greater can be thought, as Anselm says, or, with Augustine, a most excellent immortal nature.",
+    "claims": [
+      "A science need presuppose only what the name of its subject means, not its quiddity.",
+      "The name 'God' is understood as that than which nothing greater can be thought."
+    ],
+    "concepts": [
+      "foreknowledge of the subject",
+      "nominal definition",
+      "name of God",
+      "quiddity of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e159"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e611": {
+    "summary": "Reply to the sixth argument: Boethius denies that a simple form can be a subject of real accidents; as a subject of consideration and knowledge form is most suitable, since nothing is known except through form. Whether created form without matter can underlie accidents is deferred.",
+    "claims": [
+      "A simple form cannot be the subject of accidents, but it can be the subject of a science."
+    ],
+    "concepts": [
+      "simple form",
+      "subject of accidents",
+      "subject of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e164"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e629": {
+    "summary": "Reply to the seventh argument, distinguishing two ways of exceeding a subject. Every science goes beyond the nature and essence of its subject, since it considers whatever is related to the subject and leads to knowing it; none goes beyond what has some relation to it. What this science considers of creatures belongs to its matter in this way.",
+    "claims": [
+      "A science considers not only the essence of its subject but everything that has some relation to it.",
+      "What theology considers of creatures belongs to it as matter related to God."
+    ],
+    "concepts": [
+      "subject of theology",
+      "attribution",
+      "matter of theology",
+      "creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e172"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e653": {
+    "summary": "Reply to the eighth and ninth arguments. Henry first rejects a solution by others that theology has three subjects: God by essence, Christ as God's power, and restoration as his operation. One science cannot have several formal subjects, and the Dionysian triad used for this concerns the efficient cause. His own answer is that Hugh and Cassiodorus name the matter of this science, which is wider than its subject: the work of restoration, or the whole Christ, is its principal matter, and creation too belongs to it, since the fall and repair of human beings could not be shown without it.",
+    "claims": [
+      "One science cannot have several formal subjects.",
+      "The work of restoration and the whole Christ are the principal matter of theology, not its subject.",
+      "The work of creation also belongs to the matter of theology through its relation to God."
+    ],
+    "concepts": [
+      "subject of theology",
+      "matter of theology",
+      "work of restoration",
+      "whole Christ",
+      "work of creation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e183",
+        "vn58an-d1e1479-d1e196"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e690": {
+    "summary": "Reply to the tenth argument: Augustine speaks of matter broadly, including the subject and all that is attributed to it. The things to be enjoyed, God and the three persons, belong to the subject; the things to be used and the sacramental signs belong to the matter.",
+    "claims": [
+      "Augustine's things and signs name the whole matter of theology, of which only the things to be enjoyed belong to its subject."
+    ],
+    "concepts": [
+      "things and signs",
+      "enjoyment and use",
+      "matter of theology",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e203"
+      ]
+    }
+  },
+  "vn58an-d1e1479-d1e707": {
+    "summary": "Reply to the last argument: a common notion is the subject only where a science considers all its contents under that common notion, as metaphysics considers everything as being. Where a science considers one determinate thing for itself, in its proper nature, and everything else by relation to it, as this science considers God, that one thing alone is the subject.",
+    "claims": [
+      "A common notion is the subject of a science only if the science considers all its contents under that common notion.",
+      "Since theology considers God in his proper nature and everything else by relation to him, God alone is its subject."
+    ],
+    "concepts": [
+      "common subject",
+      "divine being",
+      "subject of theology",
+      "subject of metaphysics",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1479-d1e210",
+        "vn58an-d1e1479-d1e237"
+      ]
+    }
+  }
+}

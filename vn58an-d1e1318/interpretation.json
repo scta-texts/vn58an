@@ -1,0 +1,222 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1318.xml"
+  },
+  "vn58an-d1e1318": {
+    "summary": "Asks how many senses Scripture has, against authorities who seem to count two, three, five or more. Henry holds that there are exactly four: a historical sense, given by words, and three mystical senses founded on it and given by the deeds narrated, corresponding to what is to be believed, loved and hoped for. Figures of speech and parables belong to the historical sense.",
+    "claims": [
+      "There are exactly four senses of Scripture.",
+      "The mystical senses are founded on the historical sense and answer to faith, charity and hope.",
+      "Metaphor, parable and other figures belong to the historical sense."
+    ],
+    "concepts": [
+      "four senses",
+      "historical sense",
+      "mystical sense",
+      "signification of things",
+      "faith, hope and charity"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1318-d1e110",
+        "vn58an-d1e1318-d1e119",
+        "vn58an-d1e1318-d1e131",
+        "vn58an-d1e1318-d1e142",
+        "vn58an-d1e1318-d1e159",
+        "vn58an-d1e1318-d1e166",
+        "vn58an-d1e1318-d1e323",
+        "vn58an-d1e1318-d1e362",
+        "vn58an-d1e1318-d1e383",
+        "vn58an-d1e1318-d1e451"
+      ]
+    }
+  },
+  "vn58an-d1e1318-d1e110": {
+    "summary": "Argument that Scripture has only two senses: Dionysius speaks of a twofold mode of holy manifestation, and divine things are manifested through the expositions of this science.",
+    "claims": [],
+    "concepts": [
+      "number of senses",
+      "manifestation of the divine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1318-d1e119": {
+    "summary": "Argument that there are only three senses: Hugh counts history, allegory and tropology.",
+    "claims": [],
+    "concepts": [
+      "number of senses",
+      "history",
+      "allegory",
+      "tropology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1318-d1e131": {
+    "summary": "Argument that there are four senses: Bede names history, allegory, tropology and anagogy as the four rules, or wheels, on which divine Scripture turns.",
+    "claims": [],
+    "concepts": [
+      "number of senses",
+      "history",
+      "allegory",
+      "tropology",
+      "anagogy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1318-d1e142": {
+    "summary": "Argument that there are five senses: Augustine, in On the Usefulness of Believing, lists history, etymology, analogy and allegory, and so names one besides the four already mentioned.",
+    "claims": [],
+    "concepts": [
+      "number of senses",
+      "etymology",
+      "analogy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1318-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e1318-d1e159": {
+    "summary": "Argument that there are many more senses: Scripture is also expounded parabolically, ironically and in other ways, according to the different figures of speech.",
+    "claims": [],
+    "concepts": [
+      "number of senses",
+      "parable",
+      "irony",
+      "figures of speech"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1318-d1e166": {
+    "summary": "Henry's determination: there are exactly four senses. Everything in Scripture is directed, by the rule of faith, to things to be believed, loved and hoped for, but this science teaches them less by describing them directly than through the deeds it narrates, since it speaks by things as well as by words. So a historical or literal exposition is needed first, to know the deeds, and a mystical one founded on it, to know what the deeds signify. The mystical exposition is threefold: allegorical for what is to be believed, tropological for what is to be loved, anagogical for what is to be hoped for. Each is appropriated to a divine person, the allegorical to the Son, the tropological to the Holy Spirit and the anagogical to the Father, so that three senses founded on one letter mirror the Trinity in one essence.",
+    "claims": [
+      "There are exactly four senses of Scripture: historical, allegorical, tropological and anagogical.",
+      "This science signifies through things and deeds as well as through words.",
+      "The mystical senses correspond to what is to be believed, loved and hoped for, and must be founded on the historical sense.",
+      "The three mystical senses are appropriated to the Son, the Holy Spirit and the Father respectively."
+    ],
+    "concepts": [
+      "four senses",
+      "faith, hope and charity",
+      "signification of things",
+      "rule of faith",
+      "appropriation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1318-d1e110",
+        "vn58an-d1e1318-d1e119",
+        "vn58an-d1e1318-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e1318-d1e323": {
+    "summary": "Reply to the argument from Dionysius: his two modes concern how Scripture describes divine things, not how it is interpreted. The fitting mode uses creaturely perfections that belong first to God, such as goodness; the unfitting one uses things, such as eyes and arms, that can be said of him only by transfer. Both belong to the historical sense, since every metaphor and parable does.",
+    "claims": [
+      "Dionysius's two modes are modes of describing the divine, not distinct senses of Scripture.",
+      "Metaphor and parable belong to the historical sense."
+    ],
+    "concepts": [
+      "manifestation of the divine",
+      "fitting and unfitting likenesses",
+      "metaphor",
+      "historical sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1318-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1318-d1e362": {
+    "summary": "Reply to the argument from Hugh: he lists only the expositions that concern the matter of Scripture as he understands it, the work of restoration carried out in the Church militant. The anagogical sense concerns the Church triumphant, and so he leaves it out, as Strabo does.",
+    "claims": [
+      "Hugh omits the anagogical sense because he confines the matter of Scripture to the work of restoration in the Church militant."
+    ],
+    "concepts": [
+      "number of senses",
+      "anagogy",
+      "work of restoration",
+      "Church militant and triumphant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1318-d1e119"
+      ]
+    }
+  },
+  "vn58an-d1e1318-d1e383": {
+    "summary": "Reply to the argument from Augustine's etymology: Augustine is not distinguishing senses of Scripture but four ways in which the New Testament takes up the Old. It does so by history, reporting what was written or done; by etymology, giving the cause; by analogy, showing that the testaments agree (the print has 'anagogy' here); and by allegory, showing that some things are not to be taken by the letter. Examples from Christ's own words follow, and allegory is here used broadly for all three mystical senses.",
+    "claims": [
+      "Augustine's fourfold list concerns the ways the New Testament uses the Old, not the senses of Scripture.",
+      "Augustine uses allegory there in a broad sense that covers all three mystical senses."
+    ],
+    "concepts": [
+      "use of the Old Testament",
+      "etymology",
+      "analogy",
+      "allegory",
+      "agreement of the testaments"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1318-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e1318-d1e451": {
+    "summary": "Reply to the last argument: parabolic, ironic and metaphorical expositions all reduce to the historical, because historical truth is sometimes expressed in proper and sometimes in figurative speech. The Gospel parables and the fable of the trees choosing a king belong to the historical sense.",
+    "claims": [
+      "All exposition of figures of speech reduces to the historical sense."
+    ],
+    "concepts": [
+      "historical sense",
+      "figures of speech",
+      "parable",
+      "metaphor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1318-d1e159"
+      ]
+    }
+  }
+}

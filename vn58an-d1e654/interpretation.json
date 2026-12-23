@@ -1,0 +1,260 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:38:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e654.xml"
+  },
+  "vn58an-d1e654": {
+    "summary": "Is theology subalternated to another science? Henry denies it for every human science and also, against some contemporaries, for the science of God, the angels or the blessed. That science knows theology's principles more clearly, but not through a reason why, which subalternation requires; it is therefore preeminent over theology and its rule, but not its subalternating science. Falling under the subject of metaphysics or taking material from other sciences does not make theology subalternate either.",
+    "claims": [
+      "Theology is subalternated to no science, human or divine.",
+      "The science of God and the blessed is preeminent over theology and its rule, but does not subalternate it, because it does not know theology's principles through a reason why.",
+      "Taking something from another science for one's own use is not subalternation."
+    ],
+    "concepts": [
+      "subalternation",
+      "knowledge of the blessed",
+      "principles of theology",
+      "metaphysics",
+      "use of the sciences in theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e654-d1e110",
+        "vn58an-d1e654-d1e133",
+        "vn58an-d1e654-d1e145",
+        "vn58an-d1e654-d1e158",
+        "vn58an-d1e654-d1e167",
+        "vn58an-d1e654-d1e176",
+        "vn58an-d1e654-d1e196",
+        "vn58an-d1e654-d1e205",
+        "vn58an-d1e654-d1e226",
+        "vn58an-d1e654-d1e286",
+        "vn58an-d1e654-d1e312",
+        "vn58an-d1e654-d1e371"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e110": {
+    "summary": "First objection: a science with unknown principles, of which it says only that they are so, needs a higher science that makes known why they are so; otherwise it would proceed from the unknown and not be a science. Theology therefore seems to be subalternated to such a science.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "principles of theology",
+      "knowledge that and knowledge why"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e654-d1e133": {
+    "summary": "Second objection: theology is subalternated to metaphysics, because its subject, God, falls under the subject of metaphysics, being as such, and science follows subject.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "metaphysics",
+      "subject of theology",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e654-d1e145": {
+    "summary": "Third objection: theology is subalternated to every other science, because it takes over for its own use things proper to all of them and assumes these from the sciences that prove them.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "use of the sciences in theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e654-d1e158": {
+    "summary": "First argument to the contrary: a science that is higher and worthier than all the others, and is served by them, cannot be subalternated, because a subalternated science is lower and regulated by the higher one. The wording is garbled in the middle.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "preeminence of theology",
+      "subservient sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e654-d1e167": {
+    "summary": "Second argument to the contrary: a subalternating science says why where the subalternated says that, but no other science can say why of the articles of faith, which are above natural reason.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "articles of faith",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e654-d1e176": {
+    "summary": "Henry answers first about the human, philosophical sciences: theology is subalternated to none of them, since it subalternates them all and is preeminent over them. Going through the modes, he excludes the first two, because no philosophical science can know the cause of what belongs to faith.",
+    "claims": [
+      "Theology is not subalternated to any human philosophical science.",
+      "No philosophical science can give the reason why of what belongs to faith, because it exceeds natural reason."
+    ],
+    "concepts": [
+      "subalternation",
+      "philosophy and theology",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e196": {
+    "summary": "A further reason excludes the second mode in particular: there an operative science is placed under a cognitive one, whereas theology is wisdom in the highest degree and wholly speculative.",
+    "claims": [
+      "Theology is wholly speculative and wisdom in the highest degree."
+    ],
+    "concepts": [
+      "subalternation",
+      "theology as wisdom",
+      "speculative science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e176"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e205": {
+    "summary": "The third and fourth modes are excluded too, because theology's subject admits no determination and its principles are proved in no other science. Henry then reports the opinion of some that theology is subalternated to a superhuman science, that of God or the angels, on the ground that the principles of any science must be self-evident at least in some science. The report of their reasoning continues in the next paragraph.",
+    "claims": [
+      "Theology is not subalternated in the third or fourth mode, because its subject cannot be determined and its principles are not proved in another science."
+    ],
+    "concepts": [
+      "subalternation",
+      "knowledge of the blessed",
+      "self-evident principles",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e176"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e226": {
+    "summary": "Henry finishes the opponents' argument (principles must be known at least to the more learned, so theology's must be self-evident in the science of God or the angels) and rejects it as coming from simplicity and ignorance of the nature of subalternation. Subalternation requires that the higher science know why. The principles of theology concern what is absolutely first and have no reason why in any science, least of all in the knowledge of God and the blessed, which does not proceed by a middle term. Clearer knowledge makes that science preeminent over theology and its rule, but does not subalternate theology to it.",
+    "claims": [
+      "Theology is subalternated to no science, neither human nor divine, though divine science is preeminent over it.",
+      "The principles of theology cannot be known through a reason why in any science, because they concern what is absolutely first.",
+      "Being known or unknown does not distinguish a subalternating from a subalternated science; knowing why and knowing that does."
+    ],
+    "concepts": [
+      "subalternation",
+      "knowledge of the blessed",
+      "divine knowledge",
+      "principles of theology",
+      "discursive knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e205",
+        "vn58an-d1e654-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e286": {
+    "summary": "Reply to the first objection: theology's principles are unknown in it, but the science where they are known grasps them by simple apprehension without discourse, not through a reason why. If someone wishes to call it subalternation when one science has clear knowledge of principles which another receives on its authority obscurely and by faith, then theology is subalternated to the science of God or the blessed. Henry leaves that as a quarrel about words and doubts that it fits Aristotle's account.",
+    "claims": [
+      "The principles of theology are known in the science of God and the blessed by simple apprehension, without discourse.",
+      "To call theology subalternated to the science of the blessed is a matter of words, not of the thing, once the relation is understood."
+    ],
+    "concepts": [
+      "subalternation",
+      "knowledge of the blessed",
+      "faith",
+      "simple apprehension",
+      "principles of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e110",
+        "vn58an-d1e654-d1e226"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e312": {
+    "summary": "Reply to the second objection: God is part of the subject of metaphysics as knowable by purely natural powers, but not as knowable by faith and supernatural understanding, which is how he is theology's subject. Besides, a subject's falling under another does not make a science subalternate: metaphysics subalternates none of the particular sciences, although their subjects fall under its own, since it does not prove their proper principles. Henry adds that serving is altogether different from being subalternated: in the one the lower science prepares something for the higher, in the other the lower begs something from the higher.",
+    "claims": [
+      "God as knowable by faith and supernatural understanding does not fall under the subject of metaphysics.",
+      "Metaphysics is universal over the particular sciences but subalternates none of them.",
+      "It is foolish to count the service of one science to another as a mode of subalternation."
+    ],
+    "concepts": [
+      "subalternation",
+      "subject of metaphysics",
+      "subject of theology",
+      "subservient sciences",
+      "universal science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e654-d1e371": {
+    "summary": "Reply to the third objection: taking something from another science makes for subalternation only under three conditions. What is taken must govern the whole science as a principle, it must be borrowed out of need and not used by right of command, and the subject of the lending science must be a principal object of the borrower. Medicine fails the first in relation to geometry, theology the second in relation to all sciences, geometry the third in relation to arithmetic. Theology has higher principles of its own and uses the others, as military science uses the instruments made by lesser arts, to clarify what is remote from us and to direct them to their last end.",
+    "claims": [
+      "A science is subalternated to one from which it takes something only if what it takes governs the whole science, is borrowed out of need, and concerns the lender's subject as its own principal object.",
+      "Theology takes from other sciences not by begging but by commanding, for its own use.",
+      "Theology orders what belongs to the other sciences to their ultimate end, which they cannot do themselves."
+    ],
+    "concepts": [
+      "subalternation",
+      "use of the sciences in theology",
+      "conditions of subalternation",
+      "ultimate end",
+      "preeminence of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e654-d1e145"
+      ]
+    }
+  }
+}

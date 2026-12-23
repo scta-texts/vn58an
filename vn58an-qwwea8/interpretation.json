@@ -1,0 +1,46 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea8.xml"
+  },
+  "vn58an-qwwea8": {
+    "summary": "The preamble moves from theology in itself and in comparison with other sciences to its four causes, and announces the six questions of article 8 on its final cause.",
+    "claims": [
+      "The final cause comes first in the study of theology's causes, because the end moves the efficient cause."
+    ],
+    "concepts": [
+      "causes of theology",
+      "final cause",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea8-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwea8-d1e107": {
+    "summary": "Printed title and plan of article 8, on the final cause of theology. Since we know a thing only by knowing its cause, theology is now to be considered in its four causes, starting from the end, which moves the efficient cause to bring a form into matter. Because the end is the source of a science's usefulness, kind and necessity and of the occasion for writing it down, six questions are asked: whether theology is useful, necessary, theoretical or practical, to be written, to be written all at once, and completely written in the two testaments.",
+    "claims": [
+      "The end is the source of a science's usefulness and necessity and of the division into theoretical and practical."
+    ],
+    "concepts": [
+      "causes of theology",
+      "final cause",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

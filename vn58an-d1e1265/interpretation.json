@@ -1,0 +1,256 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1265.xml"
+  },
+  "vn58an-d1e1265": {
+    "summary": "Asks whether the Old Testament should be expounded, given that its ceremonies may no longer be observed. Against the Manichaeans Henry holds that it was given as prophecy as well as a burden of observance: it must be expounded, chiefly in its mystical sense, because it confirms faith in the New Testament and is still to be observed spiritually.",
+    "claims": [
+      "The Old Testament must be expounded, because it foretells the New and confirms faith in it.",
+      "The Old Testament is no longer to be observed literally but is still to be observed spiritually.",
+      "Its exposition should aim chiefly at the mystical sense."
+    ],
+    "concepts": [
+      "Old Testament",
+      "prophecy",
+      "confirmation of faith",
+      "mystical exposition",
+      "ceremonial observance"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1265-d1e110",
+        "vn58an-d1e1265-d1e131",
+        "vn58an-d1e1265-d1e143",
+        "vn58an-d1e1265-d1e150",
+        "vn58an-d1e1265-d1e157",
+        "vn58an-d1e1265-d1e169",
+        "vn58an-d1e1265-d1e198",
+        "vn58an-d1e1265-d1e284",
+        "vn58an-d1e1265-d1e334",
+        "vn58an-d1e1265-d1e394",
+        "vn58an-d1e1265-d1e405",
+        "vn58an-d1e1265-d1e412"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e110": {
+    "summary": "First argument against expounding the Old Testament: in practical matters knowledge is pointless if action does not follow, but much of the Old Testament commands works, such as circumcision and the sabbath, that may not be observed together with the Gospel. It is therefore useless to know it or expound it.",
+    "claims": [],
+    "concepts": [
+      "Old Testament",
+      "ceremonial observance",
+      "practical knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1265-d1e131": {
+    "summary": "Second argument: the Old Testament causes error and departure from the faith of the Gospel, since it commands what the Gospel dissuades, as the case of circumcision shows.",
+    "claims": [],
+    "concepts": [
+      "Old Testament",
+      "circumcision",
+      "error in faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1265-d1e143": {
+    "summary": "Third argument: Leviticus says the old will be thrown out when the new arrives, and the Gloss takes the old to be the law and the prophets, cast out as deadly; deadly things should be neither read nor expounded.",
+    "claims": [],
+    "concepts": [
+      "Old Testament",
+      "law and Gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1265-d1e150": {
+    "summary": "Fourth argument: Chrysostom takes the opened heavens at Christ's baptism to mean that the old Scriptures were torn and made useless, and no one should labour to expound what is useless.",
+    "claims": [],
+    "concepts": [
+      "Old Testament",
+      "law and Gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1265-d1e157": {
+    "summary": "Argument to the contrary: 2 Peter urges attention to the prophetic word so as to have the light of knowledge, and the whole Old Testament is prophetic speech announcing the New; so it must be attended to, which is done by expounding it.",
+    "claims": [],
+    "concepts": [
+      "Old Testament",
+      "prophecy",
+      "New Testament"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1265-d1e169": {
+    "summary": "Sets out the Manichaean error that the Old Testament should be rejected and left unread, both because it came from the prince of darkness and because it cannot be observed along with the Gospel. The first reason was refuted earlier. Against the second Henry says that they missed the force of the Old Testament: it was given to carnal people as a burden of observance but to spiritual people as prophecy of the freedom found in the New. Had it been only a burden, it should indeed have been discarded.",
+    "claims": [
+      "The Manichaeans erred in rejecting the Old Testament.",
+      "The Old Testament was given to the carnal as a burden of observance and to the spiritual as prophecy."
+    ],
+    "concepts": [
+      "Manichaeans",
+      "Old Testament",
+      "ceremonial observance",
+      "prophecy",
+      "freedom of the spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e198": {
+    "summary": "Henry's determination: because the Old Testament is prophecy of the New, it must be expounded so that the New may be believed more firmly and be seen to have been foretold. Fulfilled prediction produces undoubting faith. For the same reason, he argues with Augustine, the Jews were dispersed throughout the world without giving up their law: their books, which Christians could not have forged, are testimony to pagans that Christ was foretold.",
+    "claims": [
+      "The Old Testament must be expounded so that greater faith may be given to the New and the New be recognized as foretold in it.",
+      "What was predicted and is afterwards found to have happened produces undoubting faith.",
+      "The Jews' custody of the books of the law throughout the world serves as testimony to the Gospel."
+    ],
+    "concepts": [
+      "Old Testament",
+      "prophecy",
+      "confirmation of faith",
+      "testimony of the Jews",
+      "New Testament"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e157",
+        "vn58an-d1e1265-d1e169"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e284": {
+    "summary": "First reply to the first argument: the objection would hold if the Old Testament were read only to be observed, as moral philosophy is studied to make us good. But it is also read to recognize what it foretold; as Augustine says, what was then a precept is now a testimony. So the Christian doctor should attend chiefly to its mystical exposition, the historical sense being proper to the Jews.",
+    "claims": [
+      "The Old Testament is now read as testimony of what it foretold, not as a command to be carried out literally.",
+      "A Christian doctor expounding the Old Testament should attend chiefly to its mystical sense."
+    ],
+    "concepts": [
+      "Old Testament",
+      "mystical exposition",
+      "historical sense",
+      "prophecy",
+      "moral philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e110",
+        "vn58an-d1e1265-d1e198"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e334": {
+    "summary": "Alternative reply to the first argument: the Old Testament is still to be observed, though spiritually and not literally. It therefore needs more careful reading and exposition now than before, since it is harder to learn from it what must be done spiritually than what had to be done literally. Paul gave the Church examples of such spiritual understanding, whereas before Christ the people were bound to perform the commands without being invited to grasp their meaning; the letter had to die, like a first husband, before the soul could be joined to the spirit.",
+    "claims": [
+      "The Old Testament is still to be observed spiritually, though not literally.",
+      "Spiritual observance demands more diligent exposition of the Old Testament than literal observance did."
+    ],
+    "concepts": [
+      "Old Testament",
+      "spiritual understanding",
+      "letter and spiritual sense",
+      "ceremonial observance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e110",
+        "vn58an-d1e1265-d1e284"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e394": {
+    "summary": "Reply to the second argument: the Old Testament gives no occasion of error; those who understand it perversely take one, as can happen with any sound text. For those who understand it well it greatly confirms the faith of the Gospel.",
+    "claims": [
+      "The Old Testament is an occasion of error only for those who misunderstand it, and confirms the Gospel for those who understand it well."
+    ],
+    "concepts": [
+      "Old Testament",
+      "error in faith",
+      "confirmation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e131",
+        "vn58an-d1e1265-d1e198"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e405": {
+    "summary": "Reply to the third argument: the old is thrown out as regards ceremonial observances, not as regards spiritual observance or spiritual understanding.",
+    "claims": [
+      "The coming of the Gospel ends the ceremonial observance of the law, not its spiritual understanding."
+    ],
+    "concepts": [
+      "ceremonial observance",
+      "spiritual understanding",
+      "law and Gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e143",
+        "vn58an-d1e1265-d1e334"
+      ]
+    }
+  },
+  "vn58an-d1e1265-d1e412": {
+    "summary": "Reply to the fourth argument: the old Scriptures became useless for use, except in their spiritual understanding, but not for knowledge. Chrysostom's own next words, that after Christ we use the Gospel and not the law and prophets, are quoted in support.",
+    "claims": [
+      "The Old Testament is no longer useful for literal practice but remains useful for knowledge."
+    ],
+    "concepts": [
+      "Old Testament",
+      "spiritual understanding",
+      "law and Gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1265-d1e150"
+      ]
+    }
+  }
+}

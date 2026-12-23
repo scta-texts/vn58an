@@ -1,0 +1,186 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e763.xml"
+  },
+  "vn58an-d1e763": {
+    "summary": "Is theology useful? Henry answers that in the proper sense it is the most useful of sciences for human beings, because it leads them most directly to their last end; for the other sciences it is useful only improperly, as a master is to a servant. It is itself ordered to the knowledge of the next life.",
+    "claims": [
+      "Theology is the most useful science for human beings.",
+      "Theology is ordered to the knowledge of the next life as to its end.",
+      "Theology is useful to the other sciences only in an improper sense."
+    ],
+    "concepts": [
+      "usefulness",
+      "ultimate end",
+      "knowledge of the blessed",
+      "subservient sciences"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e763-d1e110",
+        "vn58an-d1e763-d1e124",
+        "vn58an-d1e763-d1e137",
+        "vn58an-d1e763-d1e144",
+        "vn58an-d1e763-d1e149",
+        "vn58an-d1e763-d1e154",
+        "vn58an-d1e763-d1e200",
+        "vn58an-d1e763-d1e216",
+        "vn58an-d1e763-d1e228"
+      ]
+    }
+  },
+  "vn58an-d1e763-d1e110": {
+    "summary": "First objection: theology is not useful, because something is useful only by being referred to an end outside itself, and theology alone among the sciences contains within itself the end of all the others.",
+    "claims": [],
+    "concepts": [
+      "usefulness",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e763-d1e124": {
+    "summary": "Second objection: the useful belongs to an act of the will, since to use is to take something into the power of the will (Augustine), whereas science belongs to the intellect.",
+    "claims": [],
+    "concepts": [
+      "usefulness",
+      "will",
+      "intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e763-d1e137": {
+    "summary": "First argument to the contrary: what is referred to an end is useful, and theology is immediately referred to the end of human life, the vision of God.",
+    "claims": [],
+    "concepts": [
+      "usefulness",
+      "vision of God",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e763-d1e144": {
+    "summary": "Second argument to the contrary: what rules and directs another is useful to it, and theology is so related to the other sciences.",
+    "claims": [],
+    "concepts": [
+      "usefulness",
+      "theology as rule"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e763-d1e149": {
+    "summary": "Third argument to the contrary, from authority: Paul says that all divinely inspired knowledge is useful for teaching.",
+    "claims": [],
+    "concepts": [
+      "usefulness",
+      "divine inspiration",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e763-d1e154": {
+    "summary": "Henry distinguishes two senses of useful. Properly, something is useful when it is taken into the power of another that commands it, as a hammer is to a smith; in this sense theology is more useful to human beings than any other science, because it leads most immediately to the end of life, and the others reach that end only through it. Following Paul he shows its use for four kinds of people: unbelievers, rebels, the untaught and the lukewarm. In an improper sense it is useful to the other sciences, as a master is to a servant.",
+    "claims": [
+      "Theology is more useful to human beings than any other science, because it leads them most immediately to their end.",
+      "The other sciences attain future happiness only through theology, which takes them into its use.",
+      "Theology is useful to the other sciences only in an improper sense, as a master is to a servant."
+    ],
+    "concepts": [
+      "usefulness",
+      "ultimate end",
+      "happiness",
+      "subservient sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e763-d1e110",
+        "vn58an-d1e763-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e763-d1e200": {
+    "summary": "Reply to the first objection: theology is not referred to any other science of this life as its end, but it is referred to the knowledge of the other life. It contains that end in itself only imperfectly, because the knowledge of God it gives is imperfect compared with that of the homeland.",
+    "claims": [
+      "Theology is ordered as to its end to the knowledge of the next life, which it contains only imperfectly."
+    ],
+    "concepts": [
+      "ultimate end",
+      "knowledge of the blessed",
+      "usefulness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e763-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e763-d1e216": {
+    "summary": "Reply to the second objection: the useful belongs to the will as the universal mover of the soul's powers. But using belongs also to any commanding power that orders another to its act and end, although the will, by willing that another power should use something, also uses it in a way.",
+    "claims": [
+      "Using belongs to any commanding power that orders another to its act and end, not to the will alone."
+    ],
+    "concepts": [
+      "usefulness",
+      "will",
+      "powers of the soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e763-d1e124"
+      ]
+    }
+  },
+  "vn58an-d1e763-d1e228": {
+    "summary": "Comment on the argument that theology is useful to the other sciences: this is true only in an improper sense, as a master is useful to a servant, which is how Avicenna describes the usefulness of metaphysics to the other sciences. Henry calls it the third argument, but the point was made in the second.",
+    "claims": [
+      "Theology is useful to the other sciences only improperly, as a master to a servant."
+    ],
+    "concepts": [
+      "usefulness",
+      "metaphysics",
+      "subservient sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e763-d1e144",
+        "vn58an-d1e763-d1e154"
+      ]
+    }
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e150.xml"
+  },
+  "vn58an-d1e150": {
+    "summary": "Can human beings acquire knowledge from an angel's teaching? Scripture shows that angels teach, so Henry asks in what manner. He excludes any direct action on the intellect, whether by strengthening its light, by mirroring species or by spiritual signs, and any production of new images; teaching by outward signs is not proper to angels. In this life good and bad angels teach in their own way by ordering, through motions in the body, the images already received in the imagination, from which the intellect forms ordered concepts.",
+    "claims": [
+      "Angels can teach human beings, as Scripture attests.",
+      "In this life angels cannot act directly on the human intellect by light or species.",
+      "The teaching proper to angels consists in ordering images already present in the imagination.",
+      "The embodied soul receives intelligible species only from phantasms."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "imagination",
+      "ordering of images",
+      "phantasm",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e150-d1e110",
+        "vn58an-d1e150-d1e123",
+        "vn58an-d1e150-d1e135",
+        "vn58an-d1e150-d1e146",
+        "vn58an-d1e150-d1e155",
+        "vn58an-d1e150-d1e166",
+        "vn58an-d1e150-d1e179",
+        "vn58an-d1e150-d1e242",
+        "vn58an-d1e150-d1e290",
+        "vn58an-d1e150-d1e336",
+        "vn58an-d1e150-d1e349",
+        "vn58an-d1e150-d1e360",
+        "vn58an-d1e150-d1e369",
+        "vn58an-d1e150-d1e394",
+        "vn58an-d1e150-d1e415",
+        "vn58an-d1e150-d1e445",
+        "vn58an-d1e150-d1e554",
+        "vn58an-d1e150-d1e565",
+        "vn58an-d1e150-d1e585",
+        "vn58an-d1e150-d1e601"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e110": {
+    "summary": "First argument that human beings do not acquire knowledge from an angel's teaching: apart from what God impresses supernaturally, knowledge comes only by intellectual light and intelligible species, and an angel produces neither in the soul.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "intellectual light",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e150-d1e123": {
+    "summary": "Second argument against angelic teaching: a teacher makes the learner a knower like the teacher. An angel knows by simple intuition without discourse, and so would make a human being know without discourse, which does not happen.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "angelic knowledge",
+      "discursive reasoning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e150-d1e135": {
+    "summary": "First argument for angelic teaching: as a luminous body like the sun makes the bodily eye see by spreading light, so a spiritual luminous being such as an angel will make the eye of the human mind see by spreading spiritual light.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "spiritual light",
+      "analogy of light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e150-d1e146": {
+    "summary": "Second argument for angelic teaching: the more a thing is in act, the more it can bring what is in potency to act. An angel is more in act as a knower than a human being is, so if human beings can teach, angels can all the more.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "potency and act",
+      "angelic knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e150-d1e155": {
+    "summary": "States a rule of method: where the truth is hidden and faith determines nothing, one should assert only what natural reason can discover that agrees with faith; and a question with many branches should have each treated in its own place, as far as the matter in hand requires.",
+    "claims": [
+      "Where faith determines nothing, only what natural reason finds consistent with faith should be asserted."
+    ],
+    "concepts": [
+      "theological method",
+      "faith and reason",
+      "limits of assertion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e150-d1e166": {
+    "summary": "Limits the question to the soul united with the body. The separated soul is an intelligence like an angel, so its being taught would be judged like the teaching of one angel by another; but its knowledge is of another kind and is treated elsewhere.",
+    "claims": [
+      "The knowledge of the soul joined to the body is of another kind than that of the separated soul."
+    ],
+    "concepts": [
+      "separated soul",
+      "union of soul and body",
+      "angelic teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e155"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e179": {
+    "summary": "Distinguishes three ways of knowing for the soul in the body: natural, from principles and the senses; partly supernatural, by faith, whose light is infused but which understands only under bodily likenesses; and wholly supernatural, in ecstasy, without species from the senses, as Paul saw. The question concerns only the first two. Scripture, as in Daniel 10, puts it beyond doubt that angels teach human beings; what must be asked is the manner proper to them.",
+    "claims": [
+      "Faith has a supernatural light but a natural manner, since what is believed is understood only under bodily likenesses.",
+      "In ecstasy the soul sees purely spiritual things without species from the senses.",
+      "It is certain from Scripture that angels teach human beings."
+    ],
+    "concepts": [
+      "modes of knowing",
+      "faith",
+      "ecstasy",
+      "angelic teaching",
+      "sacred scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e166"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e242": {
+    "summary": "Groups the opinions of others under three ways in which angels might teach, by acting on the intellect, on the imagination or on the particular senses, and deals first with the last. Both good and bad angels can certainly teach by natural or spoken signs, through an assumed body, as with Mary, or through an existing one, as demons speak through the possessed and the angel through Balaam's ass. But human beings teach in this way too, so it is not the manner proper to angels.",
+    "claims": [
+      "Good and bad angels can teach by presenting sensible signs, but this manner of teaching is not proper to them."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "sensible signs",
+      "assumed bodies",
+      "demons",
+      "Balaam's ass"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e179"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e290": {
+    "summary": "Turns to teaching by action on the intellect, and gives the first of its three versions: since God teaches by light and human beings through ordered species, the angel, being in between, would strengthen the soul's light by its presence. Henry rejects it: only what helps produce in the mind an exemplar of the thing, by which the word of truth is conceived, truly teaches. The angel's light is no such exemplar, and even God is properly said to teach not as light but as the art and book of living reasons.",
+    "claims": [
+      "Only what acts to produce the exemplar of a thing in the mind truly teaches.",
+      "An angel cannot teach by strengthening the soul's intellectual light, since its light is not an exemplar of things.",
+      "God properly teaches not as light but as the art containing the living reasons of things."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "intellectual light",
+      "exemplar",
+      "mental word",
+      "God as teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e242"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e336": {
+    "summary": "Reports the second version of teaching by action on the intellect: angels and souls are like bright spiritual mirrors, and when an angel faces the soul, the species in the angel forms a like species in the soul, as one mirror forms an image in another.",
+    "claims": [],
+    "concepts": [
+      "angelic teaching",
+      "spiritual mirrors",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e290"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e349": {
+    "summary": "First objection to the mirror theory: if an angel could so inform an embodied soul, it could all the more inform a separated soul or another angel, and the first angel all the others, so that they would understand by acquired and not by innate species, which many find unacceptable.",
+    "claims": [],
+    "concepts": [
+      "spiritual mirrors",
+      "innate species",
+      "angelic knowledge",
+      "separated soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e336"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e360": {
+    "summary": "Second objection to the mirror theory: the angel's species could not pass into the soul but would have to generate a similar one there. That happens only between natural active and passive things, and no substances separate from matter are held to be such.",
+    "claims": [
+      "Separate substances are not naturally active and passive in relation to one another so as to generate species."
+    ],
+    "concepts": [
+      "spiritual mirrors",
+      "intelligible species",
+      "separate substances",
+      "action and passion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e336"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e369": {
+    "summary": "Third objection to the mirror theory: as principle of understanding in a human being, the soul receives species only from a phantasm, its proper agent, and so cannot receive an impression directly from an angel. Augustine is cited for the view that angels act on nature only through natural causes, and Bernard for the view that no created spirit joins itself directly to our minds.",
+    "claims": [
+      "The embodied soul naturally receives intelligible species only from phantasms, not directly from an angel.",
+      "Angels act on natural things only through natural causes."
+    ],
+    "concepts": [
+      "phantasm",
+      "intelligible species",
+      "angelic teaching",
+      "Bernard of Clairvaux",
+      "natural causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e336"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e394": {
+    "summary": "Rejects the third version of teaching by action on the intellect, that angels show the soul spiritual 'nods' inwardly, as one human being can teach another who is quick-witted by a nod. The soul grasps nothing outside itself except through a species: either it would not notice the nods, or it would take their species through phantasms and the senses, and then the angel would teach in the same way as a human being.",
+    "claims": [
+      "An angel cannot teach by purely spiritual signs, since the embodied soul grasps nothing without species taken from phantasms."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "spiritual signs",
+      "phantasm",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e290",
+        "vn58an-d1e150-d1e369"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e415": {
+    "summary": "Turns to teaching by action on the imagination, of whose three versions two are impossible. In the first, the angel, present in the organ of imagination, would show imaginable species to the intellect without impressing them there. But such species arise only from a sensible object in a bodily organ, and the intellect abstracts only from species that exist in a phantasm.",
+    "claims": [
+      "The intellect abstracts intelligible species only from species existing in a phantasm."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "imagination",
+      "phantasm",
+      "abstraction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e242"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e445": {
+    "summary": "Rejects the second version, that angels impress new species directly in the imagination, and defends the third: the angel arranges images already received from the senses. It may do so only accidentally, by calming disordered images; but in itself it moves the spirits and humours so that images come before the intellect in the order in which they lead from first to later things known, as a human teacher does with outward signs. Good and bad angels alike can do this, and by it one may understand things never understood before, but nothing of which no image had been received, just as dreamers see golden mountains. Unlike human words, the images are natural signs.",
+    "claims": [
+      "The proper way in which angels teach human beings in this life is by ordering images already received in the imagination.",
+      "Angels cannot produce new images in the imagination without natural causes.",
+      "An angel can represent nothing of which the person has not received an image, whole or in parts."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "imagination",
+      "ordering of images",
+      "natural signs",
+      "dreams"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e415",
+        "vn58an-d1e150-d1e369"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e554": {
+    "summary": "Reply to the first argument: to impress light or species would be to teach in the strict sense; angels do not teach in that way, but accidentally, by ordering phantasms.",
+    "claims": [
+      "Angels teach only accidentally, by ordering phantasms."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "accidental causality",
+      "ordering of images"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e110",
+        "vn58an-d1e150-d1e445"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e565": {
+    "summary": "Reply to the second argument: an angel that caused knowledge directly from its own would produce its own manner of knowing, if the human being could receive it, and even then it would be received in the recipient's way. But angels cause knowledge only through phantasms, from which we understand by discourse, and so in a manner different from their own.",
+    "claims": [
+      "Knowledge caused by an angel is received in the human manner, through phantasms and by discourse."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "discursive reasoning",
+      "mode of the recipient",
+      "phantasm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e123",
+        "vn58an-d1e150-d1e445"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e585": {
+    "summary": "Reply to the first argument on the other side, which also reaches too far: the sun and spiritual light illuminate only what is disposed to receive the light. In the common state of this life the intellect joined to the body is not disposed for such illumination from an angel, whatever may be true in another state.",
+    "claims": [
+      "In the common state of this life the embodied intellect is not disposed to receive spiritual light from an angel."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "spiritual light",
+      "disposition of the recipient",
+      "present life"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e135"
+      ]
+    }
+  },
+  "vn58an-d1e150-d1e601": {
+    "summary": "Reply to the second argument on the other side: it assumes that knowledge is an active power, by which one knowledge would generate another. Knowledge is not generated in this way by human or angel, and the only way an angel can teach in this life is through the human phantasm.",
+    "claims": [
+      "Knowledge is not an active power that generates another knowledge.",
+      "In this life angels can teach human beings only through phantasms."
+    ],
+    "concepts": [
+      "angelic teaching",
+      "generation of knowledge",
+      "phantasm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e150-d1e146",
+        "vn58an-d1e150-d1e445"
+      ]
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1510.xml"
+  },
+  "vn58an-d1e1510": {
+    "summary": "Asks whether theology should speak of God in human speech. Henry says it can speak to human beings in no other way, since words signify only concepts drawn from natural knowledge. By transfer, through causality, eminence and removal, these words lead to supernatural things, and Scripture uses them by its own rule, the rule of faith.",
+    "claims": [
+      "Theology must use human speech of God and divine things.",
+      "Human words lead to supernatural things by transfer, not by proper signification.",
+      "Scripture's use of common words is governed by the rule of faith."
+    ],
+    "concepts": [
+      "human speech",
+      "transfer of names",
+      "concepts and signification",
+      "causality, eminence and removal",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1510-d1e110",
+        "vn58an-d1e1510-d1e134",
+        "vn58an-d1e1510-d1e163",
+        "vn58an-d1e1510-d1e177",
+        "vn58an-d1e1510-d1e190",
+        "vn58an-d1e1510-d1e349",
+        "vn58an-d1e1510-d1e389"
+      ]
+    }
+  },
+  "vn58an-d1e1510-d1e110": {
+    "summary": "First argument that this science should not use human speech of God: human words were imposed on natural things and signify their dispositions, which can be attributed to God only by error, and speech that causes error should not be used in a science.",
+    "claims": [],
+    "concepts": [
+      "human speech",
+      "speech about God",
+      "error about God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1510-d1e134": {
+    "summary": "Second argument: signs set up by convention lead no further than what they were set up to signify. Human speech was set up to signify concepts gained by natural knowledge, since no one names what he does not know; so it cannot lead to the supernatural concepts of this science.",
+    "claims": [],
+    "concepts": [
+      "conventional signs",
+      "human speech",
+      "supernatural concepts",
+      "imposition of names"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1510-d1e163": {
+    "summary": "Argument to the contrary: Augustine says that God speaks through a human being in the human manner, and that the Scriptures came down to the words of ordinary usage so as to raise us from the earthly to the divine.",
+    "claims": [],
+    "concepts": [
+      "human speech",
+      "divine condescension",
+      "language of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1510-d1e177": {
+    "summary": "Separates the question from another one, deferred to the treatment of the divine names: whether God can be named by human speech. Whether or not God can be named properly, it can still be asked whether a science about God should use the names of natural things.",
+    "claims": [
+      "Whether theology should use human speech is a different question from whether God can be named."
+    ],
+    "concepts": [
+      "speech about God",
+      "divine names",
+      "human speech"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1510-d1e190": {
+    "summary": "Henry's determination: speech teaches only if it signifies something to the hearer, and only human speech, which signifies concepts drawn from naturally known things, signifies to a human being before instruction in faith. This science must therefore use human speech, transferring us from what is naturally known to what is not. But it does not use it with the freedom of worldly learning: like knowledge, speech must follow the rule of faith, and Scripture uses common words in its own way, so that God's anger, for instance, means his judgment and not a disturbance of mind. Its language must be learned like a foreign one, by constant familiarity.",
+    "claims": [
+      "Theology can and must use only human speech of God and divine things.",
+      "Human speech leads us to supernatural things by transfer from what is naturally known.",
+      "Scripture uses common words by its own rule, which is the rule of faith.",
+      "The manner of speech proper to Scripture is learned through constant familiarity with it."
+    ],
+    "concepts": [
+      "human speech",
+      "transfer of names",
+      "language of Scripture",
+      "rule of faith",
+      "concepts and signification"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1510-d1e163",
+        "vn58an-d1e1510-d1e177"
+      ]
+    }
+  },
+  "vn58an-d1e1510-d1e349": {
+    "summary": "Reply to the first argument: human speech causes error if the properties of natural things are placed in God as they are in things. But those properties are copies of divine exemplars, in which each thing has truer being, so names can lead to God as the things do, in the three ways of Dionysius: causality, since every creature bears a likeness or trace of its cause; eminence, since every perfection is found more excellently in God; and removal, since whatever is proper to a creature falls short of divine perfection. Henry matches these with Damascene's images, forms and marks.",
+    "claims": [
+      "Names of natural things can lead to knowledge of God because the properties they signify are copies of divine exemplars.",
+      "Creatures lead to knowledge of God in three ways: by causality, by eminence and by removal."
+    ],
+    "concepts": [
+      "divine exemplars",
+      "causality, eminence and removal",
+      "transfer of names",
+      "knowledge of God",
+      "traces of God in creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1510-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1510-d1e389": {
+    "summary": "Reply to the second argument: in their proper signification human words signify only what can be naturally conceived, since they are signs of things by first being signs of concepts, and so they make nothing supernatural known. By transfer, however, in the three ways described, the names of natural things can lead to knowledge of supernatural things, as the things themselves do.",
+    "claims": [
+      "Words signify things only by first signifying the concepts formed of them.",
+      "Human words lead to supernatural knowledge by transfer, not by their proper signification."
+    ],
+    "concepts": [
+      "signification of words",
+      "concepts and signification",
+      "transfer of names",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1510-d1e134",
+        "vn58an-d1e1510-d1e349"
+      ]
+    }
+  }
+}

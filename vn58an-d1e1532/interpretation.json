@@ -1,0 +1,138 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1532.xml"
+  },
+  "vn58an-d1e1532": {
+    "summary": "Asks whether Scripture should speak of God clearly or in figures. Henry says it should do both: what is necessary for salvation is said plainly for everyone, while obscurity exercises the advanced, multiplies meanings, keeps truth from contempt and hides it from the unwilling.",
+    "claims": [
+      "Scripture fittingly mixes clear and obscure speech.",
+      "What is necessary for salvation is stated clearly in Scripture."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "clear speech",
+      "simple and advanced",
+      "necessity for salvation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1532-d1e110",
+        "vn58an-d1e1532-d1e123",
+        "vn58an-d1e1532-d1e131",
+        "vn58an-d1e1532-d1e138",
+        "vn58an-d1e1532-d1e273",
+        "vn58an-d1e1532-d1e289"
+      ]
+    }
+  },
+  "vn58an-d1e1532-d1e110": {
+    "summary": "First argument that Scripture should speak of God clearly: the teaching of the wise is easy, and this teaching has the wisest author, God; so it should be written in clear and proper speech.",
+    "claims": [],
+    "concepts": [
+      "clear speech",
+      "divine author",
+      "language of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1532-d1e123": {
+    "summary": "Second argument: a science that is supremely necessary to all should be written so that all can grasp it; otherwise many would be deprived of it.",
+    "claims": [],
+    "concepts": [
+      "clear speech",
+      "necessity of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1532-d1e131": {
+    "summary": "Argument to the contrary: Chrysostom says that the Scriptures are not closed but obscure, so that they may be found with labour.",
+    "claims": [],
+    "concepts": [
+      "obscurity of Scripture",
+      "labour of study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1532-d1e138": {
+    "summary": "Henry's determination: Scripture is written for the salvation of all, simple and advanced, and so must suit both. The simple need clear and proper speech; the advanced profit from a mixture, clarity instructing them while obscurity holds and exercises them and makes the truth sweeter when found. Obscurity has three special reasons: it makes the text richer in meanings, it hides the truth from the unworthy and unwilling, whose ignorance is then no excuse, and it preserves the order of teachers and disciples. Often one and the same passage is clear on the surface and obscure within.",
+    "claims": [
+      "Scripture should combine clear speech and obscure speech, so as to suit both simple and advanced.",
+      "Obscurity exercises the advanced, keeps truth from becoming cheap and makes its discovery sweeter.",
+      "Obscurity makes Scripture richer in meanings, hides truth from the unworthy and preserves the distinction of teachers and disciples.",
+      "The same passage may be clear on its surface and obscure in its depth."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "clear speech",
+      "simple and advanced",
+      "multiple senses of Scripture",
+      "mysteries"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1532-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e1532-d1e273": {
+    "summary": "Reply to the first argument: the better someone understands, the more clearly he can express it, but it does not follow that a wiser teacher should teach more clearly. He should teach in the way he knows most useful to his hearers, and for this reason Scripture mixes obscure with clear.",
+    "claims": [
+      "A teacher should present his teaching in the way most useful to the hearers, not necessarily in the clearest way."
+    ],
+    "concepts": [
+      "clear speech",
+      "teaching",
+      "usefulness to the hearer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1532-d1e110",
+        "vn58an-d1e1532-d1e138"
+      ]
+    }
+  },
+  "vn58an-d1e1532-d1e289": {
+    "summary": "Reply to the second argument: what is necessary for salvation, in belief and in action, is set out very clearly in this science. Clarity is not required, or expedient, in what belongs only to the perfection of salvation.",
+    "claims": [
+      "Whatever is necessary for salvation is expressed very clearly in Scripture."
+    ],
+    "concepts": [
+      "necessity for salvation",
+      "clear speech",
+      "clarity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1532-d1e123",
+        "vn58an-d1e1532-d1e138"
+      ]
+    }
+  }
+}

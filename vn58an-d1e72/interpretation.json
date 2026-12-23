@@ -1,0 +1,657 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:50Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e72.xml"
+  },
+  "vn58an-d1e72": {
+    "summary": "Can a human being know anything? Henry answers that if knowing is taken broadly for any certain and undeceived acquaintance with a thing as it is, we plainly can, by the testimony of others and by our own senses and intellect when nothing truer contradicts them. He reviews seven ancient errors, from Anaxagoras and Heraclitus to Meno and the Academics, and refutes them by the absurd consequences for art, virtue and action. The replies defend the senses, self-evident principles and knowledge through species, and prefer Augustine's placing of the ideas in God to Aristotle's reading of Plato, which leads to the next question.",
+    "claims": [
+      "In the broad sense of any certain and undeceived acquaintance with a thing as it is, human beings can know something.",
+      "A sense or an intellect not contradicted by a truer one perceives the thing as it is.",
+      "First principles are known immediately, so knowledge involves no infinite regress.",
+      "A species is the means of knowing the thing, not the object known."
+    ],
+    "concepts": [
+      "possibility of knowledge",
+      "refutation of scepticism",
+      "certainty",
+      "sense cognition",
+      "Academics",
+      "eternal reasons"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e72-d1e110",
+        "vn58an-d1e72-d1e126",
+        "vn58an-d1e72-d1e153",
+        "vn58an-d1e72-d1e175",
+        "vn58an-d1e72-d1e197",
+        "vn58an-d1e72-d1e220",
+        "vn58an-d1e72-d1e229",
+        "vn58an-d1e72-d1e240",
+        "vn58an-d1e72-d1e255",
+        "vn58an-d1e72-d1e267",
+        "vn58an-d1e72-d1e276",
+        "vn58an-d1e72-d1e287",
+        "vn58an-d1e72-d1e298",
+        "vn58an-d1e72-d1e315",
+        "vn58an-d1e72-d1e417",
+        "vn58an-d1e72-d1e426",
+        "vn58an-d1e72-d1e431",
+        "vn58an-d1e72-d1e439",
+        "vn58an-d1e72-d1e463",
+        "vn58an-d1e72-d1e483",
+        "vn58an-d1e72-d1e510",
+        "vn58an-d1e72-d1e532",
+        "vn58an-d1e72-d1e550",
+        "vn58an-d1e72-d1e557",
+        "vn58an-d1e72-d1e584",
+        "vn58an-d1e72-d1e591",
+        "vn58an-d1e72-d1e606",
+        "vn58an-d1e72-d1e617",
+        "vn58an-d1e72-d1e684",
+        "vn58an-d1e72-d1e731",
+        "vn58an-d1e72-d1e762",
+        "vn58an-d1e72-d1e839",
+        "vn58an-d1e72-d1e856"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e110": {
+    "summary": "First objection, from the manner of knowing: whatever is known is known through something prior and better known, and that through something else again, so there is an infinite regress. But by such a regress, according to Metaphysics II, nothing can be known at all.",
+    "claims": [],
+    "concepts": [
+      "infinite regress",
+      "demonstration",
+      "prior knowledge",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e126": {
+    "summary": "Second objection, from the means of knowing: all human intellectual knowledge begins from the senses, but Augustine says that pure truth is not to be sought from the bodily senses. Since only what is true is known, and truth must be pure, that is, free of falsity, human beings can know nothing.",
+    "claims": [],
+    "concepts": [
+      "sense cognition",
+      "pure truth",
+      "Augustine",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e153": {
+    "summary": "Third objection, the argument of the deniers of knowledge in Metaphysics IV: the senses grasp nothing certain, since contrary things appear to different people and to the same person at different times and in different conditions. The intellect receives everything from the senses, so it too grasps nothing certain, and without certainty there is no knowledge.",
+    "claims": [],
+    "concepts": [
+      "conflicting appearances",
+      "sense cognition",
+      "certainty",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e175": {
+    "summary": "Fourth objection, from the knowable object: knowledge is only of what is fixed and permanent (Boethius), but the sensible things from which all human knowledge comes are, according to Augustine, changing without pause.",
+    "claims": [],
+    "concepts": [
+      "mutability of sensible things",
+      "object of knowledge",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e197": {
+    "summary": "Fifth objection, from the knower, Meno's argument in the Posterior Analytics: only one who already knows something learns; but one who knows does not learn, since learning is a movement towards knowing. So no one learns, and no one who has learned nothing can possess a discipline.",
+    "claims": [],
+    "concepts": [
+      "Meno's paradox",
+      "learning",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e220": {
+    "summary": "Sixth objection, the same argument in another form: one who knows nothing learns nothing and so cannot have any discipline. But every human being knows nothing at first, because the intellect before receiving species is like a blank tablet (De anima III).",
+    "claims": [],
+    "concepts": [
+      "Meno's paradox",
+      "blank tablet",
+      "learning",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e197"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e229": {
+    "summary": "Seventh objection, from the object: someone who perceives only a thing's image and not its essence does not know the thing, as one who has only seen a picture of Hercules does not know Hercules. But we perceive only the species received through the senses, which is an image of the thing; the stone itself is not in the soul, but its species.",
+    "claims": [],
+    "concepts": [
+      "species",
+      "image",
+      "quiddity",
+      "representation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e240": {
+    "summary": "First argument to the contrary, from Averroes on Metaphysics II: a natural desire is not in vain, and human beings naturally desire to know; the desire would be in vain if knowing were impossible for them.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "Averroes",
+      "possibility of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e255": {
+    "summary": "Second argument to the contrary, the same consideration put through Augustine: we would not all want by natural instinct to be happy if we could not be so. What is naturally desired is thus possible, and knowledge is naturally desired.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "beatitude",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e240"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e267": {
+    "summary": "Third argument to the contrary: each thing can attain the perfection to which it is naturally ordered, and knowing is such a perfection for human beings, since their happiness lies in speculative knowledge (Ethics X).",
+    "claims": [],
+    "concepts": [
+      "human perfection",
+      "natural order",
+      "speculative knowledge",
+      "happiness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e240"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e276": {
+    "summary": "Fourth argument to the contrary: what cannot be completed is not begun by an agent acting through nature or reason. But human beings began to philosophize for the sake of knowing and to escape ignorance (Metaphysics I), so knowing must be possible for them.",
+    "claims": [],
+    "concepts": [
+      "finality",
+      "origin of philosophy",
+      "possibility of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e287": {
+    "summary": "Fifth argument to the contrary, from Augustine's De vera religione: whoever doubts whether anything can be known does not doubt that they doubt, but is certain of it. Certainty is only of a truth that is known, so the doubter must concede that they know something.",
+    "claims": [],
+    "concepts": [
+      "doubt",
+      "certainty",
+      "self-knowledge",
+      "Augustine",
+      "refutation of scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e72-d1e298": {
+    "summary": "Sixth argument to the contrary, from Aristotle and Averroes: whoever denies that there is knowledge claims to be certain of this, and so must concede that there is knowledge. Henry compares it with Aristotle's argument that whoever denies speech must concede that there is speech.",
+    "claims": [],
+    "concepts": [
+      "self-refutation",
+      "certainty",
+      "refutation of scepticism",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e287"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e315": {
+    "summary": "Henry's answer: if 'to know' is taken broadly for any certain acquaintance by which a thing is known as it is, without deception, then human beings plainly can know something. They know by the testimony of others (Augustine: without it we would not know of the ocean or our own parentage) and by their own, both through a sense not contradicted by a truer sense or by an intellect drawn from one, and through an intellect likewise uncontradicted. Of such things no further cause of certainty need be sought, and 'I know that I live' withstands the Academics' appeals to dreaming and madness.",
+    "claims": [
+      "In the broad sense of any certain and undeceived acquaintance with a thing as it is, human beings can know something.",
+      "A thing can be known through the testimony of others or through one's own inner testimony.",
+      "A sense, or an intellect, that is not contradicted by a truer one perceives the thing as it is, and no further reason for certainty is to be sought."
+    ],
+    "concepts": [
+      "knowledge in the broad sense",
+      "certainty",
+      "testimony",
+      "veridical sensation",
+      "refutation of scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e153"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e417": {
+    "summary": "Introduces seven ancient errors against the possibility of knowledge, arising partly from the senses and partly from the intellect. Aristotle refutes five in Metaphysics IV: those of the thinkers who denied knowledge by denying the principle that of anything either the affirmation or the negation holds, and not both together.",
+    "claims": [
+      "To deny the principle of contradiction is to deny knowledge."
+    ],
+    "concepts": [
+      "principle of contradiction",
+      "ancient errors about knowledge",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e315"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e426": {
+    "summary": "Names the sixth error, Meno's denial that a human being can learn, which Aristotle refutes at the start of the Posterior Analytics.",
+    "claims": [],
+    "concepts": [
+      "Meno's paradox",
+      "learning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e417"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e431": {
+    "summary": "Names the seventh error, the Academics' denial that truth can be perceived, which Augustine and Cicero refute in their books on the Academics.",
+    "claims": [],
+    "concepts": [
+      "Academics",
+      "scepticism",
+      "Cicero",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e417"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e439": {
+    "summary": "Divides those refuted in Metaphysics IV into those who held that all things are false, all true, or all both true and false, and begins with the first. Anaxagoras and Xenocrates held that everything is mixed with everything, so that the mixture neither is nor is not and every judgement is false. Henry replies that they did not distinguish potential from actual being: contraries are together in potency, but in act a thing is determinately this and not that, and so determinate truth and knowledge are possible.",
+    "claims": [
+      "Contraries and contradictories can be together in potency but not in act.",
+      "The determinate actuality of a thing grounds determinate truth and knowledge about it."
+    ],
+    "concepts": [
+      "act and potency",
+      "Anaxagoras",
+      "principle of contradiction",
+      "determinate truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e417"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e463": {
+    "summary": "Reports others who held that everything is false on the ground of the senses: Democritus and Leucippus noted that the same thing tastes sweet to some and bitter to others, who differ only in number, and concluded that nothing is determinately so. Henry traces the error to their identifying intellect with sense, so that uncertainty in sensation became uncertainty in knowledge.",
+    "claims": [
+      "The error of Democritus and Leucippus came from identifying intellect with sense."
+    ],
+    "concepts": [
+      "Democritus",
+      "conflicting appearances",
+      "intellect and sense",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e439"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e483": {
+    "summary": "Links the Academics to the preceding opinion. As Augustine reports, they held that a human being can perceive nothing true or certain in philosophical matters, though the search for truth should continue; truth is known to God alone, or perhaps to the soul freed from the body. Their reason was that truth could be recognized only by signs that could not also belong to what is false, and they believed no such signs could be found.",
+    "claims": [],
+    "concepts": [
+      "Academics",
+      "signs of truth",
+      "scepticism",
+      "inquiry after truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e463"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e510": {
+    "summary": "Reports the view of Protagoras and his followers that everything is true and false together: there is no truth or being outside the soul, and what appears is only in the one who apprehends it. As appearances conflict between perceivers and even within one perceiver, contraries would be true together, nothing would be determinately true, and there would be no knowledge.",
+    "claims": [],
+    "concepts": [
+      "Protagoras",
+      "relativism",
+      "conflicting appearances",
+      "extramental being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e439"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e532": {
+    "summary": "Reports the view of Heraclitus and his followers, who thought that only sensible things exist and that these are in constant change. Since motion is composed of being and non-being, everything would be true and false together; one ought not even to answer yes or no, and at the end of his life Heraclitus is said only to have moved his finger.",
+    "claims": [],
+    "concepts": [
+      "Heraclitus",
+      "flux",
+      "mutability of sensible things",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e439"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e550": {
+    "summary": "Reports the opinion of Meno and certain Platonists that no one can learn anything and hence no one can know anything, already stated in the fifth and sixth objections. The defect in all these opinions will appear in the replies.",
+    "claims": [],
+    "concepts": [
+      "Meno's paradox",
+      "learning",
+      "Platonists"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e197",
+        "vn58an-d1e72-d1e220"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e557": {
+    "summary": "Begins the refutation of the common position. To deny knowledge destroys all faith and the whole of philosophy; it cannot be refuted by demonstration, since its holders deny all principles, but only by true and highly probable statements they cannot deny. Cicero draws three absurdities from it, and the first concerns the arts: every art consists of many perceptions, and without them the craftsman could not be told from the ignorant.",
+    "claims": [
+      "Against those who deny all principles of knowledge one cannot demonstrate, but only defend knowledge with probable statements they cannot deny.",
+      "The denial of knowledge does away with the arts, which consist of many perceptions."
+    ],
+    "concepts": [
+      "refutation of scepticism",
+      "first principles",
+      "arts",
+      "Cicero"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e417"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e584": {
+    "summary": "Gives Cicero's second absurdity, from the virtues: a good person who has resolved to endure every torture rather than abandon duty or good faith could not do so without having assented to things that cannot be false.",
+    "claims": [
+      "Steadfast virtue requires assent to things that cannot be false."
+    ],
+    "concepts": [
+      "virtue",
+      "assent",
+      "refutation of scepticism",
+      "Cicero"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e557"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e591": {
+    "summary": "Gives Cicero's third absurdity, from human conduct: no one for whom nothing is certain could confidently undertake anything. Aristotle's example shows that people do take things as certain: they walk around a well in their path because they know that falling in is bad. Henry then grants the arguments that something can be known and turns to the objections.",
+    "claims": [
+      "Human action presupposes certainty about some things."
+    ],
+    "concepts": [
+      "action and certainty",
+      "refutation of scepticism",
+      "Aristotle",
+      "Cicero"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e557"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e606": {
+    "summary": "Reply to the first objection: only the knowledge of conclusions comes from what is prior and better known. Principles are known immediately and through themselves, since nothing is better known than they are, so the infinite regress arises only for those who fail to distinguish what is known through itself from what is known through another.",
+    "claims": [
+      "Only conclusions are known through something prior; principles are known immediately through themselves."
+    ],
+    "concepts": [
+      "first principles",
+      "self-evidence",
+      "infinite regress",
+      "knowledge of conclusions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e617": {
+    "summary": "Reply to the second objection: Augustine denies that certain judgement is located in the senses, because sensible things change and the senses can err; but pure truth can be sought from the senses if reason then turns from them and judges, either in the purely natural light or in the clarity of the eternal light. An unimpeded sense does not err about its proper object, though its apprehension does not last; the intellect abstracts and judges what an undeceived sense has grasped, and so attains most certain knowledge. A particular sense is to be believed unless a worthier sense or higher power contradicts it, and those who abandoned the senses, like Zeno, fell into absurd errors.",
+    "claims": [
+      "Certain truth originates in the senses but is attained in the judgement of reason or intellect.",
+      "An unimpeded sense does not err about its proper object.",
+      "A particular sense is to be believed unless a worthier sense or a higher power contradicts it."
+    ],
+    "concepts": [
+      "sense cognition",
+      "pure truth",
+      "judgement of the intellect",
+      "proper object",
+      "abstraction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e126",
+        "vn58an-d1e72-d1e315"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e684": {
+    "summary": "Reply to the third objection, against Democritus, the Academics and the thinker who said that things follow the appearances of the senses (the name is garbled in the print; the doctrine is that of Protagoras). From conflicting appearances it does not follow that no sense is to be believed: senses differ in worth and not only in number, and an undeceived sense perceives something determinate through signs that are its proper sensibles and can lead the intellect to the truth of the thing. The intellect judges from repeated experience which sense is undeceived.",
+    "claims": [
+      "From conflicting appearances it does not follow that no sense is to be believed.",
+      "Proper sensibles show a sense what they are and can lead the intellect to determinate knowledge of the thing.",
+      "The intellect judges from many experiences which sense is undeceived."
+    ],
+    "concepts": [
+      "conflicting appearances",
+      "proper sensibles",
+      "veridical sensation",
+      "experience",
+      "Academics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e153",
+        "vn58an-d1e72-d1e463",
+        "vn58an-d1e72-d1e483",
+        "vn58an-d1e72-d1e510"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e731": {
+    "summary": "Begins the reply to the fourth objection with a history of answers to Heraclitean change. The Heracliteans denied knowledge because they took only sensible things to exist. Pythagoras sought to save knowledge of natural things by making mathematicals, abstracted from changeable matter, their principles; Plato saw that mathematicals really exist in natural things and change with them, and so posited separate ideal forms as unchanging principles of being and knowledge.",
+    "claims": [
+      "The denial of knowledge from universal change rested on the belief that only sensible things exist."
+    ],
+    "concepts": [
+      "flux",
+      "Heraclitus",
+      "Pythagoras",
+      "Platonic ideas",
+      "mathematicals"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e175",
+        "vn58an-d1e72-d1e532"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e762": {
+    "summary": "Continues the reply to the fourth objection. Aristotle found fixed knowledge of changeable particulars in universals, which the intellect abstracts and which are unchangeable as they exist in it. Augustine, interpreting Plato more soundly than Aristotle did, placed the ideas in the divine mind: whatever pure truth is known in creatures is known by participation in God's eternal reasons, so that as his being is the cause of their existing, his truth is the cause of their being known. Hence there can be certain knowledge of changeable things; the next question will say more.",
+    "claims": [
+      "Changeable particulars can be known with fixed knowledge through universals existing in the intellect, as Aristotle held.",
+      "Whatever pure truth is known in creatures is known by participation in the eternal reasons in God.",
+      "Augustine interprets Plato more soundly than Aristotle in placing the ideas in the divine mind."
+    ],
+    "concepts": [
+      "eternal reasons",
+      "divine ideas",
+      "universals",
+      "Augustine and Aristotle",
+      "participation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e731",
+        "vn58an-d1e72-d1e175"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e839": {
+    "summary": "Reply to the fifth and sixth objections: it is false that we cannot learn. 'To learn' may mean any new acquisition of knowledge, and in this sense learners need not know something already, since first principles are acquired from no earlier knowledge; or it may properly mean acquiring conclusions, which lie potentially in the principles already known, and in this sense the learner does already know something.",
+    "claims": [
+      "First principles are learned without any preceding knowledge.",
+      "Learners of conclusions already know them potentially in the principles."
+    ],
+    "concepts": [
+      "learning",
+      "first principles",
+      "knowledge of conclusions",
+      "Meno's paradox"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e197",
+        "vn58an-d1e72-d1e220"
+      ]
+    }
+  },
+  "vn58an-d1e72-d1e856": {
+    "summary": "Reply to the seventh objection: the species of a thing may be perceived as the object of knowledge, as with a picture of Hercules, and then the thing itself is not known; or it may serve as the means of knowing, and then the thing is truly known through it. To the rejoinder that a sensible species represents only accidents, Henry answers that the intellect, by the inquiry of natural reason, 'digs beneath' the sensible species and forms by itself notions of non-sensible things such as the quiddities of substances, as a sheep perceives by natural instinct that the wolf is harmful.",
+    "claims": [
+      "A species as means of knowing, not as object known, gives true knowledge of the thing itself.",
+      "Beneath sensible species the intellect by natural inquiry forms notions of the quiddities of substances, which have no species of their own in the intellect."
+    ],
+    "concepts": [
+      "intelligible species",
+      "means of knowing",
+      "quiddity of substance",
+      "representation",
+      "estimation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e72-d1e229"
+      ]
+    }
+  }
+}

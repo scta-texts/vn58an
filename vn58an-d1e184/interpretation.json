@@ -1,0 +1,236 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e184.xml"
+  },
+  "vn58an-d1e184": {
+    "summary": "Is the knowledge that precedes all acquired knowledge innate? Henry holds that only potential knowledge is innate, that is, the soul's natural power of judgement, which is not knowledge in the proper sense. First principles and the confused grasp of conclusions are acquired, but naturally, as the eye receives colours when a visible thing is presented; only conclusions reached by reasoned inquiry are acquired in the proper sense.",
+    "claims": [
+      "Only potential knowledge, the soul's natural power of judgement, is innate.",
+      "First principles are acquired naturally, without inquiry, through species received from the senses.",
+      "Only knowledge gained by rational inquiry is acquired in the proper sense."
+    ],
+    "concepts": [
+      "innate knowledge",
+      "natural power of judgement",
+      "first principles",
+      "natural acquisition",
+      "blank tablet"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e184-d1e110",
+        "vn58an-d1e184-d1e126",
+        "vn58an-d1e184-d1e137",
+        "vn58an-d1e184-d1e149",
+        "vn58an-d1e184-d1e170",
+        "vn58an-d1e184-d1e216",
+        "vn58an-d1e184-d1e279",
+        "vn58an-d1e184-d1e301",
+        "vn58an-d1e184-d1e324",
+        "vn58an-d1e184-d1e333",
+        "vn58an-d1e184-d1e336"
+      ]
+    }
+  },
+  "vn58an-d1e184-d1e110": {
+    "summary": "First argument that the knowledge preceding inquiry is acquired and not innate: what is innate belongs to a thing by nature and inseparably, but the human mind is at first without any knowledge, as the three contrary arguments of the previous question show.",
+    "claims": [],
+    "concepts": [
+      "innate knowledge",
+      "blank tablet",
+      "prior knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e184-d1e126": {
+    "summary": "Second argument against innate knowledge: we know principles only in so far as we know their terms, and we know terms not by nature but through species received from the senses.",
+    "claims": [],
+    "concepts": [
+      "innate knowledge",
+      "first principles",
+      "knowledge of terms",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e184-d1e137": {
+    "summary": "Third argument against innate knowledge: what is had by experience is acquired, not natural, since experience is a work of reason; and it is in this way that the first principles assumed by the learner are had.",
+    "claims": [],
+    "concepts": [
+      "innate knowledge",
+      "experience",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e184-d1e149": {
+    "summary": "Argument to the contrary: all human beings by nature desire to know, desire comes only from some knowledge, and a natural desire only from natural knowledge that precedes inquiry.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "innate knowledge",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e184-d1e170": {
+    "summary": "Lays the ground of the answer: knowledge is potential, habitual or actual. Potential knowledge lies in the soul's natural power of judgement, precedes every habit and act, and inclines the soul to grasp the true, as matter is inclined to forms. It alone is innate; but since what is only in potency is, without qualification, not, it is not properly knowledge, and nothing of any habit is in the soul by nature. All habitual and actual knowledge is acquired.",
+    "claims": [
+      "Only potential knowledge, the soul's natural power of judgement, is innate.",
+      "All habitual and all actual knowledge is acquired.",
+      "Purely potential knowledge is not properly knowledge, as matter in potency to forms has no form."
+    ],
+    "concepts": [
+      "innate knowledge",
+      "natural power of judgement",
+      "knowledge in act and in potency",
+      "matter and form",
+      "habit of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e184-d1e216": {
+    "summary": "Distinguishes two ways of acquiring, natural and rational. As the unimpeded eye cannot but receive species and see, so the intellect, with no innate species, naturally receives its first species through the agent intellect, forms its first concepts and at once sees the truth of the principles by its natural judgement. The habit of principles is thus acquired, but naturally; conclusions and their habits are acquired by reasoning, and only these are called acquired in the proper sense. The last sentence breaks off and runs on in the next paragraph.",
+    "claims": [
+      "The habit of first principles is not innate but naturally acquired, as the eye naturally receives colours.",
+      "Conclusions and their habits are acquired by rational inquiry and so are acquired in the proper sense."
+    ],
+    "concepts": [
+      "first principles",
+      "natural acquisition",
+      "habit of principles",
+      "agent intellect",
+      "rational inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e184-d1e170"
+      ]
+    }
+  },
+  "vn58an-d1e184-d1e279": {
+    "summary": "Henry's answer, completing the sentence begun in the previous paragraph: the knowledge that precedes inquiry is natural and innate as far as it is the potential knowledge of the principle of knowing. The knowledge of principles, and of the conclusion in a confused and general way, is not innate but naturally acquired, and so not acquired in the proper sense, since it is not sought by inquiry as knowledge of the conclusion is.",
+    "claims": [
+      "Potential knowledge before inquiry is innate, but actual knowledge of principles and confused knowledge of the conclusion are naturally acquired."
+    ],
+    "concepts": [
+      "innate knowledge",
+      "natural acquisition",
+      "first principles",
+      "confused and distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e184-d1e170",
+        "vn58an-d1e184-d1e216"
+      ]
+    }
+  },
+  "vn58an-d1e184-d1e301": {
+    "summary": "Reply to the first argument: that the mind is at first without knowledge is true of habitual and actual knowledge, not of potential. In relation to habits of knowledge the soul is a blank tablet, but one smoothed and fit both to receive everything and to judge of what it has received. In all that precedes inquiry sense and intellect are alike, except that sense does not grasp truth and no habit is generated in it.",
+    "claims": [
+      "The soul is a blank tablet fit both to receive all knowledge and to judge what it receives."
+    ],
+    "concepts": [
+      "blank tablet",
+      "natural power of judgement",
+      "intellect and sense",
+      "innate knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e184-d1e110",
+        "vn58an-d1e184-d1e170"
+      ]
+    }
+  },
+  "vn58an-d1e184-d1e324": {
+    "summary": "Reply to the second argument: no actual or habitual knowledge precedes that of the principles, which is naturally acquired; only innate potential knowledge precedes it.",
+    "claims": [
+      "Only innate potential knowledge precedes the knowledge of principles."
+    ],
+    "concepts": [
+      "first principles",
+      "innate knowledge",
+      "natural acquisition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e184-d1e126",
+        "vn58an-d1e184-d1e170"
+      ]
+    }
+  },
+  "vn58an-d1e184-d1e333": {
+    "summary": "Reply to the third argument: the same solution answers it, since it proceeds in the same way.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e184-d1e137",
+        "vn58an-d1e184-d1e324"
+      ]
+    }
+  },
+  "vn58an-d1e184-d1e336": {
+    "summary": "Reply to the argument to the contrary: knowledge corresponds to the kind of desire. The purely natural desire to know comes from potential knowledge, by which we are born able to know, before anything is received; the desire that is partly rational comes from actual knowledge, imperfect and general, and seeks to know the thing perfectly and in particular.",
+    "claims": [
+      "The purely natural desire to know comes from innate potential knowledge, the partly rational desire from imperfect actual knowledge."
+    ],
+    "concepts": [
+      "natural desire to know",
+      "knowledge in act and in potency",
+      "innate knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e184-d1e149",
+        "vn58an-d1e184-d1e170"
+      ]
+    }
+  }
+}

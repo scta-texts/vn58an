@@ -1,0 +1,176 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e161.xml"
+  },
+  "vn58an-d1e161": {
+    "summary": "Can someone who acquires knowledge alone be said to teach themselves? Henry says not. 'Teacher' means one who acts from perfect knowledge already possessed, whereas a learner has it only in potency, and no one can have and lack the same knowledge in the same respect. The self-taught are causes of their own knowledge, as of their virtue, and may be said to learn from themselves, but not to be taught by themselves.",
+    "claims": [
+      "A teacher must actually have the knowledge that is taught, whereas a learner has it only in potency.",
+      "No one teaches themselves, though one can cause knowledge in oneself.",
+      "To learn is wider than to be taught."
+    ],
+    "concepts": [
+      "self-teaching",
+      "definition of teacher",
+      "potency and act",
+      "cause of knowledge",
+      "learning"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e161-d1e110",
+        "vn58an-d1e161-d1e139",
+        "vn58an-d1e161-d1e151",
+        "vn58an-d1e161-d1e156",
+        "vn58an-d1e161-d1e167",
+        "vn58an-d1e161-d1e210",
+        "vn58an-d1e161-d1e245",
+        "vn58an-d1e161-d1e250"
+      ]
+    }
+  },
+  "vn58an-d1e161-d1e110": {
+    "summary": "First argument that those who acquire knowledge by themselves can be said to teach themselves: an action belongs more to its principal than to its instrumental cause. The outside teacher, who only offers signs, is like an instrument of the agent intellect; if that teacher is truly called a teacher, much more is the agent intellect, and so the person whose intellect it is.",
+    "claims": [],
+    "concepts": [
+      "self-teaching",
+      "agent intellect",
+      "principal and instrumental causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e161-d1e139": {
+    "summary": "Second argument for self-teaching: the principal teacher is the one who makes the learner certain of the truth known, and people do this for themselves, by the judgement of natural reason, more than any outsider does.",
+    "claims": [],
+    "concepts": [
+      "self-teaching",
+      "certainty",
+      "judgement of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e161-d1e151": {
+    "summary": "Third argument for self-teaching: as those who exercise themselves well cause their own virtue, so those who inquire diligently cause their own knowledge, and the cause of knowledge is said to teach.",
+    "claims": [],
+    "concepts": [
+      "self-teaching",
+      "cause of knowledge",
+      "virtue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e161-d1e156": {
+    "summary": "Argument to the contrary, a bare citation of Aristotle: it is impossible for the one who teaches to be learning.",
+    "claims": [],
+    "concepts": [
+      "self-teaching",
+      "teaching",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e161-d1e167": {
+    "summary": "Henry's answer turns on what 'teacher' means. Every agent must actually have the form by which it acts, and 'teacher' names someone with the complete character of an active principle in respect of knowledge, who actually has perfect knowledge. A learner as such has it only in potency, and act and potency in the same respect cannot be together. So no one who acquires knowledge by themselves can be said to teach themselves.",
+    "claims": [
+      "A teacher, by the meaning of the name, must actually have the knowledge that is taught.",
+      "No one can be both teacher and learner of the same thing, so no one who acquires knowledge alone teaches themselves."
+    ],
+    "concepts": [
+      "definition of teacher",
+      "potency and act",
+      "self-teaching",
+      "learning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e161-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e161-d1e210": {
+    "summary": "Reply to the first argument: to be a cause of teaching is not the same as to be a teacher. The intellect does act more principally in the self-taught, but without already having the form of the knowledge, whereas the outside teacher acts from that form. The inner agent is called a teacher only in an improper sense. 'To learn' is also wider than 'to be taught': one can learn from oneself but not be taught by oneself.",
+    "claims": [
+      "To be the principal cause of learning is not to be a teacher, who must act from the form of knowledge already possessed.",
+      "One can learn from oneself but cannot be taught by oneself."
+    ],
+    "concepts": [
+      "definition of teacher",
+      "cause of knowledge",
+      "agent intellect",
+      "learning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e161-d1e110",
+        "vn58an-d1e161-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e161-d1e245": {
+    "summary": "Reply to the second argument: it is answered in the same way as the first.",
+    "claims": [],
+    "concepts": [
+      "self-teaching",
+      "judgement of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e161-d1e139",
+        "vn58an-d1e161-d1e210"
+      ]
+    }
+  },
+  "vn58an-d1e161-d1e250": {
+    "summary": "Reply to the third argument: people do cause their own knowledge, as they do virtue, but it does not follow that they teach themselves. One may have something in one way and cause it in oneself in another, as someone with universal knowledge may cause particular knowledge, and a physician who has health in the knowledge of the art causes it in their own body. But a teacher must cause knowledge in the very respect in which they have it, and no one both has it and lacks it in that respect.",
+    "claims": [
+      "One can be the cause of one's own knowledge without being one's own teacher.",
+      "One who has knowledge in the universal can cause in themselves knowledge in the particular."
+    ],
+    "concepts": [
+      "cause of knowledge",
+      "self-teaching",
+      "healing analogy",
+      "universal and particular knowledge",
+      "virtue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e161-d1e151",
+        "vn58an-d1e161-d1e167"
+      ]
+    }
+  }
+}

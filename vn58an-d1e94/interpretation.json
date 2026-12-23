@@ -1,0 +1,409 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:05Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e94.xml"
+  },
+  "vn58an-d1e94": {
+    "summary": "Does one who knows other things by the divine light know that light itself? Henry answers that in this life the light is only a means of knowing pure truth, not an object seen, and that what is only a means is not itself known. Using the analogy of bodily sight, he explains that God acts in the mind as light, form and exemplar, shining obliquely through the species of things, and that the created and eternal exemplars together form the word of truth in the mind. Texts in which Augustine says that we see this light mean that we reach it in its impression on our mental word, or as a means of knowing.",
+    "claims": [
+      "The divine light by which pure truth is known is only a means of knowing, not itself an object seen in this life.",
+      "God acts in the mind as light, as form and as exemplar, by intimate presence and not by inhering.",
+      "The species taken from the thing and the eternal exemplar together form the perfect word of truth.",
+      "The divine light is known in this life only in the likeness it impresses on the mental word."
+    ],
+    "concepts": [
+      "divine light",
+      "means of knowing",
+      "divine exemplar",
+      "mental word",
+      "oblique illumination",
+      "analogy of light"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e94-d1e110",
+        "vn58an-d1e94-d1e127",
+        "vn58an-d1e94-d1e137",
+        "vn58an-d1e94-d1e149",
+        "vn58an-d1e94-d1e161",
+        "vn58an-d1e94-d1e171",
+        "vn58an-d1e94-d1e181",
+        "vn58an-d1e94-d1e190",
+        "vn58an-d1e94-d1e248",
+        "vn58an-d1e94-d1e283",
+        "vn58an-d1e94-d1e322",
+        "vn58an-d1e94-d1e478",
+        "vn58an-d1e94-d1e615",
+        "vn58an-d1e94-d1e727",
+        "vn58an-d1e94-d1e745",
+        "vn58an-d1e94-d1e750",
+        "vn58an-d1e94-d1e766",
+        "vn58an-d1e94-d1e771",
+        "vn58an-d1e94-d1e782"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e110": {
+    "summary": "First argument that whoever knows something by special divine illumination also knows the light itself: Augustine says that in the art by which temporal things were made we see with the mind's eye the form according to which we exist, and that art is the divine light, in which everything intelligible shines.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "divine art",
+      "vision of the divine light",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e94-d1e127": {
+    "summary": "Second argument that the light itself is known, from Augustine's De vera religione: the human mind, though changeable, has been granted to see the wholly unchangeable law of all the arts (the print has 'light' for 'law'); and if it sees it, it knows it.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "law of the arts",
+      "unchangeable truth",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e94-d1e137": {
+    "summary": "Third argument that the light itself is known: Augustine says on John that a light shows both other things and itself; since nothing else can be seen without it, it does not fail to disclose itself.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "self-manifestation of light",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e94-d1e149": {
+    "summary": "Fourth argument that the light itself is known: Augustine tells us to learn from ordinary light how the intelligible light behaves. But ordinary light cannot be a means of seeing other things without itself being seen, since it is the first visible thing.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "corporeal light",
+      "analogy of light",
+      "vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e137"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e161": {
+    "summary": "Fifth argument that the light itself is known, a bare citation of Augustine's De Trinitate IX: we judge of things according to that form, and we discern the form itself by the gaze of the rational mind, in simple understanding.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "judgement",
+      "mental vision",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e94-d1e171": {
+    "summary": "Sixth argument that the light itself is known: Augustine writes to Consentius that with the mind we see the very light by which we discern all these things, and that it is as certain to us as it makes certain what we see by it.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "certainty",
+      "mental vision",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e94-d1e181": {
+    "summary": "Argument to the contrary, from Augustine's letter to Italica on 1 Cor 4:5: only when the Lord comes will the mind be fit to see that light, and it is not so yet.",
+    "claims": [],
+    "concepts": [
+      "divine light",
+      "beatific vision",
+      "present life",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e94-d1e190": {
+    "summary": "Henry's answer: only what stands to a cognitive power as its object can be said to be known in itself, not what serves only as the means of knowing something else, like the species in the eye or intellect. The divine light by which the mind knows simple or pure truth is only a means of understanding, so it makes other things seen without itself being seen. The first reason is from the light itself: it is a means of knowing not under a general divine attribute, which we can know in this life, but as the divine substance and uncreated art, which cannot be an object without the light of glory or special grace. Even the wicked and the devil see many pure truths in it.",
+    "claims": [
+      "What is only a means of knowing something else is not itself known.",
+      "The divine light by which pure truth is known is only a means of understanding, not an object seen.",
+      "The means of knowing pure truth is the divine substance itself as uncreated art, which cannot be seen as an object without the light of glory or special grace."
+    ],
+    "concepts": [
+      "means of knowing",
+      "object of cognition",
+      "divine light",
+      "divine essence",
+      "light of glory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e181"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e248": {
+    "summary": "Begins the second reason, from the manner of illumination, by comparison with bodily sight. For the eye to see something other than light, three things are needed on the part of the object: light, which sharpens the organ; the species of colour, which moves it to look; and the shape, which determines it to discern. Three things on God's part correspond to these in our understanding of pure truth. Without the light, colour could not act on the eye.",
+    "claims": [
+      "Bodily vision requires light to sharpen the organ, colour to move it and shape to make it discern.",
+      "Three things on God's part correspond to these in our understanding of pure truth."
+    ],
+    "concepts": [
+      "corporeal vision",
+      "light",
+      "species of colour",
+      "analogy of light",
+      "mode of illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e190"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e283": {
+    "summary": "Explains how light may reach the eye. In direct line from its source it makes itself seen as well as other things; obliquely, falling first on a coloured thing and coming with the colour to the eye, it makes only other things seen. The species of colour likewise moves the eye only in a direct line from the coloured surface, and it is the shape carried with the colour that makes the thing discerned as distinct from others.",
+    "claims": [
+      "Light that reaches the eye obliquely by way of a coloured thing makes other things seen but not itself.",
+      "It is the shape of a coloured body, carried by its colour, that makes the thing seen distinct from others."
+    ],
+    "concepts": [
+      "direct and oblique light",
+      "corporeal vision",
+      "species of colour",
+      "shape",
+      "discernment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e248"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e322": {
+    "summary": "Applies the three elements to God, who acts in the mind as light that sharpens its gaze, as form that moves it to look and as character that configures it to discern, not by inhering in it but by entering it intimately, as only the Creator can. As light he heals the mind's eye of evil affections and phantasms: some, being sound, turn to it at once, others must be led step by step through creatures. When this light shines directly it makes the divine essence itself seen as an object, which is impossible in this life for the infirm mind.",
+    "claims": [
+      "God is the means of understanding as light, as form and as exemplar or character.",
+      "God acts in the mind not by inhering in it but by being intimately present within it.",
+      "When the divine light shines directly it shows the divine essence as an object, which the mind cannot sustain in this life."
+    ],
+    "concepts": [
+      "divine light",
+      "intimate presence of God",
+      "purification of the mind",
+      "vision of the divine essence",
+      "Plato"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e248",
+        "vn58an-d1e94-d1e283"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e478": {
+    "summary": "Completes the comparison. In the common course of this life the divine light shines as it were obliquely, first on the species of things and with them on the mind, and so shows other things and not itself. As form it gives only indistinct knowledge; as exemplar, through the eternal rules, it impresses on the mind a word most like the thing's own truth, and in this the immediate and perfect ground of knowing pure truth is the divine essence as art. Yet the exemplar taken from the thing is also necessary, for without a species we can conceive nothing in this life: Peter could not have recognized Moses at the transfiguration without a special revelation.",
+    "claims": [
+      "In this life the divine light shines on the mind obliquely, through the species of things, and so shows other things and not itself.",
+      "The immediate and perfect ground of knowing pure truth is the divine essence as the exemplar or art of things.",
+      "The exemplar taken from the thing is also necessary, for in this life the intellect can conceive nothing without a species."
+    ],
+    "concepts": [
+      "oblique illumination",
+      "divine exemplar",
+      "mental word",
+      "intelligible species",
+      "eternal rules"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e322",
+        "vn58an-d1e94-d1e283",
+        "vn58an-d1e94-d1e190"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e615": {
+    "summary": "Explains how the word of truth is formed from two exemplars that together make one ground of understanding: the species taken from the thing, which inheres in the mind and gives the word its material and incomplete element, and the eternal exemplar, present in the mind without inhering, which gives its formal completion. The same idea thus seals both thing and mind with truth, like one seal in two pieces of wax. Hence it is a mistake to reduce Augustine's eternal rules to first principles impressed on us and to admit no further impression of the eternal light: the natural light suffices only if the eternal light kindles it.",
+    "claims": [
+      "The perfect mental word is formed by two exemplars together, the created one giving its matter and the eternal one its form.",
+      "The same divine idea seals the thing with its truth in being and the mind with its truth in knowing.",
+      "It is wrong to reduce illumination to the natural light and the first principles without a further impression from the eternal light."
+    ],
+    "concepts": [
+      "two exemplars",
+      "mental word",
+      "seal and wax",
+      "natural light of the intellect",
+      "divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e478"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e727": {
+    "summary": "Reply to the first argument: we see the form in the divine art as in a means of seeing, not in itself, but in the image of it that it impresses on our mental word. Augustine says accordingly that when we know God a likeness of God comes to be in us, though an inferior one.",
+    "claims": [
+      "We see the divine art not in itself but in the likeness it impresses on our mental word."
+    ],
+    "concepts": [
+      "divine art",
+      "mental word",
+      "likeness of God",
+      "means of knowing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e110",
+        "vn58an-d1e94-d1e615"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e745": {
+    "summary": "Reply to the second argument: the mind is granted to see that art in what the art has impressed on it, as a seal is seen in its image in the wax.",
+    "claims": [
+      "The divine art is seen only in what it impresses on the mind."
+    ],
+    "concepts": [
+      "divine art",
+      "seal and wax",
+      "impression of uncreated truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e127",
+        "vn58an-d1e94-d1e727"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e750": {
+    "summary": "Reply to the third argument: material light shows itself by natural necessity, so in showing other things it cannot remain hidden. The divine light shows itself only voluntarily, when and to whom it wills, and can therefore be a means of seeing other things without showing itself. This is not from any defect in it; it does not will to show itself except to those who are disposed.",
+    "claims": [
+      "The divine light shows itself only by its will and so can make other things seen without being seen itself."
+    ],
+    "concepts": [
+      "divine light",
+      "divine freedom",
+      "corporeal light",
+      "self-manifestation of light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e137"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e766": {
+    "summary": "Reply to the fourth argument: by the same reasoning, the likeness between the two lights, ordinary and divine, does not hold in every respect.",
+    "claims": [
+      "The comparison of divine with corporeal light does not hold in every respect."
+    ],
+    "concepts": [
+      "analogy of light",
+      "divine light",
+      "corporeal light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e149",
+        "vn58an-d1e94-d1e750"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e771": {
+    "summary": "Reply to the fifth argument: we discern that light not in itself but in what it impresses. Alternatively, 'to discern' is used broadly, here and in similar texts, for reaching something with the intellect in any way, as object or as means of knowing; in seeing other things by this light we reach it only as a means of knowing.",
+    "claims": [
+      "In texts such as Augustine's, 'to discern the light' can mean to reach it as a means of knowing, not as an object."
+    ],
+    "concepts": [
+      "means of knowing",
+      "mental vision",
+      "impression of uncreated truth",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e161",
+        "vn58an-d1e94-d1e190"
+      ]
+    }
+  },
+  "vn58an-d1e94-d1e782": {
+    "summary": "Reply to the sixth argument: the light is as certain to us as what it makes certain, but in a different way. Other things are known in their own nature, the light only in the mental word it impresses. Such certainty is had, as Augustine himself adds, through a mirror and in an enigma.",
+    "claims": [
+      "The divine light is known to us in this life only in the word it impresses, that is, through a mirror and in an enigma."
+    ],
+    "concepts": [
+      "certainty",
+      "mirror and enigma",
+      "mental word",
+      "divine light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e94-d1e171"
+      ]
+    }
+  }
+}

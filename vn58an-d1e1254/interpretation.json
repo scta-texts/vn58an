@@ -1,0 +1,158 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1254.xml"
+  },
+  "vn58an-d1e1254": {
+    "summary": "Asks whether theology should be expounded at all. Henry answers that it must be, because Scripture was handed down wrapped in mysteries, seems absurd in places on the surface, and has been perverted by heretics. The expositor may draw out what lies hidden in the sense but may add nothing foreign to it, and must rely on grace and not on talent alone.",
+    "claims": [
+      "Sacred Scripture must be expounded.",
+      "Exposition may bring out what is latent in Scripture's sense but may not add what is foreign to it.",
+      "Sound exposition depends on divine grace."
+    ],
+    "concepts": [
+      "exposition",
+      "obscurity of Scripture",
+      "rule of faith",
+      "heresy",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1254-d1e110",
+        "vn58an-d1e1254-d1e121",
+        "vn58an-d1e1254-d1e136",
+        "vn58an-d1e1254-d1e148",
+        "vn58an-d1e1254-d1e158",
+        "vn58an-d1e1254-d1e248",
+        "vn58an-d1e1254-d1e277"
+      ]
+    }
+  },
+  "vn58an-d1e1254-d1e110": {
+    "summary": "First argument that this science should not be expounded: John Damascene says we receive what the law, prophets, apostles and evangelists handed down and ask nothing beyond it, but an expositor must ask for something beyond.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "tradition",
+      "limits of inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1254-d1e121": {
+    "summary": "Second argument against exposition: Chrysostom, on the conception by the Holy Spirit, tells us to accept what is revealed and not to search out what is hidden, which is exactly what an expositor does.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "revelation",
+      "limits of inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1254-d1e136": {
+    "summary": "Third argument against exposition: Jerome warns against hurrying to understand before the Lord explains, and whoever expounds a text the Lord did not expound seems to do just that.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "understanding of Scripture",
+      "divine teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1254-d1e148": {
+    "summary": "Argument to the contrary from Augustine: there is no point in hearing Scripture if it is not expounded; since it is to be heard, it is also to be expounded.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "hearing of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1254-d1e158": {
+    "summary": "Henry's determination: Scripture must be expounded, because it was handed down wrapped in mysteries, so that its spiritual and even its literal sense is often obscure and the letter may seem absurd at first sight. Augustine and Gregory show that exposition opens what is hidden and that an apparent absurdity or contradiction in the letter urges the reader inward, as with Job cursing his day. A further cause compelled the holy expositors: the obstinacy of heretics, who perverted obscure passages and forced the faithful doctors to answer.",
+    "claims": [
+      "Sacred Scripture must be expounded, because its mode of handing down leaves its senses often obscure.",
+      "Apparent absurdity in the letter is a sign that a deeper sense must be sought.",
+      "The errors of heretics made it necessary for the doctors to expound Scripture."
+    ],
+    "concepts": [
+      "exposition",
+      "obscurity of Scripture",
+      "letter and spiritual sense",
+      "heresy",
+      "apparent absurdity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1254-d1e148"
+      ]
+    }
+  },
+  "vn58an-d1e1254-d1e248": {
+    "summary": "Reply to the first two arguments, distinguishing two ways of going 'beyond' what is handed down. What lies beyond both the letter and its hidden sense must not be sought, since it is irrelevant or contrary to the rule of faith; this is what the authorities forbid. What lies beyond the open letter but within its hidden sense must be sought, for such exposition supplies what was latent and adds nothing foreign.",
+    "claims": [
+      "Exposition may go beyond what the letter expresses, but not beyond what is latent in its sense.",
+      "What is latent neither in the letter nor in its sense is either irrelevant to the faith or contrary to it."
+    ],
+    "concepts": [
+      "exposition",
+      "rule of faith",
+      "latent sense",
+      "limits of inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1254-d1e110",
+        "vn58an-d1e1254-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e1254-d1e277": {
+    "summary": "Reply to the third argument (the text names Chrysostom, though the third argument cited Jerome): the warning holds against those who trust their own natural wit and presume to grasp Scripture without grace. Whoever inquires devoutly and modestly is presumed to have the help of grace, and so does not inquire without the Lord explaining.",
+    "claims": [
+      "To seek the understanding of Scripture by natural talent alone, without grace, is presumption.",
+      "Devout and modest inquiry, aided by grace, counts as learning from the Lord's own explanation."
+    ],
+    "concepts": [
+      "grace",
+      "presumption",
+      "understanding of Scripture",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1254-d1e136"
+      ]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e819.xml"
+  },
+  "vn58an-d1e819": {
+    "summary": "Is Scripture completely written in the two testaments? Against the opinion ascribed to Joachim of a coming gospel of the Holy Spirit, Henry holds that it is: the Spirit was given to the apostles, and Christ taught a justice beyond which nothing more perfect can be conceived. The understanding of Scripture, however, keeps growing, since the apostles and after them the doctors explain and apply what the gospel contains, until the end of the world.",
+    "claims": [
+      "Scripture is complete in the two testaments and no third testament is to be expected.",
+      "The state of the new law is the most perfect possible in this life and will last to its end.",
+      "The understanding of Scripture grows continually through the work of the doctors, who apply the gospel's own art of exposition."
+    ],
+    "concepts": [
+      "completeness of Scripture",
+      "Joachim of Fiore",
+      "new law",
+      "interpretation of Scripture",
+      "growth of understanding"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e819-d1e110",
+        "vn58an-d1e819-d1e134",
+        "vn58an-d1e819-d1e151",
+        "vn58an-d1e819-d1e162",
+        "vn58an-d1e819-d1e202",
+        "vn58an-d1e819-d1e236",
+        "vn58an-d1e819-d1e309",
+        "vn58an-d1e819-d1e368"
+      ]
+    }
+  },
+  "vn58an-d1e819-d1e110": {
+    "summary": "First objection: Scripture is not completely written in the two testaments, and a third part remains to be written. What is imperfect awaits perfection from something of its own kind; Scripture is imperfect, since Paul says we know in part, and knowledge of the future life is of another kind, so its perfection must come from a further science of this life.",
+    "claims": [],
+    "concepts": [
+      "completeness of Scripture",
+      "imperfect knowledge",
+      "third testament"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e819-d1e134": {
+    "summary": "Second objection: Christ promised that the Spirit would teach the disciples all truth, including what they could not yet bear. But the New Testament gives only what Christ said and did, and not even all of that, so something remains to be announced by the Holy Spirit for the completeness of Scripture.",
+    "claims": [],
+    "concepts": [
+      "completeness of Scripture",
+      "Holy Spirit",
+      "promise of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e819-d1e151": {
+    "summary": "Argument to the contrary: anything still to be written would deserve the name of gospel, as a better announcement of things to come, but Paul says that there is no other gospel.",
+    "claims": [],
+    "concepts": [
+      "completeness of Scripture",
+      "gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e819-d1e162": {
+    "summary": "Henry reports the opinion ascribed to Abbot Joachim that the promise of the Spirit was not yet fulfilled in the time of the apostles and that the Spirit would found a new gospel, so that three testaments would match the three divine persons and three ages. He sets it beside the claims of Mani and Muhammad, and holds that Paul foresaw and condemned all who want to add new writings to the gospel. He finds two errors in it: that the promise was not fulfilled in the apostles, and that a new gospel is needed to perfect that of Christ.",
+    "claims": [
+      "The opinion that the Holy Spirit will establish a new and more perfect gospel is an error condemned by Paul.",
+      "The error is twofold: denying that the promise of the Spirit was fulfilled in the apostles, and holding that Christ's gospel needs completion by another."
+    ],
+    "concepts": [
+      "Joachim of Fiore",
+      "third testament",
+      "Holy Spirit",
+      "gospel",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e819-d1e110",
+        "vn58an-d1e819-d1e134"
+      ]
+    }
+  },
+  "vn58an-d1e819-d1e202": {
+    "summary": "Against the first error Henry collects texts from John, Luke and Acts to show that Christ promised the Spirit to the apostles themselves, soon, and that the promise was fulfilled at Pentecost. Because this refutes them so plainly, some denied that Acts belongs to the canon; Augustine answers that he must believe that book if he believes the gospel, since the same Catholic authority commends both.",
+    "claims": [
+      "The promise of the Holy Spirit was fulfilled in the apostles at Pentecost.",
+      "The Acts of the Apostles belongs to the canon on the same Catholic authority as the gospel."
+    ],
+    "concepts": [
+      "promise of the Spirit",
+      "Pentecost",
+      "canon of Scripture",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e819-d1e162"
+      ]
+    }
+  },
+  "vn58an-d1e819-d1e236": {
+    "summary": "Against the second error Henry argues that Christ would not have fulfilled the law if anything had been left to add. Christ taught the highest degree of justice, to return the greatest good for the greatest evil by laying down one's life for one's enemies, beyond which nothing more perfect can be conceived. The gospel therefore joins us immediately to the last end, and no state of this life can be more perfect than that of the new law, which follows the laws of nature and of Moses and will last to the end. Scripture is perfect in itself and most perfectly written.",
+    "claims": [
+      "Christ taught the highest degree of justice, beyond which nothing more perfect can be conceived.",
+      "No state of this life can be more perfect than that of the new law, which will last to the end of the world.",
+      "Scripture is so perfectly written that nothing remains to be written."
+    ],
+    "concepts": [
+      "completeness of Scripture",
+      "new law",
+      "love of enemies",
+      "justice",
+      "three laws"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e819-d1e162"
+      ]
+    }
+  },
+  "vn58an-d1e819-d1e309": {
+    "summary": "Reply to the first objection: a thing may be imperfect by lacking what is found in something more perfect, as a plant lacks sense, or by lacking what its own kind should have, as a blind person lacks sight. Scripture is imperfect in the first way compared with open vision, and such imperfection is not completed but done away with when the perfect comes. In the second way the Old Testament was imperfect and was perfected by the New, but the science made up of both lacks nothing of the knowledge proper to this life. Origen is cited against accepting any third Scripture.",
+    "claims": [
+      "Compared with the open vision of God Scripture is imperfect, but this imperfection is to be done away with, not completed by a further Scripture.",
+      "The Old Testament was imperfect in its own kind and was perfected by the New.",
+      "The science made up of both testaments lacks nothing that belongs to human knowledge in this life."
+    ],
+    "concepts": [
+      "completeness of Scripture",
+      "imperfection",
+      "privation",
+      "vision of God",
+      "Old and New Testament"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e819-d1e110",
+        "vn58an-d1e819-d1e236"
+      ]
+    }
+  },
+  "vn58an-d1e819-d1e368": {
+    "summary": "Reply to the second objection: the Spirit was promised not to teach another truth but to explain Christ's, so the gospel contains all truth formally though not materially. The gospel fulfils the Old Testament by interpreting its ceremonies spiritually and completing its moral precepts, whereas the teaching of the apostles only explains the gospel and applies its art to more matters. The Catholic doctors stand to the canon in the same way, though without equal authority, because it is not established that they spoke in the Holy Spirit as the apostles did. They must go on expounding until the end of the world and not be content with old expositions, provided that new findings keep to the rule of what has been found. Understanding of Scripture thus grows continually until the world ends.",
+    "claims": [
+      "The gospel contains formally, though not materially, all the truth that the Holy Spirit was to teach.",
+      "The teaching of the apostles explains the gospel and applies it to more matters but does not complete it as the gospel completed the Old Testament.",
+      "Catholic doctors must continue to expound Scripture until the end of the world, following the rule of what has already been found, though without the authority of the apostles."
+    ],
+    "concepts": [
+      "interpretation of Scripture",
+      "apostolic teaching",
+      "doctors of the Church",
+      "growth of understanding",
+      "promise of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e819-d1e134",
+        "vn58an-d1e819-d1e202"
+      ]
+    }
+  }
+}

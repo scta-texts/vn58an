@@ -1,0 +1,139 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1459.xml"
+  },
+  "vn58an-d1e1459": {
+    "summary": "Asks whether one can expound theology without special divine illumination. Henry says no: an expositor must actually understand what he expounds, and understanding the objects of faith requires a special light added to the light of faith. Learning is necessary but not enough.",
+    "claims": [
+      "No one can expound this science without a special divine illumination added to the light of faith.",
+      "Faith alone holds its object in obscurity; a further light is needed for understanding and exposition."
+    ],
+    "concepts": [
+      "special divine illumination",
+      "light of faith",
+      "understanding of faith",
+      "expositor of theology",
+      "learning of the expositor"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1459-d1e110",
+        "vn58an-d1e1459-d1e128",
+        "vn58an-d1e1459-d1e139",
+        "vn58an-d1e1459-d1e144",
+        "vn58an-d1e1459-d1e200",
+        "vn58an-d1e1459-d1e216"
+      ]
+    }
+  },
+  "vn58an-d1e1459-d1e110": {
+    "summary": "First argument that Scripture can be expounded without special divine illumination: Deuteronomy, cited by Paul of the word of faith, says that the command is not above you but near you, and what needs special illumination would be far off.",
+    "claims": [],
+    "concepts": [
+      "special divine illumination",
+      "word of faith",
+      "expositor of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1459-d1e128": {
+    "summary": "Second argument: Augustine lists what an expositor needs, and a believer can gain all of it by study without special grace.",
+    "claims": [],
+    "concepts": [
+      "learning of the expositor",
+      "special divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1459-d1e139": {
+    "summary": "Argument to the contrary: 2 Peter says holy men spoke by inspiration of the Holy Spirit, and the Gloss adds that this is said so that no one may expound the Scriptures at will.",
+    "claims": [],
+    "concepts": [
+      "inspiration of Scripture",
+      "special divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1459-d1e144": {
+    "summary": "Henry's determination: no one can expound a science without right judgment about its contents, and so without actually understanding them, since a teacher brings the learner from potency to act only by being in act. But it was shown above that understanding the contents of this science requires a special divine light added to the light of faith. Without that illumination, therefore, no one can expound it, and it is expounded by the same Spirit by which it was given.",
+    "claims": [
+      "No one can expound a science whose contents he does not actually understand.",
+      "Understanding the contents of this science requires a special divine illumination added to the light of faith.",
+      "Without a special divine illumination added to faith no one can expound this science.",
+      "Scripture is to be expounded by the same Spirit by which it was given."
+    ],
+    "concepts": [
+      "special divine illumination",
+      "light of faith",
+      "understanding of faith",
+      "potency and act",
+      "expositor of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1459-d1e139"
+      ]
+    }
+  },
+  "vn58an-d1e1459-d1e200": {
+    "summary": "Reply to the first argument, distinguishing what is near from what is within. The word of natural wisdom is within, since natural inquiry can conceive it. The word of faith is not within, but it is near, since grace makes it easy to conceive: common grace enough to hold it by faith in pure obscurity, and further special grace to understand it with some clarity and expound it.",
+    "claims": [
+      "The word of faith is not within natural reach, but is near, because grace makes it easy to conceive.",
+      "The common grace of faith suffices for belief in obscurity; a further special grace is needed for some clarity of understanding and for exposition."
+    ],
+    "concepts": [
+      "word of faith",
+      "special divine illumination",
+      "grace",
+      "obscurity of faith",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1459-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1459-d1e216": {
+    "summary": "Reply to the second argument: knowledge of languages and things is required in an expositor but is not enough alone; special grace is needed as well.",
+    "claims": [
+      "Learning is necessary but not sufficient for expounding Scripture; special grace is also required."
+    ],
+    "concepts": [
+      "learning of the expositor",
+      "special divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1459-d1e128"
+      ]
+    }
+  }
+}

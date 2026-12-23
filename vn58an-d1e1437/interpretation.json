@@ -1,0 +1,166 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1437.xml"
+  },
+  "vn58an-d1e1437": {
+    "summary": "Asks whether a human being can expound theology. Henry says yes, in the way human beings can teach it: God is the principal author and expositor, and humans expound ministerially by rules received from him. Their expositions add nothing foreign, because whatever Scripture implies or the universal Church observes counts as said by Christ.",
+    "claims": [
+      "Human beings can expound this science as ministers, not as principal expositors.",
+      "Nothing may enter exposition that was not in some way said by Christ, in Scripture or in the tradition of the Church."
+    ],
+    "concepts": [
+      "expositor of theology",
+      "ministerial exposition",
+      "tradition of the Church",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1437-d1e110",
+        "vn58an-d1e1437-d1e121",
+        "vn58an-d1e1437-d1e131",
+        "vn58an-d1e1437-d1e138",
+        "vn58an-d1e1437-d1e152",
+        "vn58an-d1e1437-d1e171",
+        "vn58an-d1e1437-d1e176",
+        "vn58an-d1e1437-d1e207"
+      ]
+    }
+  },
+  "vn58an-d1e1437-d1e110": {
+    "summary": "First argument that human beings may expound this science: teaching is done by expounding, and it was shown above that a human being can teach it.",
+    "claims": [],
+    "concepts": [
+      "expositor of theology",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1437-d1e121": {
+    "summary": "Second argument: Augustine recalls that Philip opened to the eunuch what was hidden in Isaiah, and this was to expound it.",
+    "claims": [],
+    "concepts": [
+      "expositor of theology",
+      "Philip and the eunuch"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1437-d1e131": {
+    "summary": "First argument to the contrary: whoever makes a law has the right to expound it, and only God made this science of divine law, since he alone knew what he expressed in its words.",
+    "claims": [],
+    "concepts": [
+      "divine law",
+      "author of Scripture",
+      "expositor of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1437-d1e138": {
+    "summary": "Second argument to the contrary: Augustine calls it rash to say what Christ left unsaid, but every exposition says something Christ did not say, since what he said is the text.",
+    "claims": [],
+    "concepts": [
+      "rashness",
+      "Christ's words",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1437-d1e152": {
+    "summary": "Henry's determination: whoever may teach a science must in some way be able to expound it. Since it was granted above that a human being is in some way a teacher of this science, he must be granted to be its expositor in the same way.",
+    "claims": [
+      "A human being can be an expositor of this science in the same way in which he can be its teacher."
+    ],
+    "concepts": [
+      "expositor of theology",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1437-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1437-d1e171": {
+    "summary": "Concedes the two arguments for the affirmative side in the sense just explained.",
+    "claims": [],
+    "concepts": [
+      "expositor of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1437-d1e110",
+        "vn58an-d1e1437-d1e121",
+        "vn58an-d1e1437-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e1437-d1e176": {
+    "summary": "Reply to the first argument to the contrary: just as human beings are only instrumental authors of this science, they are not its principal expositors, since the rules by which it was made and must be expounded are God's. They receive those rules from God and expound as his ministers. The feeding of the crowd signifies this: Christ broke the loaves, expounding Scripture in the hearts of the apostles, and the disciples set them before the crowd.",
+    "claims": [
+      "God alone is the principal author and expositor of this science; human beings are instrumental authors and ministerial expositors.",
+      "The rules for expounding Scripture are given to human beings by God."
+    ],
+    "concepts": [
+      "principal and instrumental author",
+      "ministerial exposition",
+      "expositor of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1437-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e1437-d1e207": {
+    "summary": "Reply to the second argument to the contrary: it is rash to say what Christ nowhere said, but what Scripture holds explicitly or implicitly, or what the common observance and authority of the Church hold, counts as said by Christ, whether it came down through the apostles, by a revelation the Church remembers, or by inference from Scripture. Since nothing may enter an exposition except by the rule of faith, nothing enters that Christ did not in some way say. To claim to know what he expressly kept silent, though, would be rash even if true.",
+    "claims": [
+      "What Scripture contains explicitly or implicitly, and what the universal Church observes, counts as the word of Christ.",
+      "Nothing may be brought into the exposition of Scripture that was not in some way said by Christ."
+    ],
+    "concepts": [
+      "Christ's words",
+      "tradition of the Church",
+      "rule of faith",
+      "unwritten tradition",
+      "rashness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1437-d1e138"
+      ]
+    }
+  }
+}

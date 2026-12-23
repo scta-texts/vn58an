@@ -1,0 +1,138 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1385.xml"
+  },
+  "vn58an-d1e1385": {
+    "summary": "Asks whether an exposition should be put in clear or obscure speech. Henry holds that it should be as clear as possible, since expositors write so that others may understand and do not share the authority of the sacred authors. Scripture's own obscurity had its purpose in the first handing down; the impious are excluded by withholding exposition, not by obscuring it.",
+    "claims": [
+      "Exposition should be put forward in the clearest speech possible.",
+      "The useful obscurity of Scripture is not to be imitated by its expositors."
+    ],
+    "concepts": [
+      "clear speech",
+      "obscurity of Scripture",
+      "task of the expositor",
+      "impious hearers"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1385-d1e110",
+        "vn58an-d1e1385-d1e121",
+        "vn58an-d1e1385-d1e129",
+        "vn58an-d1e1385-d1e136",
+        "vn58an-d1e1385-d1e192",
+        "vn58an-d1e1385-d1e212"
+      ]
+    }
+  },
+  "vn58an-d1e1385-d1e110": {
+    "summary": "First argument that the exposition of Scripture should be put in obscure speech: Scripture must be expounded so as to stay hidden from the impious, since what is holy is not to be given to dogs.",
+    "claims": [],
+    "concepts": [
+      "obscure speech",
+      "impious hearers",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1385-d1e121": {
+    "summary": "Second argument: a clear exposition would cheapen Scripture, which was itself not handed down in clear speech for this very reason.",
+    "claims": [],
+    "concepts": [
+      "obscure speech",
+      "obscurity of Scripture",
+      "reverence for Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1385-d1e129": {
+    "summary": "Argument to the contrary: Scripture is expounded chiefly so as to be understood, and it is best understood in clear speech.",
+    "claims": [],
+    "concepts": [
+      "clear speech",
+      "understanding of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1385-d1e136": {
+    "summary": "Henry's determination: expositors work for others, so that what readers could grasp only with difficulty may be easily understood; an exposition should therefore be so clear that it needs no further exposition. Following Augustine, he holds that expositors should not imitate the useful obscurity of the sacred authors as if they claimed equal authority, but should aim at clarity in everything. This is why expositors write at length on what the authors said briefly.",
+    "claims": [
+      "Exposition should be put forward in clear speech, so that it needs no further exposition.",
+      "Expositors should not imitate the obscurity of the sacred authors."
+    ],
+    "concepts": [
+      "clear speech",
+      "exposition",
+      "task of the expositor",
+      "obscurity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1385-d1e129"
+      ]
+    }
+  },
+  "vn58an-d1e1385-d1e192": {
+    "summary": "Reply to the first argument: exposition should be withheld from the impious, in speech and writing, but whatever is expounded for the devout should be as clear as possible. If the general condition of the time does not allow a deeper exposition because many are incapable, it should not be wholly concealed; some hints should be left from which capable readers to come can gather it.",
+    "claims": [
+      "Exposition is kept from the impious by withholding it, not by making it obscure.",
+      "Where a deeper exposition is not expedient, some indications of it should be left for capable readers."
+    ],
+    "concepts": [
+      "impious hearers",
+      "clear speech",
+      "capacity of the learner"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1385-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1385-d1e212": {
+    "summary": "Reply to the second argument: clear exposition makes Scripture more desirable, since it shows how deep an understanding lies beneath simple and obscure speech. Only in its first handing down does excessive clarity cheapen a science; hence this one was handed down obscurely, with clear passages mixed in that open the obscure ones. Augustine's reading of the Song of Songs (the Church's teeth like a shorn flock) shows that what is found through likeness and with some effort is found with more pleasure, and that almost nothing is drawn from obscure places that is not said plainly elsewhere.",
+    "claims": [
+      "Clear exposition makes Scripture more desirable, not cheaper.",
+      "Scripture was first handed down obscurely so as to tame pride and prevent boredom.",
+      "Almost nothing is found in the obscure passages of Scripture that is not said plainly elsewhere."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "clear speech",
+      "likeness and figure",
+      "pleasure in understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1385-d1e121"
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e797.xml"
+  },
+  "vn58an-d1e797": {
+    "summary": "Was theology to be written down? Henry answers that it was, but only from the time when sin had so obscured the law of nature and the light of faith that they no longer sufficed. In the state of innocence, and among the just before Moses, inner knowledge was enough; since then people need Scripture or a teacher to know the particular things to be believed.",
+    "claims": [
+      "Theology was to be written down only after the abundance of sin had obscured the inner principles of knowledge.",
+      "Adam had by nature and grace a more perfect knowledge than ours, which he could hand on.",
+      "Faith does not by itself make known each particular thing to be believed."
+    ],
+    "concepts": [
+      "writing of Scripture",
+      "law of nature",
+      "sin",
+      "state of innocence",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e797-d1e110",
+        "vn58an-d1e797-d1e126",
+        "vn58an-d1e797-d1e140",
+        "vn58an-d1e797-d1e147",
+        "vn58an-d1e797-d1e156",
+        "vn58an-d1e797-d1e350",
+        "vn58an-d1e797-d1e374",
+        "vn58an-d1e797-d1e420",
+        "vn58an-d1e797-d1e426"
+      ]
+    }
+  },
+  "vn58an-d1e797-d1e110": {
+    "summary": "First objection: theology should not have been written down, because knowledge had only by divine gift is not to be put in writing, writing being meant for learning. Theology is knowledge of faith, had only by divine light, and John says that the anointing teaches about everything.",
+    "claims": [],
+    "concepts": [
+      "writing of Scripture",
+      "faith as gift",
+      "divine light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e797-d1e126": {
+    "summary": "Second objection: what is known by the dictate of the law of nature need not be written, and theology contains only precepts of the law of nature, as the Decretum, Deuteronomy and Paul are cited to show.",
+    "claims": [],
+    "concepts": [
+      "writing of Scripture",
+      "law of nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e797-d1e140": {
+    "summary": "Third objection: if theology was to be written for human use, it should have been written for all, since God shows no partiality. But it was not written before Moses.",
+    "claims": [],
+    "concepts": [
+      "writing of Scripture",
+      "Moses",
+      "divine impartiality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e797-d1e147": {
+    "summary": "Argument to the contrary: we need writing for any knowledge that we do not have by nature, because it slips easily from memory, and theology is not in us by nature.",
+    "claims": [],
+    "concepts": [
+      "writing of Scripture",
+      "memory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e797-d1e156": {
+    "summary": "Henry replies that writing is needed only when the inner principle of knowledge no longer suffices. For morals that principle is the law of nature implanted in us, for belief the infused grace of faith. In the state of innocence, and for a time after sin, both sufficed: Adam had perfect natural knowledge and a more perfect knowledge of what is to be believed than we can have, and he could pass it on. Cassian shows that the saints before Moses kept the commandments without a written law. Only when the abundance of sin had almost erased the inner letter was it fitting to write this science, first through Moses, for memory and easier knowledge.",
+    "claims": [
+      "Writing down theology became necessary only when the inner principles, the law of nature and infused faith, no longer sufficed because of sin.",
+      "Adam had perfect natural knowledge and a more perfect knowledge of what is to be believed than we can have after sin.",
+      "In the state of innocence and immediately after sin it was not fitting to write down this science."
+    ],
+    "concepts": [
+      "writing of Scripture",
+      "law of nature",
+      "state of innocence",
+      "knowledge of Adam",
+      "sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e797-d1e126",
+        "vn58an-d1e797-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e797-d1e350": {
+    "summary": "Reply to the first objection: knowledge had by divine gift need not be written as long as the gift keeps its strength, that is, until the mind is wrapped in the darkness of sins. Chrysostom calls writing our second-best riches: God spoke directly to Noah, Abraham and Moses because he found their hearts pure, and gave letters and tablets when the whole people had fallen.",
+    "claims": [
+      "Knowledge given by God needs to be written only once sin has weakened the gift."
+    ],
+    "concepts": [
+      "writing of Scripture",
+      "faith as gift",
+      "purity of heart",
+      "sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e797-d1e110",
+        "vn58an-d1e797-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e797-d1e374": {
+    "summary": "Reply to the second objection: theology belongs to the law of nature only if nature is taken broadly, either for whatever is in us without our acquiring it, including infused principles of belief, or for a natural capacity to acquire and receive knowledge. Even so its principles had been almost erased by the rust of sins and had to be set out one by one in writing. Nor is faith enough to show us each thing to be believed; this must be read or heard from a teacher, as Cornelius, though inwardly enlightened by faith, was sent to Peter.",
+    "claims": [
+      "Theology belongs to the law of nature only in a broad sense of nature.",
+      "Faith by itself does not show us the particular things to be believed; they must be read in Scripture or heard from a teacher."
+    ],
+    "concepts": [
+      "law of nature",
+      "faith",
+      "teaching",
+      "writing of Scripture",
+      "objects of belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e797-d1e126",
+        "vn58an-d1e797-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e797-d1e420": {
+    "summary": "Reply to the third objection: theology was to be written for human use, but only for the time when it was needed.",
+    "claims": [
+      "Theology was to be written only when human beings needed it."
+    ],
+    "concepts": [
+      "writing of Scripture",
+      "human need"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e797-d1e140",
+        "vn58an-d1e797-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e797-d1e426": {
+    "summary": "Reply to the argument to the contrary: memory is weak and we need writing, but only because of the flood of sins. This was not so in the state of innocence or straight after sin, and so theology was not to be written at those times.",
+    "claims": [
+      "The weakness of memory that makes writing necessary comes from the abundance of sin."
+    ],
+    "concepts": [
+      "memory",
+      "sin",
+      "state of innocence",
+      "writing of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e797-d1e147",
+        "vn58an-d1e797-d1e156"
+      ]
+    }
+  }
+}

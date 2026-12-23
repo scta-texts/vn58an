@@ -1,0 +1,150 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1234.xml"
+  },
+  "vn58an-d1e1234": {
+    "summary": "Asks whether theology is handed down by argument or by narration. Henry holds that its first handing down is authoritative and narrative: it proposes truths above reason to be believed on divine authority. Rational understanding and defence come afterwards, through the exposition of the doctors or special illumination, and the certainty it first gives is one of adherence, not of evidence.",
+    "claims": [
+      "The first handing down of this science is authoritative and narrative, not inquisitive.",
+      "It gives the believer certainty of adherence, not certainty of evidence.",
+      "Rational inquiry into its contents belongs to later exposition."
+    ],
+    "concepts": [
+      "authority and reason",
+      "narrative mode",
+      "argumentative mode",
+      "certainty of adherence",
+      "certainty of evidence"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1234-d1e107",
+        "vn58an-d1e1234-d1e125",
+        "vn58an-d1e1234-d1e137",
+        "vn58an-d1e1234-d1e151",
+        "vn58an-d1e1234-d1e261",
+        "vn58an-d1e1234-d1e328"
+      ]
+    }
+  },
+  "vn58an-d1e1234-d1e107": {
+    "summary": "First argument that this science should be handed down by argument or inquiry: the most certain science calls for the most certain mode, and that is the inquisitive one, since Augustine says truth is best sought by question and answer.",
+    "claims": [],
+    "concepts": [
+      "argumentative mode",
+      "certainty",
+      "inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1234-d1e125": {
+    "summary": "Second argument for the argumentative mode: a science supremely necessary for salvation should be handed down in the way that best produces knowledge, and that is reasoning, since according to Augustine what we know we owe to reason.",
+    "claims": [],
+    "concepts": [
+      "argumentative mode",
+      "necessity of theology",
+      "reason",
+      "knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1234-d1e137": {
+    "summary": "Argument to the contrary: inquiry proceeds from things already known to reason, but this science concerns what exceeds reason and presupposes no such known starting points; it must therefore be handed down in another way.",
+    "claims": [],
+    "concepts": [
+      "inquiry",
+      "limits of reason",
+      "things above reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1234-d1e151": {
+    "summary": "Henry's determination. Natural reason cannot investigate what exceeds it, and although the divine author had reasons for all he taught, beginners were not fit to grasp them; it was also better that faith be won by miracles than by reasons, which would cheapen God's works in dull minds. As notice is given either by reason, which illumines the mind to understand, or by authority, which demands assent, this science was first handed down authoritatively, in simple and absolute statements proposed for belief. Hence it is called the science of faith and its mode narrative, which is why the philosophers, and Augustine before his conversion, scorned it.",
+    "claims": [
+      "The mode of handing down this science cannot be inquisitive through the discourse of natural reason.",
+      "There are only two ways of conveying knowledge: reason, which leads to understanding, and authority, which demands belief.",
+      "In its first handing down this science is authoritative and narrative, meant to win faith and not to demonstrate its contents to the intellect."
+    ],
+    "concepts": [
+      "authority and reason",
+      "narrative mode",
+      "faith",
+      "miracles",
+      "limits of reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1234-d1e137"
+      ]
+    }
+  },
+  "vn58an-d1e1234-d1e261": {
+    "summary": "Reply to the first argument, by distinguishing kinds of certainty. This science is most certain on the side of the thing known; on the side of the knower it is so only in the security and firmness of adherence, until what is believed becomes understood. A mode follows the knower's condition more than the thing's, and certainty of adherence, which rests on the authority of the first truth, calls for the authoritative mode, while inquiry produces certainty of evidence. That evidence can come here only later, through special divine illumination or rational exposition. The plain style also shows that the teaching is divine and not human.",
+    "claims": [
+      "This science is most certain on the side of the thing known, but for the knower only in firmness of adherence.",
+      "The mode of a science follows the condition of the knower more than that of the thing known.",
+      "Certainty of adherence corresponds to the authoritative mode, certainty of evidence to the inquisitive mode.",
+      "Evidence of what this science hands down comes to the learner from special divine illumination or from rational exposition, not from its first handing down."
+    ],
+    "concepts": [
+      "certainty of adherence",
+      "certainty of evidence",
+      "authority of the first truth",
+      "divine illumination",
+      "authoritative mode"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1234-d1e107",
+        "vn58an-d1e1234-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e1234-d1e328": {
+    "summary": "Reply to the second argument, distinguishing two necessities of knowing this science. The primary one, without which there is no salvation, is to hold its contents by faith, and for this it was first handed down. The secondary one is to understand them by reason, so as to help the devout and defend the faith against the impious; that is the task of exposition by later doctors, who therefore had to be trained in secular learning.",
+    "claims": [
+      "Knowing this science is primarily necessary for holding its contents by faith, which is required for salvation.",
+      "Understanding the contents by reason and defending them belongs to the exposition of later doctors, not to the first handing down."
+    ],
+    "concepts": [
+      "necessity of theology",
+      "faith",
+      "defence of the faith",
+      "exposition",
+      "secular learning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1234-d1e125",
+        "vn58an-d1e1234-d1e151"
+      ]
+    }
+  }
+}

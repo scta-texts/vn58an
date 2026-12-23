@@ -1,0 +1,44 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwa16.xml"
+  },
+  "vn58an-qwwa16": {
+    "summary": "Lists the nine questions of the article on the exposition of theology itself: its depth, number of senses, truth, method and style.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "multiple senses of Scripture",
+      "truth of exposition",
+      "reason and authority"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa16-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwa16-d1e107": {
+    "summary": "Introduces article 16, on the exposition of theology considered in itself, and lists nine questions: whether a deep exposition should be sought, whether a multiple one, whether only a fourfold one, whether a multiple one everywhere, whether truth underlies every exposition and sense, whether every true exposition is to be accepted indifferently, whether Scripture is to be expounded by rational investigation, whether exposition by reason is better than exposition by authority, and whether the exposition found should be put forward in clear speech.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "multiple senses of Scripture",
+      "truth of exposition",
+      "reason and authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

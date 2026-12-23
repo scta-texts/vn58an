@@ -1,0 +1,191 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1223.xml"
+  },
+  "vn58an-d1e1223": {
+    "summary": "Asks whether theology should be handed down in many modes or in one. Against those who assign Scripture as many modes as it has commands, promises, threats and narratives, Henry holds that this variety belongs to its matter; the mode itself is supremely uniform, because a single simple discourse carries many truths that readers take in according to their capacity.",
+    "claims": [
+      "The mode of handing down this science is of the highest simplicity and uniformity.",
+      "Diversity of matter or of readers does not make the mode of a science multiple.",
+      "One scriptural discourse contains many truths suited to different capacities."
+    ],
+    "concepts": [
+      "mode of handing down",
+      "uniformity",
+      "multiple senses of Scripture",
+      "capacity of the reader",
+      "wisdom of God"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1223-d1e110",
+        "vn58an-d1e1223-d1e121",
+        "vn58an-d1e1223-d1e129",
+        "vn58an-d1e1223-d1e145",
+        "vn58an-d1e1223-d1e191",
+        "vn58an-d1e1223-d1e217",
+        "vn58an-d1e1223-d1e335",
+        "vn58an-d1e1223-d1e364"
+      ]
+    }
+  },
+  "vn58an-d1e1223-d1e110": {
+    "summary": "First argument that the mode of this science should be multiple: Hebrews 1 says God spoke to the fathers in many ways, and this speech belongs to this science and concerns the way it is handed down.",
+    "claims": [],
+    "concepts": [
+      "mode of handing down",
+      "revelation",
+      "multiformity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1223-d1e121": {
+    "summary": "Second argument for a multiple mode: Ephesians 2 (so the print) speaks of the manifold wisdom of God made known through the Church, and wisdom could only become known as manifold through the way it is handed down.",
+    "claims": [],
+    "concepts": [
+      "wisdom of God",
+      "multiformity",
+      "mode of handing down"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1223-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1223-d1e129": {
+    "summary": "Argument to the contrary: a science's mode should suit its hearer and its matter. A carnal mind fed on the milk of faith is taught more easily and confused less by one mode, and the matter of this science is supremely simple and uniform, so a uniform mode suits both.",
+    "claims": [],
+    "concepts": [
+      "uniformity",
+      "mode of handing down",
+      "hearer of the science",
+      "milk of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1223-d1e145": {
+    "summary": "Reports and begins to refute the view of 'some' that Scripture has many modes (commanding, forbidding, counselling, threatening, promising, revealing, narrating) because God's wisdom is manifold and people's conditions differ. Henry answers that this variety belongs to the matter treated, not to the way of treating it; otherwise every science would have as many modes as it has kinds of material.",
+    "claims": [
+      "The diversity of precept, prohibition, threat and promise in Scripture belongs to its matter, not to its mode of handing down.",
+      "One and the same mode of treating can extend over diverse matters, as the ratiocinative mode does in the philosophical sciences."
+    ],
+    "concepts": [
+      "mode of handing down",
+      "matter of theology",
+      "precept and prohibition",
+      "diversity of hearers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1223-d1e110",
+        "vn58an-d1e1223-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e1223-d1e191": {
+    "summary": "Refutes the two reasons given for the multiple mode. The manifold wisdom of God does not require it, since one mode can fit any part of that wisdom and in this science nearly every utterance contains manifold wisdom through its several senses. The variety of human conditions does not require it either, since the whole science is set before every condition of people; otherwise parts would be meant for some and not others, and the same teaching would have to be repeated for each soul.",
+    "claims": [
+      "Neither the manifold wisdom of God nor the diversity of human conditions requires a multiple mode in this science.",
+      "The whole of Scripture is offered for consideration to every condition of people."
+    ],
+    "concepts": [
+      "multiple senses of Scripture",
+      "wisdom of God",
+      "diversity of hearers",
+      "uniformity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1223-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e1223-d1e217": {
+    "summary": "Henry's determination. The mode of handing down must conform to the mode of knowing, which depends on the matter (the whole of things in creation and restoration), the character of the science (laying the foundation of faith) and the varied capacity of its students. Since these cannot be treated separately for each person, one and the same discourse must contain many truths fitted to different people, so that some rest in the letter and others seek the spiritual sense beneath it; Augustine's wish about how Genesis should be written confirms this. Those who want different passages for the dull, the middling and the subtle confuse a difference in what readers grasp with a difference in what is proposed. The mode is therefore of the highest simplicity and uniformity.",
+    "claims": [
+      "The mode of handing down a science must conform to the way in which human beings can know it.",
+      "Scripture contains under one and the same discourse diverse truths suited to the diverse capacities of its readers.",
+      "The same teaching is milk of faith for some and solid food for others, because of their differing capacity.",
+      "The mode of handing down this science is of the highest simplicity and uniformity."
+    ],
+    "concepts": [
+      "uniformity",
+      "mode of handing down",
+      "mode of knowing",
+      "letter and spiritual sense",
+      "capacity of the reader"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1223-d1e129",
+        "vn58an-d1e1223-d1e145",
+        "vn58an-d1e1223-d1e191"
+      ]
+    }
+  },
+  "vn58an-d1e1223-d1e335": {
+    "summary": "Reply to the first argument: the many ways of Hebrews 1 are ways in which God revealed to different persons what was to be written (dreams, open voice, inner inspiration), not ways of writing it down. For the same reason Henry dismisses the common saying that the prophets have a 'revelatory' mode: revelation concerns how the writers received the content, and on that reckoning the whole of Scripture would be revelatory in mode.",
+    "claims": [
+      "The variety of revelation concerns the way the writers received what was to be written, not the mode of handing it down.",
+      "It is empty to assign a revelatory mode to the prophetic books in particular."
+    ],
+    "concepts": [
+      "revelation",
+      "prophecy",
+      "mode of handing down",
+      "biblical authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1223-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1223-d1e364": {
+    "summary": "Reply to the second argument: God's wisdom is manifold in what this science contains, the many wonderful works in which it is shown, not in the way the science is handed down. The Gloss's contrasts in the life of Christ, a crying infant praised by angels, illustrate the point.",
+    "claims": [
+      "The wisdom of God is manifold in the contents of Scripture, not in its mode of handing down."
+    ],
+    "concepts": [
+      "wisdom of God",
+      "contents of Scripture",
+      "mode of handing down",
+      "Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1223-d1e121"
+      ]
+    }
+  }
+}

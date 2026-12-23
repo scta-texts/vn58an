@@ -1,0 +1,363 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e631.xml"
+  },
+  "vn58an-d1e631": {
+    "summary": "Is theology universal with respect to the other sciences? Henry holds that it is, and more so than metaphysics: from its one most simple subject, God, it can extend to all things both in general and in particular, insofar as they are attributed to him. Its universality is one of consideration, primacy, exemplarity and causality, not of predication, so the other sciences do not use its principles as premises but must be ruled by them.",
+    "claims": [
+      "Theology is a universal science, more universal than metaphysics.",
+      "God, the subject of theology, is universal by exemplarity and causality and not by predication.",
+      "The other sciences must use the principles of theology as rules, not as premises for their proofs."
+    ],
+    "concepts": [
+      "universal science",
+      "metaphysics",
+      "subject of theology",
+      "attribution to God",
+      "theology as rule"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e631-d1e110",
+        "vn58an-d1e631-d1e121",
+        "vn58an-d1e631-d1e140",
+        "vn58an-d1e631-d1e152",
+        "vn58an-d1e631-d1e163",
+        "vn58an-d1e631-d1e172",
+        "vn58an-d1e631-d1e189",
+        "vn58an-d1e631-d1e202",
+        "vn58an-d1e631-d1e208",
+        "vn58an-d1e631-d1e225",
+        "vn58an-d1e631-d1e234",
+        "vn58an-d1e631-d1e256",
+        "vn58an-d1e631-d1e396",
+        "vn58an-d1e631-d1e414",
+        "vn58an-d1e631-d1e458",
+        "vn58an-d1e631-d1e563",
+        "vn58an-d1e631-d1e596",
+        "vn58an-d1e631-d1e668"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e110": {
+    "summary": "First objection, in favour of universality: a universal science contains knowledge of all things, and theology does so, for what the philosophers admire in their own writings is found in Scripture (Ambrose).",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "theology and the other sciences",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e121": {
+    "summary": "Second argument for universality: knowing belongs most to the universal science, according to Aristotle. It belongs most to theology, which is wisdom in the highest degree and knows even what is hardest for human beings.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "wisdom",
+      "theology as wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e140": {
+    "summary": "Third argument for universality: Aristotle says that if there is an immobile substance, the science of it is first philosophy and universal. God alone is that substance, and theology is about God.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "first philosophy",
+      "immobile substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e152": {
+    "summary": "Fourth argument for universality: a science that is not universal is one of the particular sciences contained under a universal one. Theology cannot be particular, because it is the noblest of all and the universal is always nobler than the particular.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "particular science",
+      "nobility of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e163": {
+    "summary": "First argument to the contrary: a universal science is not of a determinate genus, but theology is so in the highest degree, because its subject is God, a single and most simple being that is in no way universal or communicable.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "subject of theology",
+      "divine simplicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e172": {
+    "summary": "Second argument to the contrary: particular sciences presuppose and use the principles of the universal science above them. No other science uses theology's principles; the philosophical sciences rather go against them, and theology's principles are taken on belief while the others proceed only from what is known and understood.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "principles of theology",
+      "objects of belief",
+      "particular science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e189": {
+    "summary": "Third argument to the contrary: Aristotle says that a universal method is hard to find and, once found, uncertain and rarely useful, whereas theology is most certain and most useful.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "universal method",
+      "certainty of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e202": {
+    "summary": "Fourth argument to the contrary: science is related to science as subject to subject, and the subject of theology is not a universal in relation to the subjects of the other sciences.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e208": {
+    "summary": "Fifth argument to the contrary: for Aristotle particular knowledge knows a thing in its own right and universal knowledge knows it through something else. Theology does both, so if it is called universal it must equally be called particular.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "particular science",
+      "demonstration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e225": {
+    "summary": "Sixth argument to the contrary: a science has its being and its distinctness from its subject. Theology's subject, God, is neither universal nor particular, so theology is neither.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "subject of theology",
+      "God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e631-d1e234": {
+    "summary": "Henry begins his reply with a principle from Aristotle: the science that considers the first in a genus also considers the nature of that genus as such, so the science of the first being is first and universal with respect to all. Theology considers God, the first being, and every other being by attribution to him. The sentence runs on into the next paragraph.",
+    "claims": [
+      "The science of the absolutely first being is first and universal with respect to all sciences, because it belongs to the same science to consider the first in a genus and the nature of the genus as such."
+    ],
+    "concepts": [
+      "universal science",
+      "first being",
+      "attribution to God",
+      "metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e256": {
+    "summary": "Completing the sentence, Henry concludes that theology is universal, and more so than metaphysics. From its first principle it can of itself reach the particulars of all things as attributed to God, whereas metaphysics reaches only what is common to beings as beings. It makes no difference that theology's subject is the first being alone and not being in general, since universality comes from the range of consideration and not only from the subject; Henry supports this from Aristotle's remark that natural philosophy would be first if there were only natural substances. He adds that God is universal not by predication but in knowing, as containing the formal reasons of all things, and cites Dionysius at length.",
+    "claims": [
+      "Theology is a universal science, and more universal than metaphysics, because it extends to the particulars of all things insofar as they are attributed to God.",
+      "A science can be universal by the universality of its consideration even if its subject is a single, most simple being.",
+      "God is universal not in predication but in knowing, because he contains the formal reasons of all things."
+    ],
+    "concepts": [
+      "universal science",
+      "metaphysics",
+      "subject of theology",
+      "attribution to God",
+      "subject of metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e234",
+        "vn58an-d1e631-d1e163"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e396": {
+    "summary": "Reply to the first argument to the contrary: a universal science is not of a determinate genus as to what it considers, but it may have a determinate principal subject. This is all the more so when that subject, though most simple and incommunicable, is the first reason for knowing all else and contains the perfections of all things in act, not merely in potency as a genus contains those of its species.",
+    "claims": [
+      "A determinate principal subject does not prevent a science from being universal.",
+      "God contains the formal perfections of all things in act, not only in potency as a genus does."
+    ],
+    "concepts": [
+      "universal science",
+      "subject of theology",
+      "divine perfections",
+      "genus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e163",
+        "vn58an-d1e631-d1e256"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e414": {
+    "summary": "Reply to the second argument to the contrary: that other sciences use its principles is a mark of the universality of metaphysics, which rests on the commonness of its subject, being. Theology is universal by the range of its consideration, so the others need not use its principles to prove their conclusions. They must however use them as rules for approving what agrees and rejecting what does not, and for that reason theology's first principles should be learned before all other sciences.",
+    "claims": [
+      "The other sciences need not use theology's principles to prove their conclusions, but must use them as rules by which to accept or reject what they find.",
+      "The first principles of theology should be learned before all other sciences, at least so as not to be wholly unknown."
+    ],
+    "concepts": [
+      "principles of theology",
+      "theology as rule",
+      "metaphysics",
+      "order of learning",
+      "universal science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e172",
+        "vn58an-d1e631-d1e256"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e458": {
+    "summary": "Reply to the third argument to the contrary: a science may be universal by knowing what is common to many things, as metaphysics does, or by knowing both the common and the proper features of each, and this second kind is either human or divinely revealed. Aristotle's complaint concerns a single human method covering everything, which would be hard to find, uncertain and rarely useful because it would try to draw particulars from a confused common notion. It does not touch revealed science, which considers all things from a single supreme unity that actually contains the reasons of all knowable things, and so is easy, certain and useful. Theology is thus called universal, or rather general, and exceeds metaphysics in this. The text is garbled where the second kind is introduced.",
+    "claims": [
+      "Aristotle's criticism of a universal method applies to a human science of everything, not to a science written down by divine revelation.",
+      "Theology knows each thing not only as being but also as such a being, and so exceeds metaphysics in universality.",
+      "Theology considers things from a supreme unity that contains in act the reasons of all knowable things."
+    ],
+    "concepts": [
+      "universal science",
+      "universal method",
+      "metaphysics",
+      "divine revelation",
+      "infinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e189"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e563": {
+    "summary": "Reply to the fourth argument to the contrary: theology's subject is not universal by predication, as being is, but the consideration is, and that suffices. God is moreover universal by exemplarity, priority and causality, and in this exceeds the subject of metaphysics and is not contained under it. Henry adds that primacy in the subject and principles is the main reason for calling a science universal, and commonness of predication only a secondary one.",
+    "claims": [
+      "God is universal by exemplarity, priority and causality, not by predication.",
+      "The subject of theology is not contained under the subject of metaphysics.",
+      "A science is called universal chiefly because of the primacy of its subject and principles, not because of commonness of predication."
+    ],
+    "concepts": [
+      "universality of causality",
+      "exemplarity",
+      "subject of metaphysics",
+      "universal science",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e202",
+        "vn58an-d1e631-d1e256"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e596": {
+    "summary": "Reply to the fifth argument to the contrary: the universal and particular knowledge Aristotle compares belong to one and the same science, as with the triangle and the isosceles, whereas here the terms concern knowing a thing as being and knowing it as such a being. These divide the sciences found by human beings, because their principles differ, but not the science given by divine inspiration, in which God is the one principle for knowing everything in both ways. Theology is still to be called only universal, since a science is particular when it considers the particular nature to the exclusion of the universal. The best comparison is a single dialectical method centred on the problem of definition.",
+    "claims": [
+      "In the science given by divine inspiration, God is the one principle for knowing things both universally and particularly, so it is not divided as human sciences are.",
+      "A science is called particular not because it considers particular natures but because it considers them in isolation from the universal."
+    ],
+    "concepts": [
+      "universal science",
+      "particular science",
+      "divine inspiration",
+      "unity of theology",
+      "dialectical method"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e208"
+      ]
+    }
+  },
+  "vn58an-d1e631-d1e668": {
+    "summary": "Reply to the sixth argument to the contrary: a science takes its character from its way of considering as well as from its subject, and theology considers God as principle and reason of all beings, which is universal by exemplarity. Henry closes by distinguishing three kinds of universal science: demonstration about a universal subject, which includes the particular in act; knowledge of particulars under a common notion, as in metaphysics, which includes the particular only in potency; and general knowledge of each thing both universally and particularly. Theology is of the third kind.",
+    "claims": [
+      "A science is what it is not only from its subject but also from its way of considering it.",
+      "Theology is universal as a general science by which all things pertaining to it are known both universally and in particular."
+    ],
+    "concepts": [
+      "universal science",
+      "mode of consideration",
+      "exemplarity",
+      "metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e631-d1e225",
+        "vn58an-d1e631-d1e458"
+      ]
+    }
+  }
+}

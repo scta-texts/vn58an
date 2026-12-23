@@ -1,0 +1,242 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e785.xml"
+  },
+  "vn58an-d1e785": {
+    "summary": "Is theology speculative or practical? Henry holds that it is simply speculative. Against those who make it both, he argues that a science has one principal end, and against those who make it practical, that good action is ordered to the knowledge of the true. The love of God that crowns theology does not make it practical or affective, since a science is named from its internal end, which is speculation.",
+    "claims": [
+      "Theology is simply speculative, neither practical, nor mixed, nor affective.",
+      "In theology action is ordered to contemplation.",
+      "The love of God follows theological speculation as an end outside the science itself."
+    ],
+    "concepts": [
+      "theology as speculative",
+      "practical science",
+      "affective science",
+      "contemplation",
+      "love of God"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e785-d1e110",
+        "vn58an-d1e785-d1e146",
+        "vn58an-d1e785-d1e154",
+        "vn58an-d1e785-d1e177",
+        "vn58an-d1e785-d1e193",
+        "vn58an-d1e785-d1e207",
+        "vn58an-d1e785-d1e217",
+        "vn58an-d1e785-d1e227",
+        "vn58an-d1e785-d1e301",
+        "vn58an-d1e785-d1e338",
+        "vn58an-d1e785-d1e356",
+        "vn58an-d1e785-d1e365"
+      ]
+    }
+  },
+  "vn58an-d1e785-d1e110": {
+    "summary": "First argument that theology is practical: the end of a practical science is action, and theology is principally ordered to action and morals, as James ('be doers of the word') and Paul ('equipped for every good work') show.",
+    "claims": [],
+    "concepts": [
+      "practical science",
+      "theology as practical",
+      "action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e146": {
+    "summary": "Second argument that theology is practical: Scripture is nothing but divine law, divided into the Old and New Testaments, and law belongs to practical science because it concerns morals.",
+    "claims": [],
+    "concepts": [
+      "practical science",
+      "divine law",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e154": {
+    "summary": "Third argument that theology is practical: its end is a good of the practical intellect, since Augustine says that the fullness and end of all the Scriptures is the love of God, who is to be enjoyed, and of one's neighbour.",
+    "claims": [],
+    "concepts": [
+      "practical science",
+      "love of God",
+      "end of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e177": {
+    "summary": "First argument to the contrary: Boethius names three parts of speculative science, natural science, mathematics and theology.",
+    "claims": [],
+    "concepts": [
+      "speculative science",
+      "division of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e193": {
+    "summary": "Second argument to the contrary: the noblest science, which exists most of all for its own sake, is speculative, and theology is such.",
+    "claims": [],
+    "concepts": [
+      "speculative science",
+      "nobility of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e207": {
+    "summary": "Third argument to the contrary: theology is wisdom in the strictest sense, and wisdom is the highest speculative habit according to Aristotle.",
+    "claims": [],
+    "concepts": [
+      "speculative science",
+      "theology as wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e217": {
+    "summary": "Fourth argument to the contrary: according to Aristotle, knowledge of what is everlasting, immobile and separate belongs to a speculative science, and theology has such knowledge.",
+    "claims": [],
+    "concepts": [
+      "speculative science",
+      "immobile substance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e785-d1e227": {
+    "summary": "Henry rejects two opinions. Some hold that theology is partly practical and partly speculative, because it both enlightens the intellect in faith and kindles the affections in charity; but one science must have a single principal end. Others make it principally practical, with speculation only for the sake of action. Henry replies that the end is what is best, and knowing the true is better than doing the good, since good action serves to cleanse the mind's eye so that it may believe, then understand, and at last see God face to face.",
+    "claims": [
+      "A single science cannot have two equally principal ends, so theology is not at once speculative and practical.",
+      "Knowledge of the true is better than doing the good, and moral action is ordered to it.",
+      "Good action serves to heal the eye of the mind for the contemplation of God."
+    ],
+    "concepts": [
+      "theology as speculative",
+      "practical science",
+      "end of a science",
+      "contemplation",
+      "purity of heart"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e785-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e785-d1e301": {
+    "summary": "Henry concludes that theology has one end, a speculative one, to which every practical end is ordered, and so is to be called simply speculative; it regards action only for the sake of speculation, as moral science considers truth only for the sake of action and is still called practical. Following Augustine it may often be called practical and 'science' because of its concern with temporal things, but simply it is speculative wisdom, whose eternal rules direct temporal things. In this it resembles God's wisdom, which by purely speculative knowledge knows and directs all that is to be done.",
+    "claims": [
+      "Theology is simply speculative and not practical, because whatever concerns action in it is ordered to speculation.",
+      "Theology is speculative wisdom whose eternal rules also direct action, in likeness to the divine wisdom."
+    ],
+    "concepts": [
+      "theology as speculative",
+      "theology as wisdom",
+      "active and contemplative life",
+      "divine wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e785-d1e227"
+      ]
+    }
+  },
+  "vn58an-d1e785-d1e338": {
+    "summary": "Reply to the first argument: it is false that theology is principally ordered to action. The commands of James and Paul to do good works aim at cleansing the heart so that we may begin to contemplate, now in a mirror and darkly, and finally reach the state where all action ceases and contemplation remains.",
+    "claims": [
+      "Scripture's commands to do good works are ordered to the purifying of the heart for contemplation."
+    ],
+    "concepts": [
+      "contemplation",
+      "action",
+      "purity of heart",
+      "theology as speculative"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e785-d1e110",
+        "vn58an-d1e785-d1e301"
+      ]
+    }
+  },
+  "vn58an-d1e785-d1e356": {
+    "summary": "Reply to the second argument: Scripture is divine law, but not like human law, which teaches what is to be done from purely practical rules and is therefore purely practical. Divine law teaches it from speculative rules and is therefore purely speculative.",
+    "claims": [
+      "Divine law directs action from speculative rules and is therefore, unlike human law, purely speculative."
+    ],
+    "concepts": [
+      "divine law",
+      "human law",
+      "theology as speculative"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e785-d1e146"
+      ]
+    }
+  },
+  "vn58an-d1e785-d1e365": {
+    "summary": "Reply to the third argument: one good of the will is an act it directs to something else, and this belongs to practical science; another is the perfect operation that perfects the will itself and unites it to its last end, the love of God. The second belongs to the highest speculative science, which shows the will its object and extends knowledge into love; hence theology is called wisdom from savour. Henry also rejects the view of some that it should be called affective: a science is named from the end within it, the speculation in which knowledge comes to rest, and the love that follows lies outside it.",
+    "claims": [
+      "The love of God, which unites the will to its last end, belongs to speculative and not to practical science.",
+      "Theology is the most perfect speculative science because it extends knowledge into love and enjoyment.",
+      "Theology should be called speculative rather than practical or affective, because a science is named from the end that is internal to it as knowledge."
+    ],
+    "concepts": [
+      "love of God",
+      "enjoyment",
+      "affective science",
+      "theology as speculative",
+      "theology as wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e785-d1e154",
+        "vn58an-d1e785-d1e301"
+      ]
+    }
+  }
+}

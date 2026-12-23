@@ -1,0 +1,175 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e139.xml"
+  },
+  "vn58an-d1e139": {
+    "summary": "Does God teach in every act of learning? To teach is to show truth, and only God can show the conformity of a thing to its first exemplar, so God alone is teacher in the highest sense, above all of pure truth and matters of faith. But where we know what is true in things by the exemplar taken from them, God does not teach in each act except as universal cause, giver of our powers and mover. Henry keeps open the stricter view that no truth is seen without the divine exemplar.",
+    "claims": [
+      "God alone teaches in the highest sense, by showing the conformity of things to their first exemplar.",
+      "God does not teach in every act of learning by the created exemplar except as universal cause.",
+      "God teaches supernaturally what belongs to faith and revelation."
+    ],
+    "concepts": [
+      "God as teacher",
+      "first exemplar",
+      "pure truth",
+      "general divine influence",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e139-d1e110",
+        "vn58an-d1e139-d1e130",
+        "vn58an-d1e139-d1e142",
+        "vn58an-d1e139-d1e153",
+        "vn58an-d1e139-d1e167",
+        "vn58an-d1e139-d1e348",
+        "vn58an-d1e139-d1e361",
+        "vn58an-d1e139-d1e372"
+      ]
+    }
+  },
+  "vn58an-d1e139-d1e110": {
+    "summary": "First argument that God does not teach in every act of learning: Augustine says that God governs things so as to let them perform their own motions, and human beings can acquire knowledge by the motion and inquiry of their natural reason.",
+    "claims": [],
+    "concepts": [
+      "God as teacher",
+      "secondary causes",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e139-d1e130": {
+    "summary": "Second argument that God does not teach in every act of learning: only one who informs the mind with an intelligible species teaches, and in the ordinary course of this life God never does this, since the mind is sufficiently informed from phantasms.",
+    "claims": [],
+    "concepts": [
+      "God as teacher",
+      "intelligible species",
+      "phantasm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e139-d1e142": {
+    "summary": "First argument to the contrary: a citation of the Psalm that calls God the one 'who teaches man knowledge' (Ps 93:10).",
+    "claims": [],
+    "concepts": [
+      "God as teacher",
+      "sacred scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e139-d1e153": {
+    "summary": "Second argument to the contrary: Augustine says that the one who teaches human hearts on earth has his chair in heaven, and this is God alone.",
+    "claims": [],
+    "concepts": [
+      "God as teacher",
+      "inner teacher",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e139-d1e167": {
+    "summary": "Henry's answer: to teach is to show the truth so that it is perceived. A thing's truth is shown only by showing its conformity to its first exemplar, and only God can show that exemplar, whether as object or as means of knowing, so God alone is teacher in the highest sense. In knowledge by the created exemplar he does not teach in every act of learning, except as author of our cognitive powers (a remote and improper sense) or as universal mover; or else as giver of infused light, for matters of faith. This holds unless, as was said before, no truth at all can be seen in the created exemplar without the light of the uncreated one.",
+    "claims": [
+      "God alone teaches in the highest sense, because he alone can show the conformity of things to their first exemplar.",
+      "In knowledge by the created exemplar, by which we know what is true in a thing, God does not teach in every act of learning except as universal cause.",
+      "God teaches supernaturally the things that belong to faith and revelation."
+    ],
+    "concepts": [
+      "God as teacher",
+      "first exemplar",
+      "created exemplar",
+      "general divine influence",
+      "truth as conformity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e139-d1e110",
+        "vn58an-d1e139-d1e130"
+      ]
+    }
+  },
+  "vn58an-d1e139-d1e348": {
+    "summary": "Reply to the first argument: by their own motion human beings can know what is true in natural things, though even this God teaches by giving the natural power of judgement. Pure truth, supernatural truth and perhaps any truth at all cannot be known without God teaching in the proper sense.",
+    "claims": [
+      "Pure or supernatural truth, and perhaps any truth, cannot be known without God teaching in the proper sense."
+    ],
+    "concepts": [
+      "God as teacher",
+      "natural power of judgement",
+      "pure truth",
+      "natural cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e139-d1e110",
+        "vn58an-d1e139-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e139-d1e361": {
+    "summary": "Reply to the second argument: God informs the mind by a species only as universal agent, but where a concept is to be formed for perceiving pure truth, something supernatural or perhaps any truth without qualification, God is properly said to teach.",
+    "claims": [
+      "God is properly said to teach when a concept is formed for the knowledge of pure or supernatural truth."
+    ],
+    "concepts": [
+      "God as teacher",
+      "intelligible species",
+      "pure truth",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e139-d1e130",
+        "vn58an-d1e139-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e139-d1e372": {
+    "summary": "Says that the arguments to the contrary hold only in the sense of divine teaching just explained.",
+    "claims": [],
+    "concepts": [
+      "God as teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e139-d1e142",
+        "vn58an-d1e139-d1e153",
+        "vn58an-d1e139-d1e167"
+      ]
+    }
+  }
+}

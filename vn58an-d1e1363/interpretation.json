@@ -1,0 +1,199 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1363.xml"
+  },
+  "vn58an-d1e1363": {
+    "summary": "Asks whether Scripture should be expounded by rational inquiry or by authority alone. Taking a middle way between Consentius and Felician, Henry gives authority the first place in establishing faith and reason the first place in making what is believed understood. Reason must follow faith, not ground it; so used, it increases the merit of faith.",
+    "claims": [
+      "Scripture is to be expounded both by authority and by reason.",
+      "Authority serves to establish faith, reason to understand what is believed.",
+      "Reason that follows faith does not empty its merit but increases it."
+    ],
+    "concepts": [
+      "authority and reason",
+      "reason and faith",
+      "merit of faith",
+      "understanding of faith",
+      "disputation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1363-d1e110",
+        "vn58an-d1e1363-d1e123",
+        "vn58an-d1e1363-d1e133",
+        "vn58an-d1e1363-d1e148",
+        "vn58an-d1e1363-d1e158",
+        "vn58an-d1e1363-d1e206",
+        "vn58an-d1e1363-d1e292",
+        "vn58an-d1e1363-d1e315",
+        "vn58an-d1e1363-d1e337"
+      ]
+    }
+  },
+  "vn58an-d1e1363-d1e110": {
+    "summary": "First argument against expounding this science by rational investigation: Ambrose says to take reason away where faith is sought, for fishermen are believed, not dialecticians; and exposition seeks to produce faith.",
+    "claims": [],
+    "concepts": [
+      "reason and faith",
+      "exposition",
+      "dialectic"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1363-d1e123": {
+    "summary": "Second argument: Gregory says faith has no merit where human reason supplies proof, so rational exposition would empty the merit of faith and make the labour of expounding unmeritorious.",
+    "claims": [],
+    "concepts": [
+      "merit of faith",
+      "reason and faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1363-d1e133": {
+    "summary": "Third argument: Augustine says a divine command is to be obeyed and not disputed; all the sayings of Scripture are divine commands, and rational inquiry proceeds only by disputing.",
+    "claims": [],
+    "concepts": [
+      "disputation",
+      "obedience",
+      "divine command"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1363-d1e148": {
+    "summary": "Argument to the contrary: Augustine says we are led to learning in two ways, by authority and by reason; since exposition leads us to learn this science, it should use both.",
+    "claims": [],
+    "concepts": [
+      "authority and reason",
+      "learning",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1363-d1e158": {
+    "summary": "Sets out two opposed opinions. Consentius held that divine truth is to be perceived by faith more than by reason, so that Scripture should be expounded by the authority of the saints; Augustine replied that he would give what reasons he could, since whoever thinks such things are only to be believed does not know what faith is for. Felician held that reason should come before faith and testimonies; Augustine replied that in matters of faith testimony is more easily believed than reason tracked down. Henry concludes that Augustine partly agrees with each and partly opposes both.",
+    "claims": [
+      "Augustine rejects both the exclusion of reason from exposition and its preference over the testimony of faith."
+    ],
+    "concepts": [
+      "authority and reason",
+      "reason and faith",
+      "Consentius",
+      "Felician"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1363-d1e148"
+      ]
+    }
+  },
+  "vn58an-d1e1363-d1e206": {
+    "summary": "Henry's determination: exposition must use both authority and reason, because it has two aims. To give right faith it works chiefly by authority: the Fathers, the custom of the universal Church and above all clearer passages of Scripture itself. To give clear understanding of what is believed it works chiefly by reason. Reason is needed for three purposes: to prepare some understanding from the traces of God found in creatures, imperfect effects that still resemble their cause; to draw out by inference what must be believed although Scripture does not state it; and to refute adversaries whom authority alone cannot convince.",
+    "claims": [
+      "Scripture is to be expounded both by authority and by reason: chiefly by authority to establish faith, chiefly by reason to give understanding.",
+      "Obscure passages of Scripture are best expounded by clearer ones.",
+      "Created things, as traces of God, allow reason to prepare some understanding of what is believed.",
+      "Reason can draw out by necessary inference truths of faith that Scripture does not state."
+    ],
+    "concepts": [
+      "authority and reason",
+      "understanding of faith",
+      "traces of God in creatures",
+      "Scripture as its own interpreter",
+      "defence of the faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1363-d1e148",
+        "vn58an-d1e1363-d1e158"
+      ]
+    }
+  },
+  "vn58an-d1e1363-d1e292": {
+    "summary": "Reply to the first argument, distinguishing two roles of reason. As a forerunner on whose account one believes, reason must be removed; as an attendant by which what is already believed is understood, it need not be. Although we cannot always give the reason for God's wonders, there is one, and Henry cites Richard of Saint Victor's confidence that necessary arguments are not lacking for what must be.",
+    "claims": [
+      "Reason must not go before faith as the ground of belief, but may follow it as its attendant.",
+      "Faith in us must always come before reason.",
+      "There are reasons for the things believed even where we cannot give them."
+    ],
+    "concepts": [
+      "reason and faith",
+      "reason as attendant of faith",
+      "necessary reasons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1363-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1363-d1e315": {
+    "summary": "Reply to the second argument by the same distinction: a reason that comes first, without which one would not believe, empties the merit of faith; a reason that follows, in someone who would believe without it, does not, but makes belief firmer and increases its merit.",
+    "claims": [
+      "Reason that precedes faith as its condition empties the merit of faith.",
+      "Reason that follows faith strengthens it and increases its merit."
+    ],
+    "concepts": [
+      "merit of faith",
+      "reason and faith",
+      "firmness of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1363-d1e123",
+        "vn58an-d1e1363-d1e292"
+      ]
+    }
+  },
+  "vn58an-d1e1363-d1e337": {
+    "summary": "Reply to the third argument: one must not dispute before faith whether something is to be believed; but once faith is supposed, disputation is good, so that what is believed may be understood, defended against adversaries and commended to them.",
+    "claims": [
+      "Disputation about matters of faith is legitimate when faith is presupposed."
+    ],
+    "concepts": [
+      "disputation",
+      "reason and faith",
+      "defence of the faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1363-d1e133",
+        "vn58an-d1e1363-d1e292"
+      ]
+    }
+  }
+}

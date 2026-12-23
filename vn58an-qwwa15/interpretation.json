@@ -1,0 +1,42 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwa15.xml"
+  },
+  "vn58an-qwwa15": {
+    "summary": "Divides the inquiry into the exposition of theology into four heads and sets out three questions on the science to be expounded.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "mode of expounding",
+      "Old Testament"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa15-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwa15-d1e107": {
+    "summary": "Opens the treatment of how theology is to be expounded and divides it under four heads: the science expounded, the exposition itself, the person to whom it is expounded and the person who expounds it. Under the first head, the subject of this article, Henry asks whether the science should be expounded, whether the Old Testament in particular should be, and whether it should be expounded everywhere.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "mode of expounding",
+      "Old Testament"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

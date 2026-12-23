@@ -1,0 +1,66 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwa14.xml"
+  },
+  "vn58an-qwwa14": {
+    "summary": "Opens the treatment of the formal cause of theology and sets out two questions on how the science is handed down: multiform or uniform, argumentative or narrative.",
+    "claims": [
+      "The form of treating a science consists in its handing down and its exposition."
+    ],
+    "concepts": [
+      "formal cause of a science",
+      "mode of handing down",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa14-d1e107",
+        "vn58an-qwwa14-d1e127"
+      ]
+    }
+  },
+  "vn58an-qwwa14-d1e107": {
+    "summary": "Introduces article 14, on the way theology is handed down, and with it the inquiry into the science's formal cause. Because a science has two forms, the form of treating and the form of the treatise, and the form of treating consists in handing down and expounding, Henry plans to ask first how this science is to be handed down and then how it is to be expounded.",
+    "claims": [
+      "The form of treating a science is the same as its mode of proceeding, which consists in handing down and expounding."
+    ],
+    "concepts": [
+      "formal cause of a science",
+      "form of treating",
+      "form of the treatise",
+      "mode of handing down",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-qwwa14-d1e127": {
+    "summary": "Divides the article into two questions: whether the way of handing down this science should be multiform or uniform, and whether it should be argumentative or narrative.",
+    "claims": [],
+    "concepts": [
+      "mode of handing down",
+      "uniformity",
+      "argumentative mode",
+      "narrative mode"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-qwwa14-d1e107"
+      ]
+    }
+  }
+}

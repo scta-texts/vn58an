@@ -1,0 +1,262 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1341.xml"
+  },
+  "vn58an-d1e1341": {
+    "summary": "Asks whether every sense and exposition of Scripture is true, in the face of fables, apparent lies, unfulfilled threats and shameful deeds. Henry says truth underlies every sense, since Scripture is the testimony of eternal truth, and explains the hard cases by figurative meaning, unspoken conditions, the distinction between a deed and its manner, and the distinction between asserting a lie and merely reciting it.",
+    "claims": [
+      "Truth underlies every sense and exposition of Scripture.",
+      "Figurative speech is not a lie.",
+      "Scripture recites lies and sins but does not assert or commend them."
+    ],
+    "concepts": [
+      "truth of Scripture",
+      "lying",
+      "figurative speech",
+      "signification of things",
+      "assertion and recitation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1341-d1e110",
+        "vn58an-d1e1341-d1e127",
+        "vn58an-d1e1341-d1e135",
+        "vn58an-d1e1341-d1e146",
+        "vn58an-d1e1341-d1e151",
+        "vn58an-d1e1341-d1e158",
+        "vn58an-d1e1341-d1e163",
+        "vn58an-d1e1341-d1e170",
+        "vn58an-d1e1341-d1e205",
+        "vn58an-d1e1341-d1e227",
+        "vn58an-d1e1341-d1e267",
+        "vn58an-d1e1341-d1e287",
+        "vn58an-d1e1341-d1e300"
+      ]
+    }
+  },
+  "vn58an-d1e1341-d1e110": {
+    "summary": "First argument that not every sense of Scripture is true: Judges 9 says the trees went to anoint a king for themselves, which is absurd and far from any truth.",
+    "claims": [],
+    "concepts": [
+      "truth of Scripture",
+      "fable of the trees",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e127": {
+    "summary": "Second argument: Jacob tells Isaac that he is Esau, the firstborn, so Scripture seems to contain an open lie and to present it as true.",
+    "claims": [],
+    "concepts": [
+      "truth of Scripture",
+      "lying",
+      "Jacob and Esau"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e135": {
+    "summary": "Third argument: in the story of David and Uriah the wrongdoer David is said to signify Christ and the injured Uriah the devil; this cannot be a true mystery, since one contrary is no basis for understanding the other.",
+    "claims": [],
+    "concepts": [
+      "truth of Scripture",
+      "mystical sense",
+      "David and Uriah"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e146": {
+    "summary": "Fourth argument: the angels told Lot they would stay in the street but did not do so; so they lied, and Scripture with them.",
+    "claims": [],
+    "concepts": [
+      "truth of Scripture",
+      "lying",
+      "angels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e151": {
+    "summary": "Fifth argument: God told Abimelech that he would die on account of the woman he had taken, but he did not die, so Scripture seems to lie there.",
+    "claims": [],
+    "concepts": [
+      "truth of Scripture",
+      "divine threat"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e158": {
+    "summary": "Sixth argument: the midwives of Exodus lied to save the Hebrew infants, and God approved and rewarded what they did.",
+    "claims": [],
+    "concepts": [
+      "truth of Scripture",
+      "lying",
+      "Hebrew midwives"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e163": {
+    "summary": "Argument to the contrary: every exposition of Scripture follows the rule of faith, and nothing false can fall under faith, because it rests on the first truth.",
+    "claims": [],
+    "concepts": [
+      "rule of faith",
+      "first truth",
+      "truth of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1341-d1e170": {
+    "summary": "Henry's determination: the sayings of Scripture are divine oracles and testimonies of eternal truth, and eternal truth needs no falsehood to bear witness to it. Truth must therefore underlie this science in its every exposition and sense, and a reader who meets an apparent discord must hold with firm faith that truth is never missing, even where it cannot easily be seen.",
+    "claims": [
+      "Truth underlies Scripture in every one of its expositions and senses.",
+      "Eternal truth does not need falsehood as its witness.",
+      "A reader who meets an apparent contradiction in Scripture must hold firmly that truth is not lacking there."
+    ],
+    "concepts": [
+      "truth of Scripture",
+      "eternal truth",
+      "divine testimony",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1341-d1e163"
+      ]
+    }
+  },
+  "vn58an-d1e1341-d1e205": {
+    "summary": "Reply to the first argument, using Augustine's rule that where the letter can have no true historical sense one must turn to the mystical. The story of the trees has no true proper sense; its words are used figuratively, the trees standing for people. In such metaphors and parables the truth lies in what things signify, as in histories it lies in what words signify, for in this science things signify other things.",
+    "claims": [
+      "Where the letter can have no true historical sense, it must be expounded figuratively.",
+      "In metaphors and parables truth lies in the signification of things, in histories in the signification of words."
+    ],
+    "concepts": [
+      "figurative speech",
+      "signification of things",
+      "signification of words",
+      "truth of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1341-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1341-d1e227": {
+    "summary": "Reply to the second argument: the names Jacob and Esau stand there for what the two signify, not for their persons, and in that respect the statement is true. As Augustine says, what is done or said figuratively is no lie, since a statement must be referred to what it is meant to convey, and the patriarchs acted and spoke prophetically. Jacob spoke in the person of the first Church, Esau signifying the older synagogue.",
+    "claims": [
+      "What is said or done figuratively is not a lie, because a statement is to be judged by what it is meant to signify.",
+      "Jacob's words are true of what he and Esau signify, the Church and the synagogue."
+    ],
+    "concepts": [
+      "figurative speech",
+      "lying",
+      "prophecy",
+      "supposition",
+      "Church and synagogue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1341-d1e127"
+      ]
+    }
+  },
+  "vn58an-d1e1341-d1e267": {
+    "summary": "Reply to the third argument, distinguishing the substance of a deed from its quality or manner. David's deed cannot be expounded as good in its manner, but it can in its substance, since a prince might justly have a soldier put to death and marry his widow. So an evil deed may have a good allegory.",
+    "claims": [
+      "An evil deed can bear a true allegory of something good through the substance of the deed, though not through its moral quality."
+    ],
+    "concepts": [
+      "allegory",
+      "substance and quality of a deed",
+      "David and Uriah"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1341-d1e135"
+      ]
+    }
+  },
+  "vn58an-d1e1341-d1e287": {
+    "summary": "Reply to the fourth and fifth arguments and all like them: such statements carry an unspoken condition. The angels meant that they would not enter unless Lot pressed them, and God meant that Abimelech would die unless he gave the wife back, as the text goes on to say.",
+    "claims": [
+      "Promises, threats and refusals in Scripture that were not carried out are true under an understood condition."
+    ],
+    "concepts": [
+      "conditional statement",
+      "divine threat",
+      "truth of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1341-d1e146",
+        "vn58an-d1e1341-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e1341-d1e300": {
+    "summary": "Reply to the sixth argument: Scripture reports the weaknesses and sins of the just as warnings, as well as their virtues as examples. The midwives' lie is recited, not commended; against those who called such lies sinless, Gregory notes that their eternal reward was turned into an earthly one because of it. Whatever lies are found in Scripture are recited for instruction and never asserted.",
+    "claims": [
+      "Scripture recites lies for instruction and does not assert or commend them.",
+      "Even a well-meant lie is a sin."
+    ],
+    "concepts": [
+      "lying",
+      "assertion and recitation",
+      "Hebrew midwives",
+      "truth of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1341-d1e158"
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:43Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e732.xml"
+  },
+  "vn58an-d1e732": {
+    "summary": "Are all sciences equally useful to theology? Henry says no: they differ in how near they stand to it, in which part of it they serve, and in whether they help to find what is to be understood or to express it. He reviews grammar, rhetoric, dialectic, the natural sciences, arithmetic and music, and gives the rule that a science is more useful the more openly it speaks of God.",
+    "claims": [
+      "The sciences are not equally useful to theology.",
+      "The natural sciences and metaphysics stand nearest to theology, the sciences of language furthest.",
+      "A science is more useful to theology the more openly it speaks of God."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "division of the sciences",
+      "art of disputation",
+      "rhetoric",
+      "moral philosophy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e732-d1e110",
+        "vn58an-d1e732-d1e121",
+        "vn58an-d1e732-d1e129",
+        "vn58an-d1e732-d1e141",
+        "vn58an-d1e732-d1e268",
+        "vn58an-d1e732-d1e285",
+        "vn58an-d1e732-d1e328",
+        "vn58an-d1e732-d1e376",
+        "vn58an-d1e732-d1e388"
+      ]
+    }
+  },
+  "vn58an-d1e732-d1e110": {
+    "summary": "First objection, for the view that all the other sciences are equally useful to theology: it uses them insofar as they are ordered to its end, and all are equally ordered to it as to the last end.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e732-d1e121": {
+    "summary": "Second objection for the same view: theology uses the sciences because of the truths they contain, and all truths are equally true, since truth is a kind of rightness.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "truth as rightness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e732-d1e129": {
+    "summary": "Argument to the contrary: theology takes over only what is useful to it, and not everything is equally useful, as Augustine shows in On Christian Doctrine.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "usefulness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e732-d1e141": {
+    "summary": "Henry holds that the other sciences are not equally useful to theology, because they are not related to it in the same order, in the same respect or in the same way. In order, the natural sciences (including metaphysics) stand nearest, then mathematics, then moral philosophy, then the sciences of language. In respect, moral philosophy serves theology's part concerned with action, and the rest of philosophy its contemplative part. In manner, some serve for finding what is to be understood and others for expressing it, as grammar does for correct speech and rhetoric for persuasion.",
+    "claims": [
+      "The other sciences do not all serve theology equally, since they differ in order, in respect and in manner.",
+      "The natural sciences, including metaphysics, are most immediately ordered to theology, then mathematics, moral philosophy and the sciences of language.",
+      "Moral philosophy serves the active part of theology, the rest of philosophy its contemplative part."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "division of the sciences",
+      "moral philosophy",
+      "rhetoric",
+      "grammar"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e732-d1e129"
+      ]
+    }
+  },
+  "vn58an-d1e732-d1e268": {
+    "summary": "Henry turns to the finding of what is to be understood, which needs two things: discovery of true statements, which belongs to the sciences of things, and discovery of the connections by which findings are recognized as true, which belongs to the art of disputation. Augustine distinguishes knowing the rules of connection from knowing the truth of statements.",
+    "claims": [
+      "The sciences of things supply true statements, and the art of disputation supplies the connections that show them to be true."
+    ],
+    "concepts": [
+      "art of disputation",
+      "rules of inference",
+      "sciences of things",
+      "truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e732-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e732-d1e285": {
+    "summary": "Henry explains the two uses of the art of disputation in theology as in other sciences: it makes clear the common propositions that every science uses, and it teaches the forms of argument that show that what has been found is true. It is of great value for resolving questions in Scripture, but sophistical and quarrelsome disputation must be avoided, since stubborn shouting shatters what has been well discussed.",
+    "claims": [
+      "The art of disputation is useful in theology because it clarifies common propositions and teaches forms of argument.",
+      "Sophistical and quarrelsome disputation is to be avoided in theology."
+    ],
+    "concepts": [
+      "art of disputation",
+      "sophistry",
+      "use of the sciences in theology",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e732-d1e268"
+      ]
+    }
+  },
+  "vn58an-d1e732-d1e328": {
+    "summary": "Henry adds that sophistical arguments are still worth knowing, so that the faithful may recognize deceptions and defend the truth. He then goes through the sciences of things with Augustine: ignorance of the natures of things, of numbers and of music makes Scripture obscure. The general rule is that a science is the more useful to theology the more, and the more openly, it speaks of God, which is why Augustine prefers Plato's philosophy to that of the others.",
+    "claims": [
+      "Knowledge of sophistical arguments is useful to theology for exposing deceptions.",
+      "A science of things is the more useful to theology the more, and the more openly, it speaks of God and divine things."
+    ],
+    "concepts": [
+      "sophistry",
+      "natural philosophy",
+      "mathematics",
+      "Plato",
+      "use of the sciences in theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e732-d1e285"
+      ]
+    }
+  },
+  "vn58an-d1e732-d1e376": {
+    "summary": "Reply to the first objection: all sciences are equally ordered to theology's end in having it as their last end, but not with equal immediacy, nor in the same respect.",
+    "claims": [
+      "All sciences have the end of theology as their last end, but not all equally immediately."
+    ],
+    "concepts": [
+      "ultimate end",
+      "use of the sciences in theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e732-d1e110",
+        "vn58an-d1e732-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e732-d1e388": {
+    "summary": "Reply to the second objection: even if all truths were equally true, some conform more than others to what is proper to theology, and may therefore be used differently. Henry refers to an earlier discussion for the point that truth is not in fact equal in all things.",
+    "claims": [
+      "Some truths conform more than others to what is proper to theology and are more useful to it on that account."
+    ],
+    "concepts": [
+      "truth",
+      "degrees of truth",
+      "use of the sciences in theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e732-d1e121"
+      ]
+    }
+  }
+}

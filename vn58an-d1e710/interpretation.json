@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:43Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e710.xml"
+  },
+  "vn58an-d1e710": {
+    "summary": "Should the other sciences be learned only for the use of theology? Henry distinguishes: sciences with a proper end of their own, such as medicine, politics and the crafts, may be learned for that end. The purely speculative philosophical sciences may be learned only for theology (or as preparation for another science), because knowing is not the final end of human life and they do not contain that end.",
+    "claims": [
+      "Purely speculative philosophy may be learned only for the use of theology or to prepare for another science.",
+      "Sciences with a proper end beyond knowing may be learned for that end.",
+      "Knowledge is choiceworthy in itself but is not a final end."
+    ],
+    "concepts": [
+      "purpose of learning",
+      "speculative science",
+      "ultimate end",
+      "vision of God",
+      "vanity"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e710-d1e110",
+        "vn58an-d1e710-d1e123",
+        "vn58an-d1e710-d1e144",
+        "vn58an-d1e710-d1e151",
+        "vn58an-d1e710-d1e241",
+        "vn58an-d1e710-d1e252"
+      ]
+    }
+  },
+  "vn58an-d1e710-d1e110": {
+    "summary": "First argument, for the view that the other sciences should be learned only for the use of theology: taking up something useful without ordering it to its end is abuse, and the other sciences have been granted to human beings only as useful to theology.",
+    "claims": [],
+    "concepts": [
+      "purpose of learning",
+      "use of the sciences in theology",
+      "abuse"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e710-d1e123": {
+    "summary": "Second argument for the same view: a science that does not of itself avail for salvation but leads into error unless put to the use of a better science should be learned only for that use. All the other sciences are such, as Ambrose and Jerome attest.",
+    "claims": [],
+    "concepts": [
+      "purpose of learning",
+      "error",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e710-d1e144": {
+    "summary": "Argument to the contrary: what is good in itself is to be chosen for itself even if it can also be chosen for something else, like the virtues. The truth of the philosophical sciences is such a good.",
+    "claims": [],
+    "concepts": [
+      "purpose of learning",
+      "good in itself",
+      "truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e710-d1e151": {
+    "summary": "Henry replies that every human science must be ordered to the end of human life, the open vision of God, by way of some nearer end. Sciences with an end of their own beyond knowing, such as carpentry, medicine or politics, may be learned without reference to theology, since that end links them to the end of human life. Purely speculative philosophy has no end but knowing, and Aristotle was wrong to place the end of life there; so it may be learned only for theology, or to prepare for another science, as logic and natural philosophy for medicine. Those who stop at knowing the natures of things walk in vanity.",
+    "claims": [
+      "The end of human life is the open vision of God, not speculation through the speculative sciences as Aristotle held.",
+      "Sciences with a proper end other than knowing may be learned without being directed to the use of theology.",
+      "Purely speculative philosophical sciences may be learned only for the use of theology, or as preparation for another science."
+    ],
+    "concepts": [
+      "purpose of learning",
+      "vision of God",
+      "speculative science",
+      "vanity",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e710-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e710-d1e241": {
+    "summary": "Reply to the first two arguments: they hold for sciences that have no proper end; it is vain and not permitted to learn these except for theology, and whoever dwells on philosophy for its own sake can hardly escape errors against the faith. Sciences with proper ends have been granted for other purposes as well and may be learned without danger of error.",
+    "claims": [
+      "Whoever pursues philosophy for its own sake can hardly avoid errors contrary to the true faith.",
+      "Sciences with their own ends may be learned without danger of error, apart from any use in theology."
+    ],
+    "concepts": [
+      "purpose of learning",
+      "error",
+      "philosophy",
+      "speculative science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e710-d1e110",
+        "vn58an-d1e710-d1e123",
+        "vn58an-d1e710-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e710-d1e252": {
+    "summary": "Reply to the argument to the contrary: every science and virtue is to be chosen for itself formally, but not as a final end, which is the point at issue. To rest in the liberal sciences for the delight of knowing, without ordering that knowledge to a further use and above all to theology, is wholly illicit.",
+    "claims": [
+      "Science is choiceworthy in itself formally but not as a final end.",
+      "To rest in the liberal sciences for the pleasure of knowing is not permitted."
+    ],
+    "concepts": [
+      "purpose of learning",
+      "good in itself",
+      "final end",
+      "pleasure of knowing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e710-d1e144"
+      ]
+    }
+  }
+}

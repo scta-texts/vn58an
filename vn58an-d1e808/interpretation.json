@@ -1,0 +1,153 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e808.xml"
+  },
+  "vn58an-d1e808": {
+    "summary": "Should the whole of theology have been written at once? Henry says no: people sunk in sin had to be led by steps, first by the Old Testament, which restrained them by fear, and then by the New, which teaches the love of justice. The gospel was properly to be preached, not written, and was written only because many turned away from it.",
+    "claims": [
+      "Scripture was fittingly written in stages, the Old Testament before the New.",
+      "The Mosaic law is a middle step between lawless revenge and the perfection of the gospel.",
+      "A teaching must be fitted to the disposition of those who receive it."
+    ],
+    "concepts": [
+      "writing of Scripture",
+      "Old and New Testament",
+      "gradual perfection",
+      "law as tutor",
+      "gospel"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e808-d1e110",
+        "vn58an-d1e808-d1e126",
+        "vn58an-d1e808-d1e134",
+        "vn58an-d1e808-d1e152",
+        "vn58an-d1e808-d1e161",
+        "vn58an-d1e808-d1e281",
+        "vn58an-d1e808-d1e288"
+      ]
+    }
+  },
+  "vn58an-d1e808-d1e110": {
+    "summary": "First objection: theology should have been written complete all at once, not first the Old and then the New Testament, because nature, and still more its author, always does what is better, and to receive the whole is better than to receive a part.",
+    "claims": [],
+    "concepts": [
+      "writing of Scripture",
+      "Old and New Testament",
+      "author of nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e808-d1e126": {
+    "summary": "Second objection: the more perfect a science is, the better and more easily it teaches, and theology was written to teach human beings.",
+    "claims": [],
+    "concepts": [
+      "writing of Scripture",
+      "teaching",
+      "perfection of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e808-d1e134": {
+    "summary": "First argument to the contrary: Paul says that the animal comes before the spiritual, and the Old Testament is animal, the New spiritual.",
+    "claims": [],
+    "concepts": [
+      "Old and New Testament",
+      "writing of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e808-d1e152": {
+    "summary": "Second argument to the contrary: Paul calls the law a tutor leading to Christ, and a tutor must come before that to which it leads, so the Old Testament had to be written before the New.",
+    "claims": [],
+    "concepts": [
+      "Old and New Testament",
+      "law as tutor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e808-d1e161": {
+    "summary": "Henry replies that theology was to be written in the manner and at the time that best suited its use, and human beings must be led step by step from the imperfect to the perfect, in action as well as in knowledge. People sunk in sin first had to learn to give it up from fear of punishment, through the Old Testament, before learning to love virtue through the New. The rule of an eye for an eye is a middle step between boundless revenge and the renunciation of all revenge. The gospel itself was not meant to be written but to be preached and inscribed in hearts; it was written because many turned aside from the preaching.",
+    "claims": [
+      "Theology was to be written in stages, because human beings must be led gradually from the imperfect to the perfect in both knowledge and action.",
+      "The Old Testament teaches people to flee sin from fear of punishment, the New to love virtue from zeal for justice.",
+      "The gospel was meant to be preached and written in hearts, and was put into writing only because many turned away from it."
+    ],
+    "concepts": [
+      "Old and New Testament",
+      "gradual perfection",
+      "law as tutor",
+      "law of retaliation",
+      "gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e808-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e808-d1e281": {
+    "summary": "Reply to the first objection: the author of nature does what is better when it is possible and fitting, but it was more fitting for human beings that the science be written in parts than all at once.",
+    "claims": [
+      "It was more fitting for human beings that Scripture be written in parts than all at once."
+    ],
+    "concepts": [
+      "writing of Scripture",
+      "fittingness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e808-d1e110",
+        "vn58an-d1e808-d1e161"
+      ]
+    }
+  },
+  "vn58an-d1e808-d1e288": {
+    "summary": "Reply to the second objection: a more perfect science teaches better only when the recipient is disposed to it. One who is not disposed is taught more easily, and better for their condition, by a less perfect science.",
+    "claims": [
+      "A less perfect science teaches an ill-disposed recipient better than a more perfect one."
+    ],
+    "concepts": [
+      "teaching",
+      "disposition of the learner",
+      "gradual perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e808-d1e126",
+        "vn58an-d1e808-d1e161"
+      ]
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1352.xml"
+  },
+  "vn58an-d1e1352": {
+    "summary": "Asks whether any true exposition of Scripture may be accepted without distinction. Henry says that an exposition must, besides being true, fit the context and build up faith or morals, and that acceptable ones are ranked: the literal before the mystical, the author's certain intent before other senses, and what Scripture elsewhere confirms before what reason alone supports.",
+    "claims": [
+      "A true exposition is acceptable only if it fits the context and builds up faith or morals.",
+      "The literal sense comes first and the mystical is founded on it.",
+      "The author's intention, when it can be known, is the first criterion among several senses."
+    ],
+    "concepts": [
+      "true exposition",
+      "intention of the author",
+      "context of the letter",
+      "literal sense",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1352-d1e110",
+        "vn58an-d1e1352-d1e121",
+        "vn58an-d1e1352-d1e141",
+        "vn58an-d1e1352-d1e146",
+        "vn58an-d1e1352-d1e251",
+        "vn58an-d1e1352-d1e339",
+        "vn58an-d1e1352-d1e365",
+        "vn58an-d1e1352-d1e374"
+      ]
+    }
+  },
+  "vn58an-d1e1352-d1e110": {
+    "summary": "First argument that not every true exposition is to be accepted without distinction: otherwise what Christ himself expounded could be expounded in another way, which was denied above.",
+    "claims": [],
+    "concepts": [
+      "true exposition",
+      "Christ as expositor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1352-d1e121": {
+    "summary": "Second argument: Pope Clement says that many words of Scripture can be bent to whatever sense one presumes, but one should not look for a foreign, external sense and should take the sense of truth from the Scriptures themselves.",
+    "claims": [],
+    "concepts": [
+      "true exposition",
+      "foreign sense",
+      "Scripture as its own interpreter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1352-d1e141": {
+    "summary": "Argument to the contrary: all truths agree with what is true, as the Philosopher says; since this science contains only truth, every true exposition fits it.",
+    "claims": [],
+    "concepts": [
+      "true exposition",
+      "harmony of truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1352-d1e146": {
+    "summary": "Henry's determination, first part, divides the question. Is every true exposition to be accepted? No: one that conflicts with the context of the letter, or that does not serve to build up faith or morals, is irrelevant and to be rejected, though Augustine says that whoever misses the author but builds up charity errs without harm and should still be corrected. Are the relevant ones to be accepted indifferently? No again: where a literal sense can be had it must be taken first and principally, and the mystical sense founded on it, since without the deed as foundation one builds on air.",
+    "claims": [
+      "A true exposition is to be rejected if it conflicts with the context of the letter or does not build up faith or morals.",
+      "Every true exposition that fits the context and builds up faith or morals is to be accepted.",
+      "Where a literal sense can be had it is to be expounded first, and the mystical sense founded on it."
+    ],
+    "concepts": [
+      "true exposition",
+      "context of the letter",
+      "edification",
+      "literal sense",
+      "mystical sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1352-d1e121",
+        "vn58an-d1e1352-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e1352-d1e251": {
+    "summary": "Second part of the determination: criteria for choosing among several suitable senses, literal or mystical. One should prefer the sense the author certainly intended; failing that, one that the context allows and that agrees with sound faith; failing that, one that faith alone prescribes. A sense confirmed from another passage of Scripture ranks higher than one supported only by reason, which Augustine calls a dangerous habit. One should not cling to one's own opinion as if it were Scripture's, and where two opinions are reasonable and neither harms the faith, neither should be given full belief or absolutely refuted.",
+    "claims": [
+      "The sense the author intended is to be preferred when it can be known.",
+      "When the author's intent is hidden, the sense must fit the context and sound faith.",
+      "A sense confirmed from other passages of Scripture is better than one established by reason alone.",
+      "It is pride to defend one's own opinion as the meaning of Scripture."
+    ],
+    "concepts": [
+      "intention of the author",
+      "rule of faith",
+      "context of the letter",
+      "Scripture as its own interpreter",
+      "probable opinion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1352-d1e146"
+      ]
+    }
+  },
+  "vn58an-d1e1352-d1e339": {
+    "summary": "Reply to the first argument: where Christ has expounded a text, no other exposition may be taken in the same kind as the one the writer principally meant, but in another kind another may be accepted as fitting. Henry adds, with Augustine, that a writer may himself have understood several expositions under one letter, one of them principal.",
+    "claims": [
+      "A writer of Scripture may have understood several expositions under the same letter, with one as principal."
+    ],
+    "concepts": [
+      "Christ as expositor",
+      "intention of the author",
+      "multiple senses of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1352-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1352-d1e365": {
+    "summary": "Reply to the second argument: a sense is foreign and external, properly speaking, only if it is irrelevant in one of the two ways described. Any other can be relevant so long as it agrees with the surrounding text and that text does not more expressly point to another sense.",
+    "claims": [
+      "Only a sense that conflicts with the context or fails to edify counts as foreign to Scripture."
+    ],
+    "concepts": [
+      "foreign sense",
+      "context of the letter",
+      "true exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1352-d1e121",
+        "vn58an-d1e1352-d1e146"
+      ]
+    }
+  },
+  "vn58an-d1e1352-d1e374": {
+    "summary": "Reply to the argument to the contrary, counted here as the third: every true exposition fits Scripture in the sense of not contradicting it, since no truth is contrary to the truth of Scripture; but only one that meets the two conditions fits it by conforming to it.",
+    "claims": [
+      "No truth is contrary to the truth of Scripture.",
+      "Not contradicting Scripture is not enough to make an exposition conform to it."
+    ],
+    "concepts": [
+      "harmony of truths",
+      "true exposition",
+      "truth of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1352-d1e141",
+        "vn58an-d1e1352-d1e146"
+      ]
+    }
+  }
+}

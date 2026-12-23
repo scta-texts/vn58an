@@ -1,0 +1,522 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:05Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e106.xml"
+  },
+  "vn58an-d1e106": {
+    "summary": "Do human beings know by nature or by acquisition? Henry reviews three ancient accounts of how forms come to be in a subject: from outside (Plato, Avicenna), by the uncovering of hidden forms (Anaxagoras), and by the drawing of potency into act (Aristotle). He rejects the first two in so far as they deny real action to proximate causes, and combines Aristotle with Plato: created agents bring forms and knowledge into act imperfectly, and God directly impresses their perfection. So knowledge belongs to us by nature only in potency, and in act by study and acquisition.",
+    "claims": [
+      "Knowing belongs to human beings by nature in potency, but in act and perfection only by study and acquisition.",
+      "Knowledge is neither recollection nor a mere influx from a separate intelligence.",
+      "Created causes and God as eternal exemplar work together in producing knowledge, virtue and natural forms.",
+      "It belongs to human perfection to have no natural knowledge but reason, by which all arts can be acquired."
+    ],
+    "concepts": [
+      "acquired knowledge",
+      "origin of forms",
+      "recollection",
+      "Aristotle and Plato",
+      "potency and act",
+      "secondary causes"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e106-d1e110",
+        "vn58an-d1e106-d1e123",
+        "vn58an-d1e106-d1e133",
+        "vn58an-d1e106-d1e144",
+        "vn58an-d1e106-d1e160",
+        "vn58an-d1e106-d1e170",
+        "vn58an-d1e106-d1e186",
+        "vn58an-d1e106-d1e193",
+        "vn58an-d1e106-d1e210",
+        "vn58an-d1e106-d1e228",
+        "vn58an-d1e106-d1e235",
+        "vn58an-d1e106-d1e288",
+        "vn58an-d1e106-d1e343",
+        "vn58an-d1e106-d1e356",
+        "vn58an-d1e106-d1e469",
+        "vn58an-d1e106-d1e612",
+        "vn58an-d1e106-d1e647",
+        "vn58an-d1e106-d1e665",
+        "vn58an-d1e106-d1e706",
+        "vn58an-d1e106-d1e730",
+        "vn58an-d1e106-d1e836",
+        "vn58an-d1e106-d1e856",
+        "vn58an-d1e106-d1e921",
+        "vn58an-d1e106-d1e983",
+        "vn58an-d1e106-d1e1003"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e110": {
+    "summary": "First argument that human beings know by nature: a natural power can perform its operation naturally, since powers are determined by their acts. The human cognitive power is a natural power, and its operation is to know and understand.",
+    "claims": [],
+    "concepts": [
+      "natural power",
+      "knowledge by nature",
+      "operation of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e123": {
+    "summary": "Second argument for knowledge by nature: nature does not fail in what is necessary, and knowledge is necessary to human beings for the conduct of life and for their end, beatitude.",
+    "claims": [],
+    "concepts": [
+      "nature does not fail in necessities",
+      "knowledge by nature",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e133": {
+    "summary": "Third argument for knowledge by nature: the higher a power, the more perfectly it performs its operation. The intellect is higher than sense, and sense performs its operation naturally without acquiring anything; much more should the intellect, since to know at once is more perfect than to know by inquiry.",
+    "claims": [],
+    "concepts": [
+      "intellect and sense",
+      "perfection of powers",
+      "knowledge by nature",
+      "inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e144": {
+    "summary": "Fourth argument for knowledge by nature: higher things attain their perfection by fewer acts, as the first celestial sphere does by a single motion. Sense is perfected in one simple act, so the higher intellect should be too, which means knowing naturally without inquiry.",
+    "claims": [],
+    "concepts": [
+      "perfection of powers",
+      "celestial spheres",
+      "intellect and sense",
+      "knowledge by nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e160": {
+    "summary": "Fifth argument for knowledge by nature: a boy skilfully questioned step by step answers all the questions of geometry like an expert, as Augustine reports from Plato, and he could not do so without naturally having that art.",
+    "claims": [],
+    "concepts": [
+      "boy questioned on geometry",
+      "recollection",
+      "innate knowledge",
+      "Plato"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e170": {
+    "summary": "Sixth argument for knowledge by nature: the more perfect animal should have the more perfect nature. Other animals such as bees, ants and spiders have naturally the knowledge they need to live, so human beings, who are more perfect, should have by nature all the knowledge they need.",
+    "claims": [],
+    "concepts": [
+      "animal instinct",
+      "human nature",
+      "knowledge by nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e186": {
+    "summary": "Seventh argument for knowledge by nature: what is done solely under the guidance of nature is done naturally, and human beings know and understand solely under the guidance of natural reason.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "knowledge by nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e193": {
+    "summary": "Eighth argument for knowledge by nature: whoever travels a road naturally reaches its end naturally. The syllogism is the road to knowledge, and human beings follow it naturally, as is shown in the Perspectiva by the child who, seeing two apples, picks the more beautiful one as if drawing a conclusion.",
+    "claims": [],
+    "concepts": [
+      "natural syllogizing",
+      "syllogism",
+      "knowledge by nature",
+      "practical reasoning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e210": {
+    "summary": "First argument to the contrary: what belongs to us by nature needs no study or time, but knowing does need them. Aristotle says that intellectual virtue comes mostly from teaching and requires experience and time, and that beginners string words together without yet knowing, because the habit must first become like a nature.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "acquired habit",
+      "intellectual virtue",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e228": {
+    "summary": "Second argument to the contrary: what belongs to a species by nature is found equally in all its individuals, like the ability to laugh; knowledge is not found equally in all human beings.",
+    "claims": [],
+    "concepts": [
+      "specific properties",
+      "inequality of knowledge",
+      "acquired knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e235": {
+    "summary": "Opens the answer by placing the question of knowledge within the general problem of how forms, whether natural or habits of the soul, come to be in a subject; there were three ancient opinions. The first makes them come wholly from outside, from a separate giver of forms. Its older version is Plato's: souls existed before their bodies, received all knowledge from the ideas, lost the use of it in the body and recover it by exercise, so that to learn is to remember.",
+    "claims": [],
+    "concepts": [
+      "origin of forms",
+      "giver of forms",
+      "recollection",
+      "pre-existence of souls",
+      "Plato"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e106-d1e288": {
+    "summary": "Reports the later version of the first opinion and then the contrary one. Avicenna and the Arabs held that the soul never existed without the body and receives knowledge and virtue from the influence of a separate intelligence, our study merely preparing it and removing obstacles. Anaxagoras and Anaximander held on the contrary that all forms are already present but hidden, and only the obstacle to their appearing is removed, as when rust is filed from gold. All these views deny that knowledge is acquired.",
+    "claims": [
+      "Platonists, Avicenna and the defenders of hidden forms all deny that knowledge is truly acquired."
+    ],
+    "concepts": [
+      "Avicenna",
+      "separate intelligence",
+      "latency of forms",
+      "Anaxagoras",
+      "acquisition of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e235"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e343": {
+    "summary": "Rejects both opinions in general: they make every lower and outer agent act only accidentally, as remover of an obstacle, and so attribute all action to the first causes. This detracts from the order of the universe, in which God arranged that lower things be governed by higher ones through intermediaries.",
+    "claims": [
+      "Proximate causes act by themselves and not only by removing obstacles.",
+      "To deny action to proximate causes detracts from the order of the universe established by God."
+    ],
+    "concepts": [
+      "secondary causes",
+      "accidental causality",
+      "order of the universe",
+      "origin of forms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e235",
+        "vn58an-d1e106-d1e288"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e356": {
+    "summary": "Assesses Plato article by article. He was right that pure truth is seen in the light of the divine ideas while the senses alone yield only opinion, and right that this light is always present to the soul. He was wrong that God illuminates of necessity, for God illuminates by will and in proportion to each one's soundness; this error led Plato to posit the pre-existence of souls. Henry says that Plato 'dreamed' the state of innocence: the soul is clouded by its present condition, not because knowledge lies hidden in it but because the reception of divine illumination is impeded, as in Hugh of St Victor's account of the blinded eye of contemplation and the bleary eye of reason.",
+    "claims": [
+      "Plato rightly held that pure truth is seen only in the light of the divine ideas, which is always present to the soul.",
+      "God illuminates the soul by will, not by necessity.",
+      "In its present state the body does not hide knowledge already in the soul but impedes the reception of divine illumination."
+    ],
+    "concepts": [
+      "Plato",
+      "divine ideas",
+      "state of innocence",
+      "divine freedom",
+      "eye of contemplation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e235"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e469": {
+    "summary": "Presents Aristotle's middle position and joins it to Plato's. For Aristotle all such forms pre-exist in the subject in potency and are brought into act by a proximate external agent, which neither inserts the form nor uncovers it but makes what was potentially such to be actually such; so also virtue and knowledge. Aristotle attributed too much to particular causes and Plato too little, unless each meant what the other said. The two are to be combined: in knowledge, virtue and natural generation, the particular agent produces what is imperfect, and God as universal agent and eternal exemplar directly impresses the perfection.",
+    "claims": [
+      "Forms, virtues and knowledge pre-exist in the subject in potency and are brought into act by an external agent.",
+      "Aristotle attributed too much to particular causes and Plato too little, so their accounts must be combined.",
+      "In every generation of form or knowledge God directly works what is perfect, and through created agents what is imperfect."
+    ],
+    "concepts": [
+      "origin of forms",
+      "potency and act",
+      "Aristotle and Plato",
+      "universal and particular agents",
+      "eternal exemplar"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e235",
+        "vn58an-d1e106-d1e288",
+        "vn58an-d1e106-d1e343",
+        "vn58an-d1e106-d1e356"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e612": {
+    "summary": "Rejects the remaining positions. Nothing can impress perfect truth unless it acts immediately through what is its own truth, as a seal does. A stone acts on the intellect through its species and an ass generates through a power sent into matter; created intelligences have only likenesses of things, not their truths; so only God can form perfect truth in mind or matter. This refutes Avicenna; the theory of hidden forms fails because contraries would be together in act and learning would be mere remembering. Henry limits his remarks to habits acquired in the human way, leaving infused habits aside.",
+    "claims": [
+      "Only God, who has in himself the truths of things, can immediately impress perfect truth on mind or matter.",
+      "Created intelligences have only likenesses of things and so cannot be givers of perfect forms.",
+      "Forms are not hidden in their subjects in act, for then contraries would exist together in act."
+    ],
+    "concepts": [
+      "Avicenna",
+      "separate intelligence",
+      "latency of forms",
+      "perfect truth",
+      "infused habits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e288",
+        "vn58an-d1e106-d1e469"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e647": {
+    "summary": "States the answer briefly: knowing belongs to us by nature in potency, but in act and perfection by study and acquisition. This is what the two arguments to the contrary establish; the earlier arguments need replies because they try to show that perfect knowing is natural.",
+    "claims": [
+      "Knowing belongs to human beings by nature in potency, but in act and perfection only by study and acquisition."
+    ],
+    "concepts": [
+      "acquired knowledge",
+      "potency and act",
+      "study",
+      "knowledge by nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e469",
+        "vn58an-d1e106-d1e210",
+        "vn58an-d1e106-d1e228"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e665": {
+    "summary": "Reply to the first argument: a power is called natural in two ways (Boethius). As a force determined to one effect, like fire's heating, the cognitive power is not natural. As a quality belonging to a thing's substance it is natural in relation to its subject, being innate in the soul; but in relation to its act, above all knowledge of what follows from principles, it is rational, since reasoning inquiry is open to opposites and can go wrong.",
+    "claims": [
+      "The cognitive power is natural in relation to the soul but rational in relation to the act of knowing conclusions.",
+      "Natural powers are determined to one effect, rational powers are open to opposites."
+    ],
+    "concepts": [
+      "natural and rational powers",
+      "rational inquiry",
+      "cognitive power",
+      "Boethius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e706": {
+    "summary": "Reply to the second argument: nature does not fail in necessities if it gives the means of acquiring them, as it gave human beings reason and hands in place of the covering and weapons given to animals. What is necessary for existence it gives directly, and what is necessary for well-being directly or through such means; and if something belonging to a creature's perfection exceeds nature altogether, the author of nature works it directly.",
+    "claims": [
+      "Nature provides what is necessary by giving human beings the means to acquire it, reason and hands.",
+      "What a creature's perfection requires beyond the power of nature is worked directly by God."
+    ],
+    "concepts": [
+      "nature does not fail in necessities",
+      "reason and hands",
+      "author of nature",
+      "human perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e123"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e730": {
+    "summary": "Reply to the third argument: the intellectual power is more perfect than sense in its operation and object, but not always in its manner of operating. As intellect it grasps first principles at once, without discourse, and even so not wholly by nature, since it needs an object received from outside and the eternal exemplar. As reason it must inquire into what follows, and in this respect it is slower than sense; but this comes from the order of things. Angels reach their perfection by one simple act, human beings by many, and lower things reach only a lesser good, so discourse is a sign of perfection rather than of imperfection.",
+    "claims": [
+      "The intellect grasps first principles without discourse, though not without an object from outside.",
+      "As reason the intellectual power reaches knowledge of conclusions only by inquiry.",
+      "Human discourse shows more perfection than the simple act of sense, because it attains a more perfect good."
+    ],
+    "concepts": [
+      "intellect and reason",
+      "first principles",
+      "discursive reasoning",
+      "angels",
+      "degrees of perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e836": {
+    "summary": "Reply to the fourth argument: a higher thing needs fewer operations than a lower one only when both attain the same perfection, as an angel needs fewer than a human being to know. When the higher attains a more perfect good it may well need more, as the higher spheres have several motions and the elements only one each.",
+    "claims": [
+      "A higher nature may need more operations than a lower one when it attains a more perfect good."
+    ],
+    "concepts": [
+      "degrees of perfection",
+      "celestial spheres",
+      "angels",
+      "intellect and sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e144",
+        "vn58an-d1e106-d1e730"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e856": {
+    "summary": "Reply to the fifth argument: the boy answers not from knowledge hidden in his soul, as Plato thought, but because the questions proceed by immediate steps from principles whose terms he has learned through the senses, especially if he is quick-witted and divine illumination assists. If asked through steps that were not immediate, or about things not so connected, he would fail; as Augustine argues against Plato, no one answers in this way about sensible things they have not seen. Augustine had once shared Plato's view and withdrew it in the Retractations.",
+    "claims": [
+      "The boy answers questions of geometry because each follows immediately from principles whose terms he knows, not because he remembers.",
+      "No one can answer in this way about sensible things never perceived, which shows that knowledge is not recollection."
+    ],
+    "concepts": [
+      "boy questioned on geometry",
+      "recollection",
+      "first principles",
+      "divine illumination",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e160",
+        "vn58an-d1e106-d1e235"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e921": {
+    "summary": "Reply to the sixth argument: human nature is more perfect than that of animals precisely in having no natural knowledge. Animal skill is determined to one way, so that every swallow builds alike, and nature gave it because animals lack reason; human beings can provide for themselves in many ways through reason. As the hand is the instrument of instruments and human beings have no natural tool, so they have no natural art, but reason by which they can acquire them all.",
+    "claims": [
+      "It belongs to human perfection to have no natural knowledge.",
+      "Animal skill is determined to one way of acting, while reason can do the same thing in many ways.",
+      "Human beings have no natural art because they have reason, by which they can acquire every art."
+    ],
+    "concepts": [
+      "animal instinct",
+      "reason and hands",
+      "arts",
+      "human perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e170",
+        "vn58an-d1e106-d1e706"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e983": {
+    "summary": "Reply to the seventh argument: reason in us is both nature and reason. As nature it grasps first principles by a simple concept, though in act only with acquired intelligible species; as reason it proceeds by discourse, and so knows rationally and by acquired, not innate, knowledge.",
+    "claims": [
+      "Knowledge gained under the guidance of discursive reason is rational and acquired, not natural."
+    ],
+    "concepts": [
+      "natural reason",
+      "discursive reasoning",
+      "first principles",
+      "acquired knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e186",
+        "vn58an-d1e106-d1e730"
+      ]
+    }
+  },
+  "vn58an-d1e106-d1e1003": {
+    "summary": "Reply to the eighth argument: one can act by a syllogism without acting syllogistically, that is, without attending to the order of the middle term to the extremes, which requires an acquired art. So the child choosing the finer apple follows a practical syllogism, with the universal major from reason, the particular minor from sense, and the conclusion made by the will, but without the art. Even Ambrose's dog, tracking a hare at a crossroads by eliminating paths, follows the rule of the syllogism without perceiving it. All agents that act by cognition are directed by the art that exists in the eternal light, whether they perceive its impression or not.",
+    "claims": [
+      "Human beings naturally act by way of the syllogism, but acting syllogistically requires an acquired art.",
+      "In the practical syllogism reason supplies the universal major, sense the particular minor, and the will the conclusion.",
+      "All agents that act by cognition, animals included, are directed by the art in the eternal light."
+    ],
+    "concepts": [
+      "natural syllogizing",
+      "practical syllogism",
+      "Ambrose's dog",
+      "art of logic",
+      "eternal light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e106-d1e193"
+      ]
+    }
+  }
+}

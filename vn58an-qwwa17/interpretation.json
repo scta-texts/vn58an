@@ -1,0 +1,42 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwa17.xml"
+  },
+  "vn58an-qwwa17": {
+    "summary": "Sets out two questions on the audience of theological exposition: whether all should receive it, and whether everyone should receive every kind.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "hearer of the science",
+      "capacity of the learner"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa17-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwa17-d1e107": {
+    "summary": "Introduces article 17, on expounding this science with regard to those to whom it is expounded, and raises two questions: whether it is to be expounded to all without distinction, and whether every exposition of it is to be put before everyone without distinction.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "hearer of the science",
+      "capacity of the learner"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

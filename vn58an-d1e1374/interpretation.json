@@ -1,0 +1,141 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1374.xml"
+  },
+  "vn58an-d1e1374": {
+    "summary": "Asks whether exposition by reason or by authority is better. For establishing faith Henry puts canonical authority above any reason; for understanding what is believed he puts true reason above any authority. Since our weak intellect easily mistakes false reasons for true ones and most objects of faith exceed reason, authority is better absolutely in this science, though reason is prior by nature.",
+    "claims": [
+      "For establishing faith, canonical authority is better than any reason.",
+      "For understanding what is believed, true reason is better than any authority.",
+      "Absolutely, and because of our weakness, exposition by canonical authority is better in this science."
+    ],
+    "concepts": [
+      "authority and reason",
+      "canonical authority",
+      "understanding and belief",
+      "weakness of the intellect",
+      "certainty of adherence"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1374-d1e110",
+        "vn58an-d1e1374-d1e128",
+        "vn58an-d1e1374-d1e136",
+        "vn58an-d1e1374-d1e143",
+        "vn58an-d1e1374-d1e297",
+        "vn58an-d1e1374-d1e310"
+      ]
+    }
+  },
+  "vn58an-d1e1374-d1e110": {
+    "summary": "First argument that exposition by authority is better than exposition by reason: the better exposition is the one that gives more certainty of the writer's intention, and authority can say what the writer meant, while reason can show only that something is true.",
+    "claims": [],
+    "concepts": [
+      "authority and reason",
+      "intention of the author",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1374-d1e128": {
+    "summary": "Second argument: the better exposition is the one that can less be contradicted; everyone must obey authority, but what seems a reason to one seems to another a persuasion that can be answered.",
+    "claims": [],
+    "concepts": [
+      "authority and reason",
+      "obedience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1374-d1e136": {
+    "summary": "Argument to the contrary: the better exposition instructs more, and reason instructs more than authority, since reason makes one understand while authority makes one believe.",
+    "claims": [],
+    "concepts": [
+      "authority and reason",
+      "understanding and belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1374-d1e143": {
+    "summary": "Henry's determination distinguishes canonical from other authority, lucid from doubtful reason, and exposition aimed at right belief from exposition aimed at understanding. For right belief canonical authority outranks any reason; lucid reason outranks non-canonical authority (the print's 'cathosica' seems a slip for 'canonica'), which in turn outranks doubtful reason. For understanding, true reason outranks every authority. Because our intellect is weak and often takes a false reason for a true one, however, all reasoning in this science of faith must rest on authority, so exposition by the authority of the canon is better absolutely. By the order of nature reason would come first, but for us authority must; only in believable matters within reason's reach may reason come first for the advanced. Felician's mistake was to distinguish kinds of people and not kinds of objects of belief.",
+    "claims": [
+      "For right belief, exposition by canonical authority is better than exposition by any reason.",
+      "Lucid reason outranks human, non-canonical authority, and confirmed authority outranks doubtful reason.",
+      "For understanding what is believed, true reason is better than any authority.",
+      "Because of the weakness of our intellect, authority in this science comes before reason and is better absolutely, although reason is prior by nature.",
+      "In believable matters within the reach of natural reason, reason may come first for the advanced."
+    ],
+    "concepts": [
+      "authority and reason",
+      "canonical authority",
+      "weakness of the intellect",
+      "order of nature and order of time",
+      "objects of belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1374-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e1374-d1e297": {
+    "summary": "Reply to the first argument: authority is more certain of the writer's intention as regards strengthening faith, at which the writer's authority aims, but not as regards causing understanding, which reason illumines.",
+    "claims": [
+      "Authority strengthens faith, while reason causes understanding."
+    ],
+    "concepts": [
+      "authority and reason",
+      "intention of the author",
+      "understanding and belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1374-d1e110",
+        "vn58an-d1e1374-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e1374-d1e310": {
+    "summary": "Reply to the second argument: authority can less be contradicted only as regards the adherence that comes from faith. As regards clarity of knowledge, true reason can less be contradicted, and so exposition by reason is better for causing understanding; the argument to the contrary holds in that respect only.",
+    "claims": [
+      "In firmness of adherence authority is less open to contradiction, in clarity of knowledge true reason is."
+    ],
+    "concepts": [
+      "certainty of adherence",
+      "clarity of knowledge",
+      "authority and reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1374-d1e128",
+        "vn58an-d1e1374-d1e136"
+      ]
+    }
+  }
+}

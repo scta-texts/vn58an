@@ -1,0 +1,242 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:38:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e643.xml"
+  },
+  "vn58an-d1e643": {
+    "summary": "Does theology subalternate the other sciences? Henry defines subalternation by the difference between knowing that something is so and knowing why, and finds four modes of it in Aristotle. Theology subalternates all speculative and practical sciences in the first mode, since it knows the first cause and last end of what they assume from experience, and the manual arts in the second, but none in the third and fourth modes, where the lower science would have to use its principles.",
+    "claims": [
+      "Theology subalternates all other sciences, speculative and practical, in the first mode, and the manual arts in the second.",
+      "There are exactly four modes of subalternation, and only in two of them does the lower science use what the higher establishes.",
+      "It does not matter to subalternation whether the higher science gives the cause by reason or by revelation."
+    ],
+    "concepts": [
+      "subalternation",
+      "modes of subalternation",
+      "knowledge that and knowledge why",
+      "first cause",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e643-d1e110",
+        "vn58an-d1e643-d1e121",
+        "vn58an-d1e643-d1e145",
+        "vn58an-d1e643-d1e156",
+        "vn58an-d1e643-d1e180",
+        "vn58an-d1e643-d1e215",
+        "vn58an-d1e643-d1e342",
+        "vn58an-d1e643-d1e358",
+        "vn58an-d1e643-d1e390",
+        "vn58an-d1e643-d1e461",
+        "vn58an-d1e643-d1e496"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e110": {
+    "summary": "First objection: theology subalternates no science, because a subalternated science uses principles made clear in the subalternating one, as music uses those of arithmetic, and no science uses principles made clear in theology.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "principles of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e643-d1e121": {
+    "summary": "Second objection: the subalternating science always gives the reason why (propter quid) of the principles of which the lower science states only that they are so (quia), as Aristotle's examples show. Theology gives no such reason for the principles of the other sciences, since it does not even mention them.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "knowledge that and knowledge why",
+      "principles of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e643-d1e145": {
+    "summary": "Third objection: a subalternated science takes its principles as made clear by the subalternating one. What theology treats is of faith and known supernaturally, so it cannot be taken as known by sciences that rest only on the natural light.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "light of faith",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e643-d1e156": {
+    "summary": "Argument to the contrary: a science that considers from the prior, through the cause, what others consider from the posterior, through the effect, subalternates them. The others draw all their knowledge from the senses, whereas theology takes its starting point from divine reasons and oracles, which are the first causes of all.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "knowledge through the cause",
+      "sense knowledge",
+      "divine revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e643-d1e180": {
+    "summary": "Henry first defines subalternation: the holding of one science under another when both treat the same thing, one knowing why it is so, through the cause and from the prior, the other only that it is so, either by assuming it or from the effect. The sameness of the object is the material principle of the relation and the cause of the connection. The difference between the two ways of knowing is its formal principle and the cause of the distinction.",
+    "claims": [
+      "Subalternation holds between sciences that consider the same thing, one knowing why it is so and the other only that it is so.",
+      "Identity of the thing considered connects the two sciences; the difference in the way of considering distinguishes them."
+    ],
+    "concepts": [
+      "subalternation",
+      "knowledge that and knowledge why",
+      "mode of consideration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e215": {
+    "summary": "Henry derives exactly four modes of subalternation from Aristotle's four pairs of examples. In the first two both sciences consider the same thing absolutely: reason against experience (astronomy and navigation), and reason against practised habit of working (stereometry and the art of machines). In the other two the lower science considers the object under an added determination: a formal one (geometry of lines and optics, which deals with the visual line) or a material one (arithmetic and music, which deals with number in sound).",
+    "claims": [
+      "There are exactly four modes of subalternation, two based on the way of considering and two on the thing considered.",
+      "In the third and fourth modes the lower science considers its object chiefly by reason of what is determined, not by reason of the added determination."
+    ],
+    "concepts": [
+      "subalternation",
+      "modes of subalternation",
+      "experience",
+      "optics",
+      "music"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e180"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e342": {
+    "summary": "First conclusion: theology subalternates all other sciences in the first mode, because Scripture says why, through the cause and by reason, where the others say only that it is so from experience.",
+    "claims": [
+      "Theology subalternates all other sciences to itself in the first mode of subalternation."
+    ],
+    "concepts": [
+      "subalternation",
+      "theology and the other sciences",
+      "knowledge that and knowledge why"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e215"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e358": {
+    "summary": "Henry explains the conclusion: philosophers attend to proximate causes naturally bound to their effects, assume that these are so, and do not look to the voluntary first principle that is the reason why of everything else. Theology ascribes the causality of all that happens to God, even above the first principles assumed in the other sciences. He illustrates this from James on those who plan without saying 'if the Lord wills' and from Joseph, who ascribed his sale into Egypt to God's will.",
+    "claims": [
+      "Philosophers consider proximate causes and assume that they are so; theology considers the voluntary first cause that is the reason why of all others."
+    ],
+    "concepts": [
+      "first cause",
+      "proximate causes",
+      "will of God",
+      "providence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e342"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e390": {
+    "summary": "Henry applies the four modes in turn. In the first, theology subalternates all speculative sciences, since the first principles which the philosopher takes from experience have, as the theologian says, the divine will as the cause of their being; and all practical sciences, because it alone among human sciences reaches the ultimate end, God as the supernatural good of the rational creature. In the second mode it subalternates the manual arts, especially those concerned with divine worship, by giving them a rule of working according to justice. In the third and fourth it subalternates none, because God cannot be narrowed by any determination.",
+    "claims": [
+      "The first principles which the philosopher takes from experience have the divine will as the cause of their being.",
+      "Theology subalternates the practical sciences because it alone among human sciences attains the ultimate end of action.",
+      "Theology subalternates no science in the third or fourth mode, because God cannot be determined by any addition."
+    ],
+    "concepts": [
+      "subalternation",
+      "will of God",
+      "ultimate end",
+      "practical science",
+      "mechanical arts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e215",
+        "vn58an-d1e643-d1e342",
+        "vn58an-d1e643-d1e358"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e461": {
+    "summary": "Reply to the first objection: Henry rejects the view of some that every subalternated science uses what is established in the higher one. This holds only in the third and fourth modes; the sailor does not take from the astronomer that a conjunction brings a storm but gathers it from experience, and the builder of machines works by habit. Since theology subalternates in the first two modes only, the other sciences need not use its principles.",
+    "claims": [
+      "It is not true of every subalternation that the lower science uses what is established in the higher; this holds only in the third and fourth modes."
+    ],
+    "concepts": [
+      "subalternation",
+      "principles of the sciences",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e110",
+        "vn58an-d1e643-d1e215"
+      ]
+    }
+  },
+  "vn58an-d1e643-d1e496": {
+    "summary": "Reply to the second and third objections: the higher science need not mention the lower one's proper principles, but only consider first principles that would suffice to say why they are so if applied to them. In the first two modes the lower science does not even notice the cause known by the higher. It therefore makes no difference whether the higher science hands down that cause by natural reason or, like theology, by revelation, which also answers the third objection.",
+    "claims": [
+      "For subalternation in the first two modes it is enough that the higher science hand down the cause of what the lower science assumes, even if the lower takes no notice of it.",
+      "Whether the higher science gives the cause by natural reason or by revelation makes no difference to subalternation."
+    ],
+    "concepts": [
+      "subalternation",
+      "divine revelation",
+      "knowledge that and knowledge why",
+      "principles of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e643-d1e121",
+        "vn58an-d1e643-d1e145",
+        "vn58an-d1e643-d1e461"
+      ]
+    }
+  }
+}

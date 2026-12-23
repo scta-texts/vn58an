@@ -1,0 +1,117 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1276.xml"
+  },
+  "vn58an-d1e1276": {
+    "summary": "Asks whether Scripture should be expounded in every place. Henry distinguishes explaining the letter, which is needed wherever the letter is not clear by itself, from seeking the mystical sense, which is needed for whatever principally expresses the author's intent. He excepts connecting passages, texts whose letter is itself spiritual, and texts that Scripture has already expounded.",
+    "claims": [
+      "The letter is to be explained wherever it does not clearly show its own intent.",
+      "Whatever principally expresses the author's intent is to be expounded mystically.",
+      "Not every detail of Scripture carries a mystical sense."
+    ],
+    "concepts": [
+      "exposition",
+      "literal sense",
+      "mystical sense",
+      "intention of the author",
+      "clarity of Scripture"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1276-d1e110",
+        "vn58an-d1e1276-d1e128",
+        "vn58an-d1e1276-d1e143",
+        "vn58an-d1e1276-d1e153",
+        "vn58an-d1e1276-d1e310"
+      ]
+    }
+  },
+  "vn58an-d1e1276-d1e110": {
+    "summary": "First argument that Scripture should not be expounded everywhere: exposition looks for something outside the letter, so if everything were expounded nothing would be held as the letter sounds. Ambrose, on Genesis 1, says that when we read 'heaven' we should understand heaven.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1276-d1e128": {
+    "summary": "Second argument: Augustine tells Julian that where the matter is plain we must not add our own sense to Scripture, and it is plain in many places, such as the aprons Adam and Eve made after their sin.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "clarity of Scripture",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1276-d1e143": {
+    "summary": "Argument to the contrary: Augustine, commenting on John, says it is good to treat the text of Scripture without passing over any place, and he means exposition.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "completeness of exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1276-d1e153": {
+    "summary": "Henry's determination, by distinguishing two aims of exposition. Exposition of the letter's intent is always needed, except where the letter is already clear; there it would only trample, obscure or weaken the text. Exposition of the mystical sense is needed wherever something is set down principally to express the author's meaning, however historical it may be, as with Christ's miracles; it is not needed for connecting matter such as genealogies, just as not every part of a harp sounds. Two exceptions remain: where the letter itself states a spiritual sense, such as the command to love God, and where the writer or Christ has already supplied the mystical exposition. In the latter case no other may be sought in the same kind of exposition, though other kinds remain open.",
+    "claims": [
+      "The letter of Scripture is always to be expounded unless it already represents its intent clearly.",
+      "Whatever is set down principally to express the writer's intent is everywhere to be expounded mystically, even if it is historical.",
+      "Passages that only connect the principal ones need no mystical exposition.",
+      "Where Scripture or Christ supplies the mystical exposition, no other is to be sought within the same kind of exposition."
+    ],
+    "concepts": [
+      "exposition",
+      "literal sense",
+      "mystical sense",
+      "intention of the author",
+      "clarity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1276-d1e110",
+        "vn58an-d1e1276-d1e128",
+        "vn58an-d1e1276-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e1276-d1e310": {
+    "summary": "States that the arguments on both sides are answered by what has been said.",
+    "claims": [],
+    "concepts": [
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1276-d1e153"
+      ]
+    }
+  }
+}

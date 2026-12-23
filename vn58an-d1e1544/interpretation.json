@@ -1,0 +1,156 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1544.xml"
+  },
+  "vn58an-d1e1544": {
+    "summary": "Asks whether theology should speak plainly or ornately. Henry subordinates style to meaning: where ornament or correct grammar would obstruct understanding they are to be dropped, but eloquence that serves the truth is useful. The biblical authors had an eloquence of their own, following upon wisdom and unlike that of worldly rhetoric.",
+    "claims": [
+      "In theology style must serve meaning.",
+      "Eloquence is useful when it does not obstruct the truth.",
+      "The canonical authors had an eloquence proper to their authority."
+    ],
+    "concepts": [
+      "ornate speech",
+      "eloquence",
+      "plain speech",
+      "rhetoric",
+      "wisdom and eloquence"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1544-d1e110",
+        "vn58an-d1e1544-d1e128",
+        "vn58an-d1e1544-d1e136",
+        "vn58an-d1e1544-d1e143",
+        "vn58an-d1e1544-d1e370",
+        "vn58an-d1e1544-d1e379",
+        "vn58an-d1e1544-d1e386"
+      ]
+    }
+  },
+  "vn58an-d1e1544-d1e110": {
+    "summary": "First argument that this science should speak of God in ornate and well-composed speech: Aristotle says that speech should match its matter, and there is no more elegant matter than God and divine things.",
+    "claims": [],
+    "concepts": [
+      "ornate speech",
+      "matter of theology",
+      "style"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1544-d1e128": {
+    "summary": "Second argument: Scripture should speak in the way that most effectively persuades people of the truth, since it was produced for that purpose, and ornate speech does so.",
+    "claims": [],
+    "concepts": [
+      "ornate speech",
+      "persuasion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1544-d1e136": {
+    "summary": "Argument to the contrary: Chrysostom calls the divine words rustic and unpolished.",
+    "claims": [],
+    "concepts": [
+      "plain speech",
+      "style of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1544-d1e143": {
+    "summary": "Henry's determination: speech exists to communicate, so its quality must serve the thing to be explained. Where ornament hinders, by distracting the speaker, captivating the hearer or hiding the meaning, this science neglects it and would commit a barbarism or solecism sooner than harm the meaning; Catholic teachers should do the same, saying 'ossum' for bone if 'os' would be ambiguous. Where ornament does not hinder, it is useful and should be cultivated, since truth should not go unarmed against rhetoric used for falsehood. The canonical authors were eloquent as well as wise, with an eloquence that followed their wisdom and suited their authority, not that of the world.",
+    "claims": [
+      "The quality of speech must serve the explanation of the thing.",
+      "Theology disregards elegance and even grammatical correctness where they obstruct the meaning.",
+      "Eloquence that does not obstruct the meaning is useful and should be cultivated in the service of truth.",
+      "The canonical authors were both wise and eloquent, with an eloquence suited to their authority."
+    ],
+    "concepts": [
+      "ornate speech",
+      "eloquence",
+      "plain speech",
+      "wisdom and eloquence",
+      "rhetoric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1544-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e1544-d1e370": {
+    "summary": "Reply to the first argument: elegant matter does call for elegant speech, but only as fits the gravity of this science.",
+    "claims": [
+      "The speech of theology should be elegant only in a way that suits its gravity."
+    ],
+    "concepts": [
+      "ornate speech",
+      "gravity of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1544-d1e110",
+        "vn58an-d1e1544-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e1544-d1e379": {
+    "summary": "Reply to the second argument: ornament does persuade more effectively, but it must not be of a kind that destroys decorum, as the colours taught by the art of rhetoric would.",
+    "claims": [
+      "The ornament of theological speech must not be the kind taught by the art of rhetoric, which would destroy its decorum."
+    ],
+    "concepts": [
+      "ornate speech",
+      "rhetoric",
+      "persuasion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1544-d1e128",
+        "vn58an-d1e1544-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e1544-d1e386": {
+    "summary": "Closes the question: the argument to the contrary holds in this sense only, against the kind of ornament that rhetoric teaches.",
+    "claims": [],
+    "concepts": [
+      "plain speech",
+      "rhetoric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1544-d1e136",
+        "vn58an-d1e1544-d1e379"
+      ]
+    }
+  }
+}

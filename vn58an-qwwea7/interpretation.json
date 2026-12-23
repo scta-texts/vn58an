@@ -1,0 +1,40 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea7.xml"
+  },
+  "vn58an-qwwea7": {
+    "summary": "The preamble announces the thirteen questions of article 7, which compare theology with the other sciences in distinctness, certainty, universality, subalternation, rank, use and agreement in truth.",
+    "claims": [],
+    "concepts": [
+      "theology and the other sciences",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea7-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwea7-d1e107": {
+    "summary": "Printed title and plan of article 7, on theology compared with the other sciences. It lists thirteen questions: whether theology is distinct from the other sciences, the most certain, universal, subalternating or subalternated, principal and first; whether the others are ordered to it, may be used by it and should be learned for it, in what measure and how equally; and whether they agree with its truth.",
+    "claims": [],
+    "concepts": [
+      "theology and the other sciences",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:38:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e665.xml"
+  },
+  "vn58an-d1e665": {
+    "summary": "Is theology preeminent over all other sciences? Henry defines preeminence as a prerogative of directing and regulating, and holds that theology has it absolutely: over the speculative sciences because it considers the highest causes, over the practical because it considers the last end. It judges the others by the rule of the articles of faith, but only where their statements bear on those articles. God as he is in himself does not fall under the subject of metaphysics.",
+    "claims": [
+      "Theology is the most principal of all sciences, directing the speculative to truth and the practical to the good.",
+      "Theology judges the other sciences by the articles of faith, but leaves to them whatever has no bearing on the articles.",
+      "God as the subject of theology does not fall under being, the subject of metaphysics.",
+      "The philosophical sciences take their subjects from theology rather than the reverse."
+    ],
+    "concepts": [
+      "preeminence of theology",
+      "theology as rule",
+      "judgement of the sciences",
+      "subject of metaphysics",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e665-d1e110",
+        "vn58an-d1e665-d1e123",
+        "vn58an-d1e665-d1e135",
+        "vn58an-d1e665-d1e144",
+        "vn58an-d1e665-d1e151",
+        "vn58an-d1e665-d1e165",
+        "vn58an-d1e665-d1e174",
+        "vn58an-d1e665-d1e179",
+        "vn58an-d1e665-d1e226",
+        "vn58an-d1e665-d1e318",
+        "vn58an-d1e665-d1e474",
+        "vn58an-d1e665-d1e513",
+        "vn58an-d1e665-d1e625",
+        "vn58an-d1e665-d1e680",
+        "vn58an-d1e665-d1e695",
+        "vn58an-d1e665-d1e718"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e110": {
+    "summary": "First objection: theology is not the preeminent science, because the others take and assume what a preeminent science proves, as they do from metaphysics, and none of them assumes anything proved by theology.",
+    "claims": [],
+    "concepts": [
+      "preeminence of theology",
+      "metaphysics",
+      "subalternation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e123": {
+    "summary": "Second objection: the preeminent science is the more universal one, under whose subject the subjects of the others fall. God, theology's subject, falls under being, the subject of metaphysics, and is as it were a part of being according to Avicenna.",
+    "claims": [],
+    "concepts": [
+      "preeminence of theology",
+      "subject of metaphysics",
+      "subject of theology",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e135": {
+    "summary": "Third objection: a science that assumes its subject as proved elsewhere is not preeminent. Theology assumes that God exists, which according to Avicenna is proved in philosophy, and it takes over many other things proved in other sciences.",
+    "claims": [],
+    "concepts": [
+      "preeminence of theology",
+      "existence of God",
+      "metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e144": {
+    "summary": "Fourth objection: Aristotle says of first philosophy that no science is superior to it, so it and not theology is preeminent.",
+    "claims": [],
+    "concepts": [
+      "preeminence of theology",
+      "first philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e151": {
+    "summary": "Fifth objection: the preeminent science must be judge and rule of the others. Theology knows only what is of faith, by a supernatural light, and cannot judge by it what is known by the natural light.",
+    "claims": [],
+    "concepts": [
+      "theology as rule",
+      "judgement of the sciences",
+      "light of faith",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e165": {
+    "summary": "Sixth objection: no one judges well except of what he knows, and theology does not know the contents of the other sciences, for example that the angles of a triangle equal two right angles.",
+    "claims": [],
+    "concepts": [
+      "judgement of the sciences",
+      "theology and the other sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e174": {
+    "summary": "Argument to the contrary: the science that is wisdom among the others is preeminent over them, according to Aristotle, and theology has been shown to be such.",
+    "claims": [],
+    "concepts": [
+      "preeminence of theology",
+      "theology as wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e179": {
+    "summary": "Henry begins his reply by defining preeminence: a science is principal over another not by being better, more useful or more certain, but only by some prerogative of directing and regulating it, as political science directs the arts of the city. All direction is towards an end, so the science that directs the speculative sciences to the knowledge of the true and the practical ones to doing the good is principal over all. Theology does both, since the first truth and the last good fall principally under its knowledge.",
+    "claims": [
+      "One science is principal over another only by a prerogative of directing and regulating it, not by being better, more useful or more certain.",
+      "Theology is absolutely the most principal of all sciences, regulating the speculative in knowledge of the true and the practical in doing the good."
+    ],
+    "concepts": [
+      "preeminence of theology",
+      "theology as rule",
+      "political science",
+      "first truth",
+      "ultimate good"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e665-d1e226": {
+    "summary": "Henry shows theology's preeminence over the speculative sciences, where preeminence means universality in considering the highest causes. Theology considers what is highest in being and truth, known naturally to God alone and revealed supernaturally, such as the rules of the divine art in the Word, and these extend to the particulars of things. It is therefore more universal even than metaphysics and regulates the other sciences by approving what is well said and condemning errors. With Augustine he holds that whatever in them agrees with the faith is to be counted true, and whatever conflicts with it false.",
+    "claims": [
+      "Theology is preeminent over the speculative sciences because it considers the highest causes of all things as revealed by God.",
+      "Whatever in the other sciences agrees with the faith is to be judged true, and whatever conflicts with it false."
+    ],
+    "concepts": [
+      "preeminence of theology",
+      "theology as rule",
+      "highest causes",
+      "divine revelation",
+      "divine art"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e179"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e318": {
+    "summary": "Henry shows theology's preeminence over the practical sciences: it considers the last end of all action, the vision and love of God, and so has to order the others, decide which should be learned and how far, and lay down laws of living. Supported by long quotations from Augustine, he argues that it virtually contains the principles of all sciences and ended the disputes of the philosophers, the Platonists having only to change a few things to submit to Christ. Whatever does not agree with the rules of faith must be rejected however wise it seems, and all human law is derived from and measured by divine law. The spiritual person, for whom what is believed has become intelligible, can judge all things by this science.",
+    "claims": [
+      "Theology is preeminent over the practical sciences because it considers the ultimate end, the vision and love of God, to which all their ends are ordered.",
+      "Whatever does not agree with the rules of faith must be rejected, however much it appears to be human wisdom, and whatever agrees must be upheld even against it.",
+      "The spiritual person instructed by this science can judge all things in thought and action."
+    ],
+    "concepts": [
+      "preeminence of theology",
+      "ultimate end",
+      "practical science",
+      "rule of faith",
+      "Platonists"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e179"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e474": {
+    "summary": "Reply to the first objection: a science loses its preeminence only if it takes from another its subject or the principles by which it proves its own conclusions. Theology takes from others only aids for clarifying what is its own, as metaphysics does from physics; put otherwise, it takes as a master using what servants supply, not as a beggar from a superior.",
+    "claims": [
+      "Theology takes neither its subject nor its proving principles from another science, but only aids for clarifying what is its own.",
+      "To take something as a user from one that serves does not lessen a science's preeminence."
+    ],
+    "concepts": [
+      "preeminence of theology",
+      "use of the sciences in theology",
+      "principles of theology",
+      "subservient sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e513": {
+    "summary": "Reply to the second objection: philosophy considers God only in comparison to creatures, and last; theology considers him first as he is in himself, above all in the Trinity, then as the source of creatures, and last considers creatures as bearing his trace. Known from creatures as their principle, God falls under being as such, which our natural discerning conception grasps first. Known in himself by supernatural knowledge, he does not fall under the being that is the subject of metaphysics but goes beyond its whole commonness, is conceived before it, and is the true reason for conceiving it.",
+    "claims": [
+      "Philosophy considers God only in relation to creatures; theology considers him first as he is in himself.",
+      "God as known supernaturally in himself does not fall under being as such, the subject of metaphysics.",
+      "God falls under the subject of metaphysics only as a principle known from its effects."
+    ],
+    "concepts": [
+      "subject of theology",
+      "subject of metaphysics",
+      "natural knowledge of God",
+      "supernatural knowledge",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e123"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e625": {
+    "summary": "Reply to the third objection: metaphysics proves that God exists as the cause of actual effects, but not God as he is in himself and able to cause all things even before producing any, which is how he is theology's subject. Theology therefore takes its subject not from first philosophy but from divine authority. Henry then turns the argument round: every philosophical science takes its subject from theology, because theology considers all things as bearing the likeness of divine being, and it is on this that their being and quiddities as studied by philosophy depend.",
+    "claims": [
+      "Metaphysics proves God's existence only as cause of actual effects, not God as he is in himself.",
+      "Theology takes its subject from divine authority and not from first philosophy.",
+      "All philosophical sciences rather take their subjects from theology, which considers things as bearing the likeness of divine being."
+    ],
+    "concepts": [
+      "existence of God",
+      "subject of theology",
+      "divine authority",
+      "likeness of divine being",
+      "first philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e135",
+        "vn58an-d1e665-d1e513"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e680": {
+    "summary": "Reply to the fourth objection: Aristotle's claim that first philosophy is superior to all sciences is true only among the philosophical sciences he had in view. He did not consider theology, or, if he spoke truly, did not mean to compare his own science with it.",
+    "claims": [
+      "First philosophy is superior only among the philosophical sciences, and theology is superior to them all."
+    ],
+    "concepts": [
+      "first philosophy",
+      "preeminence of theology",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e695": {
+    "summary": "Reply to the fifth objection: theology truly is judge and rule of the others. That its objects are known in another way than theirs is no obstacle, since a higher science judges what is denied in a lower one in its own way and not in the lower one's, as metaphysics refutes the claim that being is one by examining the one and being.",
+    "claims": [
+      "A higher science judges the contents of a lower one in its own way, not in the way of the lower science."
+    ],
+    "concepts": [
+      "judgement of the sciences",
+      "theology as rule",
+      "first philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e665-d1e718": {
+    "summary": "Reply to the sixth objection: one can judge something to be straight from its own nature, which is hard and belongs to the expert, or by applying a sure rule to it, which is easy. Theology judges the other sciences in the second way, using the articles of faith as its rule, as far as their statements bear on these principles by agreement or conflict. What has no bearing on them, such as whether the angles of a triangle equal two right angles or three, is left to the proper science and does not concern the theologian, and theology remains preeminent all the same.",
+    "claims": [
+      "Theology judges the statements of other sciences by applying the articles of faith as a rule, insofar as those statements agree or conflict with them.",
+      "What does not bear on the articles of faith is not for theology to judge or regulate; it belongs to the proper science."
+    ],
+    "concepts": [
+      "judgement of the sciences",
+      "articles of faith",
+      "theology as rule",
+      "autonomy of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e665-d1e165",
+        "vn58an-d1e665-d1e695"
+      ]
+    }
+  }
+}

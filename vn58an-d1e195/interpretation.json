@@ -1,0 +1,308 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e195.xml"
+  },
+  "vn58an-d1e195": {
+    "summary": "Can human beings acquire knowledge of all things equally immediately, without discourse? Henry says not. God knows all at once and angels know without inferring one thing from another, but human beings begin from confused notions, the first being that of being and, among propositions, the principle of contradiction, and go on by definition and demonstration to what is determinate, in a fixed order. This is due to the weakness of the human intellectual light. He ends by distinguishing principles and conclusions, as actual mental words, from the habits they generate.",
+    "claims": [
+      "Human beings cannot know all things equally immediately but proceed by discourse from first principles.",
+      "Being is the first simple concept, and the principle of contradiction the first complex one.",
+      "Human knowledge goes from the confused to the determinate, by definition and demonstration.",
+      "Discourse is needed because of the weakness of the human intellectual light."
+    ],
+    "concepts": [
+      "discursive reasoning",
+      "order of knowledge",
+      "being as first concept",
+      "principle of contradiction",
+      "confused and distinct knowledge",
+      "angelic knowledge"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e195-d1e110",
+        "vn58an-d1e195-d1e117",
+        "vn58an-d1e195-d1e125",
+        "vn58an-d1e195-d1e136",
+        "vn58an-d1e195-d1e149",
+        "vn58an-d1e195-d1e162",
+        "vn58an-d1e195-d1e173",
+        "vn58an-d1e195-d1e272",
+        "vn58an-d1e195-d1e399",
+        "vn58an-d1e195-d1e447",
+        "vn58an-d1e195-d1e460",
+        "vn58an-d1e195-d1e486",
+        "vn58an-d1e195-d1e496",
+        "vn58an-d1e195-d1e529"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e110": {
+    "summary": "States the position to be argued against: that a human being can acquire knowledge of all things equally immediately, without discursive reasoning.",
+    "claims": [],
+    "concepts": [
+      "discursive reasoning",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e195-d1e117": {
+    "summary": "First argument that all things can be known equally immediately: we acquire knowledge through species received from the senses, and any species can be received equally immediately.",
+    "claims": [],
+    "concepts": [
+      "intelligible species",
+      "sense cognition",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e125": {
+    "summary": "Second argument for equally immediate knowledge: the intelligible is to the intellect as the sensible is to sense, and sense perceives any sensible thing equally immediately and knows at once all that it can know in it.",
+    "claims": [],
+    "concepts": [
+      "intellect and sense",
+      "discursive reasoning",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e136": {
+    "summary": "Third argument for equally immediate knowledge: things that act by the same formal ground act equally immediately, as any fire heats by being hot. Every truth moves the intellect on the same ground, as true; so every truth moves it equally immediately and without discourse.",
+    "claims": [],
+    "concepts": [
+      "truth as object of the intellect",
+      "discursive reasoning",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e149": {
+    "summary": "Fourth argument for equally immediate knowledge: it is easier to pass to act from an incomplete habit than from pure privation. The soul passes naturally and without discourse from pure privation to knowledge of principles; so it should pass even more easily to conclusions, for which knowledge of the principles gives it an incomplete habit.",
+    "claims": [],
+    "concepts": [
+      "first principles",
+      "knowledge of conclusions",
+      "habit and privation",
+      "discursive reasoning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e162": {
+    "summary": "Argument to the contrary: when one thing is known through another and not the reverse, the intellect cannot know both equally immediately, but reaches one by discourse from the other. This is how principles and conclusions are related.",
+    "claims": [],
+    "concepts": [
+      "principles and conclusions",
+      "discursive reasoning",
+      "order of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e195-d1e173": {
+    "summary": "Begins the answer by ordering knowers: God knows all at once in himself by one simple gaze; angels, with innate principles, know things one after another but not one from another; human beings, lowest among intelligences and with only potential knowledge innate, begin with what is most confused. They grasp first what names mean and from these the first principles in a confused way, more or less distinctly as they are gifted, and gradually determine them, as children first call all men fathers. The universal abstracted from experience is the first principle of art, and reason goes on by definition from the confused meaning of a name to the determinate quiddity.",
+    "claims": [
+      "God knows all things at once by one simple gaze, angels one after another without discourse, human beings by discourse.",
+      "Human beings know first principles at first only confusedly and then gradually more determinately.",
+      "Definition leads from the confused understanding of a name to determinate knowledge of the quiddity."
+    ],
+    "concepts": [
+      "order of knowers",
+      "confused and distinct knowledge",
+      "first principles",
+      "definition",
+      "angelic knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e162"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e272": {
+    "summary": "Continues the answer: once terms are known by definition, first principles are understood determinately. The first simple concept is being as being, from which all others are drawn by definition; the first complex one is that of anything either the affirmation or the negation holds and not both, which rests on being and non-being and by which all others are proved syllogistically. A proposition self-evident in itself is not so to one ignorant of the definition of its subject, hence Boethius's distinction between what is evident to all and to the wise only. Everything after the first principles we know by discourse, one thing from another, which does not belong to angels.",
+    "claims": [
+      "Being is the first simple concept, from which all other simple concepts are drawn by definition.",
+      "The first complex principle is that of anything the affirmation or the negation holds and not both together, and it rests on the concept of being.",
+      "Whatever human beings know after the first principles they know by deduction, one thing from another."
+    ],
+    "concepts": [
+      "being as first concept",
+      "principle of contradiction",
+      "self-evidence",
+      "definition",
+      "discursive reasoning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e173"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e399": {
+    "summary": "Concludes the answer: angelic understanding is properly called intellectual, human understanding rational. There is also an order among the things known later: some lie nearer in potency to the first principles and others can be reached only through intermediates, as nature does not generate a human being directly from bread but through blood and seed. Those who neglect this order in learning make little progress and often err. So human beings cannot know all things equally immediately, but go from the simple to the complex and from the confused to the determinate, by definition or demonstration.",
+    "claims": [
+      "Human beings cannot know all things equally immediately, but must proceed by discourse in due order.",
+      "The order of learning goes from simple to complex principles and in each from the confused to the determinate."
+    ],
+    "concepts": [
+      "order of knowledge",
+      "intellectual and rational understanding",
+      "discursive reasoning",
+      "intermediate causes",
+      "confused and distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e173",
+        "vn58an-d1e195-d1e272"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e447": {
+    "summary": "Reply to the first argument: although the mind can receive the species of anything equally immediately, it cannot through that species understand everything intelligible in the thing at once. It has first confused concepts of the first intentions, then determinate ones by definition, and through these all the rest, as is seen in children.",
+    "claims": [
+      "Through one species the mind does not understand all that is intelligible in a thing at once, but first confusedly and then determinately."
+    ],
+    "concepts": [
+      "intelligible species",
+      "confused and distinct knowledge",
+      "first intentions",
+      "definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e117",
+        "vn58an-d1e195-d1e173"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e460": {
+    "summary": "Reply to the second argument: sense grasps only the surface of a thing, not its truth, in which many things can be distinguished. The intellect must bring these out of potency by discourse, because its light is weak; an angel, with a stronger light, sees them at once, and so will human beings when what is partial is done away and they are like God's angels in heaven.",
+    "claims": [
+      "The human intellect needs discourse because of the weakness of its light.",
+      "In heaven human beings will be able to understand at once, as angels do."
+    ],
+    "concepts": [
+      "intellect and sense",
+      "weakness of intellectual light",
+      "discursive reasoning",
+      "angelic knowledge",
+      "beatific state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e125"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e486": {
+    "summary": "Reply to the third argument: every truth is of itself an object of the intellect, but only the truth of first things is its object immediately; the truth of others can be known only by discourse from these.",
+    "claims": [
+      "Every truth is of itself an object of the intellect, but only the truth of the first principles immediately so."
+    ],
+    "concepts": [
+      "truth as object of the intellect",
+      "first principles",
+      "discursive reasoning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e496": {
+    "summary": "Reply to the fourth argument: on the part of the recipient the passage to conclusions is indeed easier, since the soul has their habits potentially in the principles. But judgement depends on the light of the intellect, which suffices to see at once the clearer truth of principles and not the less clear truth of conclusions; an angel's stronger light would suffice. Habits are likewise begun by single acts of understanding or reasoning and strengthened by repetition.",
+    "claims": [
+      "The human intellectual light suffices for seeing the truth of principles at once, but not that of conclusions.",
+      "Habits of principles and of conclusions arise from acts of understanding and reasoning and grow by repetition."
+    ],
+    "concepts": [
+      "light of the intellect",
+      "first principles",
+      "habit of knowledge",
+      "knowledge of conclusions",
+      "clarity of truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e195-d1e529": {
+    "summary": "Adds that a principle is not the same as its habit, nor a conclusion as its habit. The principle is a work of the intellect, a notion shining in it as its word when it actually understands, by which it is assimilated to the thing more perfectly than by the species. The habit is generated by such notions and makes it easier to conceive them again, as the habit of grammar is not the sentence made by it: what one does is not that by which one does it.",
+    "claims": [
+      "A principle or conclusion is an actual notion or word of the intellect, distinct from the habit it generates.",
+      "The intellect in act is assimilated to the thing more perfectly by the notion it conceives than by the species it receives."
+    ],
+    "concepts": [
+      "mental word",
+      "habit of knowledge",
+      "act of understanding",
+      "intelligible species",
+      "assimilation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e195-d1e496"
+      ]
+    }
+  }
+}

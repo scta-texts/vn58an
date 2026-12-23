@@ -1,0 +1,139 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1416.xml"
+  },
+  "vn58an-d1e1416": {
+    "summary": "Asks whether every exposition may be put before everyone. Henry says that all four kinds of exposition are for everyone, but the mode must suit capacity: plain and subtle together for mixed audiences, authority first and then reason for the capable, and no subtle rational exposition for the simple, who should rest on authority.",
+    "claims": [
+      "All the kinds of exposition are for everyone, but the mode must fit each hearer's capacity.",
+      "Subtle rational exposition is harmful to those who cannot grasp it."
+    ],
+    "concepts": [
+      "capacity of the learner",
+      "kinds and modes of exposition",
+      "subtle exposition",
+      "authority and reason"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1416-d1e110",
+        "vn58an-d1e1416-d1e121",
+        "vn58an-d1e1416-d1e136",
+        "vn58an-d1e1416-d1e150",
+        "vn58an-d1e1416-d1e389",
+        "vn58an-d1e1416-d1e402"
+      ]
+    }
+  },
+  "vn58an-d1e1416-d1e110": {
+    "summary": "First argument that any exposition may be put before anyone: exposition is meant to instruct the hearer, and every hearer needs instruction by every exposition.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "instruction",
+      "hearer of the science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1416-d1e121": {
+    "summary": "Second argument: Augustine says that an exposition should not be omitted because some cannot grasp it, nor one useful to the slow because others already understand; this seems to imply that every exposition is for everyone.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "capacity of the learner"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1416-d1e136": {
+    "summary": "Argument to the contrary: Augustine says that speech beyond the hearers' power to understand crushes them more easily than it feeds them; no exposition should be offered that crushes its hearer.",
+    "claims": [],
+    "concepts": [
+      "capacity of the learner",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1416-d1e150": {
+    "summary": "Henry's determination distinguishes the four kinds of exposition from their mode, plain or subtle. Every kind may be put before everyone, provided the mode suits the hearer. As to mode, a mixed audience should get plain and subtle matter together, so that one discourse is milk for some and food for others. The capable taught separately may receive both, but should begin with authority, which opens the door to reason. To the incapable, subtle exposition by reason must not be given: solid food chokes them, they are easily misled by the look of reasons, and it is safest for them to live by believing authority. Henry says those who expound hidden mysteries to lay people and women act very badly. Even the capable are taught by degrees, and the private student should likewise read all of Scripture first, then study its plain passages, then its obscure ones.",
+    "claims": [
+      "Every kind of exposition may be put before everyone, provided its mode is proportioned to the hearer's capacity.",
+      "A mixed audience should be given plain and subtle exposition together.",
+      "Even the capable should begin from authority before proceeding to reason.",
+      "Subtle exposition by reason must not be offered to those unable to grasp it, for whom it is safest to believe on authority."
+    ],
+    "concepts": [
+      "capacity of the learner",
+      "kinds and modes of exposition",
+      "subtle exposition",
+      "authority and reason",
+      "gradual instruction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1416-d1e121",
+        "vn58an-d1e1416-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e1416-d1e389": {
+    "summary": "Reply to the first argument: every hearer needs instruction by each kind of exposition but not in every mode; a deep and subtle one must not be given beyond capacity, since it would be useless and harmful. In a mode suited to them all can be taught through any of the senses as much as salvation requires.",
+    "claims": [
+      "Everyone can be taught in each kind of exposition as much as salvation requires, if the mode suits their capacity."
+    ],
+    "concepts": [
+      "kinds and modes of exposition",
+      "capacity of the learner",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1416-d1e110",
+        "vn58an-d1e1416-d1e150"
+      ]
+    }
+  },
+  "vn58an-d1e1416-d1e402": {
+    "summary": "Reply to the second argument: Augustine's rule that neither subtle nor plain exposition be omitted holds for a mixed audience, where the exposition should be so tempered that each finds what he can grasp.",
+    "claims": [
+      "Subtle and plain exposition are to be combined where hearers of different capacity are mixed."
+    ],
+    "concepts": [
+      "capacity of the learner",
+      "subtle exposition",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1416-d1e121",
+        "vn58an-d1e1416-d1e150"
+      ]
+    }
+  }
+}

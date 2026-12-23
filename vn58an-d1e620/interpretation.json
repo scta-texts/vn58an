@@ -1,0 +1,146 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e620.xml"
+  },
+  "vn58an-d1e620": {
+    "summary": "Is theology the most certain of the sciences? Henry answers yes without qualification: its object is most certain in itself, and the believer adheres to it with the greatest security. He concedes that faith as such lacks evidence, and that mathematics and philosophy have more evidence through middle terms, but holds that a purified mind given a higher light can grasp divine truths from the evidence of the thing itself.",
+    "claims": [
+      "Theology is simply the most certain of the sciences.",
+      "Certainty of adherence can be greatest where evidence is lacking.",
+      "The obscurity of what is believed is an uncertainty only in a qualified sense, due to the knower.",
+      "For a few who are purified and illumined, what is believed becomes evident in itself."
+    ],
+    "concepts": [
+      "certainty of theology",
+      "certainty of adherence",
+      "certainty of evidence",
+      "infused light",
+      "faith and understanding"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e620-d1e107",
+        "vn58an-d1e620-d1e129",
+        "vn58an-d1e620-d1e136",
+        "vn58an-d1e620-d1e144",
+        "vn58an-d1e620-d1e383",
+        "vn58an-d1e620-d1e401"
+      ]
+    }
+  },
+  "vn58an-d1e620-d1e107": {
+    "summary": "First objection: theology is a science of things to be believed, the other sciences of things understood. Knowledge of the believable is less certain, since Hugh defines faith as a certainty about absent things above opinion and below science.",
+    "claims": [],
+    "concepts": [
+      "certainty of theology",
+      "faith",
+      "definition of faith",
+      "objects of belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e620-d1e129": {
+    "summary": "Second objection: the science in which error and doubt occur most easily is the least certain, and theology is such, because it concerns what is most remote from us.",
+    "claims": [],
+    "concepts": [
+      "certainty of theology",
+      "error",
+      "doubt"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e620-d1e136": {
+    "summary": "Argument to the contrary: Aristotle says that the most certain sciences are those most concerned with first things, and theology is most of all about first things.",
+    "claims": [],
+    "concepts": [
+      "certainty of theology",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e620-d1e144": {
+    "summary": "Henry's reply distinguishes certainty on the side of the thing known from certainty on the side of the knower, and the latter into security (certainty of adherence) and evidence. Theology is the most certain in its object, which is the first truth or rests on its authority, and in security, since the believer holds it more firmly than the philosopher holds first principles, even without clear knowledge. In evidence it falls short while its object stays in the form of the believable, but this is only a qualified uncertainty due to the knower. When the believable has become intelligible to a purified and illumined mind, the evidence of the thing in itself can exceed that of any other science, though only for a few eminent persons; evidence through a middle term is greater in philosophy and above all in mathematics, but that is borrowed certainty. Theology is therefore the most certain science without qualification.",
+    "claims": [
+      "Theology is the most certain science on the side of the thing known, because its object is the first truth or rests on the authority of the first truth.",
+      "The believer has a certainty of adherence greater than the philosopher's certainty about first principles, and such certainty can exist without evident knowledge.",
+      "A purified mind illumined by a higher light can in this life understand divine truths from the evidence of the thing itself more clearly than many truths about nature, but this belongs to few."
+    ],
+    "concepts": [
+      "certainty of adherence",
+      "certainty of evidence",
+      "first truth",
+      "infused light",
+      "faith and understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e620-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e620-d1e383": {
+    "summary": "Reply to the first objection: theology is less certain than the sciences of the intelligible only in evidence and only while its object remains in the form of the believable. In the certainty of the thing and of adherence faith stands not below science but above it, and once the believable has become intelligible to the spiritual person, theology is simply more certain even by the evidence of the thing in itself, though not by evidence borrowed through a middle term.",
+    "claims": [
+      "In certainty of the object and of adherence, faith is above science, not below it.",
+      "What is believed is of itself apt to become intelligible to anyone, unless there is a defect on that person's side."
+    ],
+    "concepts": [
+      "certainty of adherence",
+      "certainty of evidence",
+      "faith",
+      "science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e620-d1e107",
+        "vn58an-d1e620-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e620-d1e401": {
+    "summary": "Reply to the second objection: error in theology comes not from the science or its object but from a badly disposed knower. One well disposed by the habit of faith cannot err about what is to be believed, nor can one well disposed by the higher intellectual light, whom the evidence of the truth makes wholly secure.",
+    "claims": [
+      "Error in theology arises from the bad disposition of the knower, not from the science or the thing known.",
+      "One well disposed by the habit of faith cannot err about what is to be believed."
+    ],
+    "concepts": [
+      "error",
+      "habit of faith",
+      "infused light",
+      "certainty of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e620-d1e129",
+        "vn58an-d1e620-d1e144"
+      ]
+    }
+  }
+}

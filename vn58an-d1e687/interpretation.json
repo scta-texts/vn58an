@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:43Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e687.xml"
+  },
+  "vn58an-d1e687": {
+    "summary": "Are all the other sciences ordered to theology? Henry says they are, both for us, as an easier way up to the knowledge of God, and in reality, since the practical sciences are completed in theology's end and the speculative in its principles. Philosophy has its own end only within the reach of natural reason, and does not do away with faith: what it knows less clearly can still be believed.",
+    "claims": [
+      "All sciences are ordered to theology, both for us and in reality.",
+      "Philosophy's own end does not exhaust the perfection open to the human intellect when helped by a gift.",
+      "Something known by philosophy can remain an object of belief."
+    ],
+    "concepts": [
+      "order of the sciences",
+      "ultimate end",
+      "first principles",
+      "faith and science",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e687-d1e110",
+        "vn58an-d1e687-d1e127",
+        "vn58an-d1e687-d1e143",
+        "vn58an-d1e687-d1e164",
+        "vn58an-d1e687-d1e305",
+        "vn58an-d1e687-d1e321"
+      ]
+    }
+  },
+  "vn58an-d1e687-d1e110": {
+    "summary": "First objection: what attains its end in itself is not ordered to something else. The philosophical sciences attain their end, knowledge of the truth available to natural reason from creatures, in which Aristotle placed human happiness.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences",
+      "end of philosophy",
+      "happiness",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e687-d1e127": {
+    "summary": "Second objection: only what strengthens faith is ordered to theology. The other sciences empty faith out, because science gives clear knowledge in which faith's obscurity has no place.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences",
+      "faith and science",
+      "obscurity of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e687-d1e143": {
+    "summary": "Argument to the contrary: among things ordered to the same end, those that attain it imperfectly are ordered to what attains it perfectly. All sciences aim at the knowledge of God; the others reach it only through creatures, which are a distant likeness, while theology reaches it as perfectly as the present life allows.",
+    "claims": [],
+    "concepts": [
+      "order of the sciences",
+      "knowledge of God",
+      "creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e687-d1e164": {
+    "summary": "Henry replies that all sciences are ordered to theology both on our side and on the side of the thing. On our side they give an easier path, since they teach about God what reason can reach through creatures, and theology teaches what is proper to him by way of faith. On the side of the thing the practical sciences are ordered to it because their ends are imperfect until brought to the last end, attained now by grace and hereafter by glory, and the speculative because their principles are fully known only when traced back to the first principles that theology considers. Someone who knows everything else but not this science counts for nothing.",
+    "claims": [
+      "All other sciences are ordered to theology for us, because they provide an easier way to its knowledge.",
+      "The practical sciences are ordered to theology because their ends are completed only in the ultimate end.",
+      "The speculative sciences are ordered to theology because their principles are perfectly known only when reduced to the absolutely first principles."
+    ],
+    "concepts": [
+      "order of the sciences",
+      "knowledge of God",
+      "ultimate end",
+      "first principles",
+      "way of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e687-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e687-d1e305": {
+    "summary": "Reply to the first objection: the other sciences have their end in themselves only as regards what the natural intellect can reach by its own power. They do not have in themselves the knowledge that the human intellect can receive when helped by another's gift, and since every science is ordered to the last perfection of the intellect, they all lead by the hand to theology.",
+    "claims": [
+      "The philosophical sciences contain only the end that the natural intellect can reach by itself, not the knowledge it can receive by a gift."
+    ],
+    "concepts": [
+      "end of philosophy",
+      "natural reason",
+      "perfection of the intellect",
+      "order of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e687-d1e110",
+        "vn58an-d1e687-d1e164"
+      ]
+    }
+  },
+  "vn58an-d1e687-d1e321": {
+    "summary": "Reply to the second objection: the other sciences do not empty faith out in what is believable in itself, since they give no understanding of it. Where something can both be known by philosophy and be believed, philosophical knowledge is not so clear that it does not remain an object of belief, in view of a clearer knowledge still awaited. To empty faith out in the sense of perfecting it by understanding is most useful; to do so in the sense of thinking the contrary is wholly ruinous.",
+    "claims": [
+      "The philosophical sciences give no understanding of what is purely an object of belief.",
+      "The same thing can be known by philosophy and still remain an object of belief, insofar as a clearer knowledge of it is awaited.",
+      "To perfect faith by understanding, as far as this life allows, is most useful."
+    ],
+    "concepts": [
+      "faith and science",
+      "objects of belief",
+      "faith and understanding",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e687-d1e127"
+      ]
+    }
+  }
+}

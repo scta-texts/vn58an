@@ -1,0 +1,217 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:43Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e698.xml"
+  },
+  "vn58an-d1e698": {
+    "summary": "May theology take over what has been worked out in other sciences? Henry says yes: as the principal science it may use whatever is useful in those ordered to it, and in this way alone do they reach the last end of human life. The condition is that one first be well instructed in Scripture and use philosophy for need, not for show. Theology requires them for its benefit, not for its integrity.",
+    "claims": [
+      "Theology may take over whatever it finds useful in the other sciences.",
+      "Philosophy may not be used to interpret Scripture before Scripture itself has been understood.",
+      "Theology uses the other sciences for benefit, not from any lack in its own integrity."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "interpretation of Scripture",
+      "secular wisdom",
+      "preeminence of theology",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e698-d1e110",
+        "vn58an-d1e698-d1e121",
+        "vn58an-d1e698-d1e127",
+        "vn58an-d1e698-d1e136",
+        "vn58an-d1e698-d1e155",
+        "vn58an-d1e698-d1e243",
+        "vn58an-d1e698-d1e289",
+        "vn58an-d1e698-d1e344",
+        "vn58an-d1e698-d1e358",
+        "vn58an-d1e698-d1e376"
+      ]
+    }
+  },
+  "vn58an-d1e698-d1e110": {
+    "summary": "First objection: theology should not take over what is found out in other sciences, because a science that regulates the others takes nothing proved from them; the reverse is the case.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "theology as rule"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e698-d1e121": {
+    "summary": "Second objection: what is perfect needs nothing, since all need comes from imperfection, and theology is the most perfect science.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "perfection of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e698-d1e127": {
+    "summary": "Third objection: according to the gloss on 'I will destroy the wisdom of the wise', God foretold that he would not accept human wisdom in the preaching of the gospel. Theology is principally such preaching, so secular wisdom should not be admitted.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "secular wisdom",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e698-d1e136": {
+    "summary": "Argument to the contrary, from the Decretum: God commanded the Israelites to despoil the Egyptians, which teaches us to turn whatever gold of wisdom or silver of eloquence we find in the poets to the use of saving instruction.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "spoils of the Egyptians",
+      "secular wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e698-d1e155": {
+    "summary": "Henry argues that wherever sciences are ordered to a principal one, that science may take over whatever it finds useful in those below it, as metaphysics and political science do. Theology is principal in every way, so it takes what they have considered well, reduces it to its own principles and orders it to the last end of human life, which no other science reaches directly. Hugh and Augustine are cited to show that God had philosophers find such truths for the sake of the faithful, who may claim them as from unjust possessors.",
+    "claims": [
+      "Theology may take over whatever is useful to it in the other sciences, because all are ordered to it as principal.",
+      "No science other than theology is immediately ordered to the ultimate end of human life; the others reach it only through theology.",
+      "The other sciences are vain, and make people vain, except insofar as they are taken into the use of theology."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "ultimate end",
+      "preeminence of theology",
+      "philosophers",
+      "vanity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e698-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e698-d1e243": {
+    "summary": "Henry sets conditions. It is not permitted to bring in philosophy before one is fully instructed in Scripture, so as to interpret Scripture by the philosophers' sayings; the meaning must be drawn from Scripture itself and learned from one who keeps the tradition of the elders. Once the truth of Scripture has been grasped, it is very useful to add philosophical material for clarification, but only when usefulness compels it and not from fondness, which would be vanity and show.",
+    "claims": [
+      "It is not permitted to interpret Scripture through the philosophers before being fully instructed in Scripture.",
+      "Philosophical material may be added to Scripture only out of usefulness or need, not out of a liking for it."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "interpretation of Scripture",
+      "tradition",
+      "vanity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e698-d1e155"
+      ]
+    }
+  },
+  "vn58an-d1e698-d1e289": {
+    "summary": "Henry lists four benefits of mixing other writings with Scripture. The truth of Scripture is seen to agree with the testimony of its opponents, people steeped in philosophy are more easily called to the faith by what is familiar to them, Scripture is explained more clearly, and the falsehoods in those same writings are more plainly refuted by the truths taken from them.",
+    "claims": [
+      "Taking material from other writings serves Scripture by confirming it from its opponents, drawing the learned to faith, clarifying its meaning and refuting errors."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "secular learning",
+      "conversion",
+      "interpretation of Scripture",
+      "refutation of errors"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e698-d1e243"
+      ]
+    }
+  },
+  "vn58an-d1e698-d1e344": {
+    "summary": "Reply to the first objection: theology takes from others nothing of that by which it regulates them, which belongs to its own integrity. But a regulating science can and should take over what belongs to the integrity of the other sciences and has been made clear in them.",
+    "claims": [
+      "Theology does not take from other sciences the principles by which it regulates them."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "theology as rule"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e698-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e698-d1e358": {
+    "summary": "Reply to the second objection: being perfect, theology does not need the other sciences for its integrity or out of necessity, but may use them for its benefit, as the happy person uses wealth and friends. They are useful to it as a servant is to a master, whereas theology is so high that it is called useful to them only in an extended sense, as Avicenna says of first philosophy.",
+    "claims": [
+      "Theology needs the other sciences not for its integrity but only for its benefit.",
+      "The other sciences are useful to theology as a servant to a master."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "perfection of theology",
+      "subservient sciences",
+      "usefulness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e698-d1e121",
+        "vn58an-d1e698-d1e344"
+      ]
+    }
+  },
+  "vn58an-d1e698-d1e376": {
+    "summary": "Reply to the third objection: God rejects human wisdom insofar as it is human, that is, weak and false; the truth it contains is rather divine. Even its truth was not used as the chief means of converting the world, so that faith would rest on God's power and not on human wisdom, and for this reason simple people, not wise ones, were sent first. It may still be taken up in preaching for its usefulness.",
+    "claims": [
+      "The truth contained in human wisdom is divine rather than human and is not destroyed by God.",
+      "The world was not to be converted principally by human wisdom, so that faith should rest on the power of God."
+    ],
+    "concepts": [
+      "secular wisdom",
+      "preaching",
+      "truth",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e698-d1e127"
+      ]
+    }
+  }
+}

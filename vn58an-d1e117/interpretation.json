@@ -1,0 +1,223 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:05Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e117.xml"
+  },
+  "vn58an-d1e117": {
+    "summary": "Can a human being acquire knowledge without a teacher? Henry sets out how the agent intellect makes things intelligible, how the possible intellect naturally conceives simple notions and first principles, and how study draws conclusions out of them; no knowledge is innate. A sufficiently acute person can therefore acquire even perfect knowledge by discovery, as nature sometimes heals without medicine, whereas others reach only a degree of it. Pure truth and matters of faith always need divine illumination.",
+    "claims": [
+      "A person of sufficient natural acuteness can acquire knowledge by themselves without an outside teacher.",
+      "All intellectual knowledge is acquired and none is innate, though first principles are acquired naturally.",
+      "The soul can bring itself from potential to actual knowledge through its agent intellect.",
+      "One may come to know by discovery as well as by learning from a teacher."
+    ],
+    "concepts": [
+      "self-acquired knowledge",
+      "discovery",
+      "possible and agent intellect",
+      "first principles",
+      "natural acuteness"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e117-d1e110",
+        "vn58an-d1e117-d1e119",
+        "vn58an-d1e117-d1e137",
+        "vn58an-d1e117-d1e153",
+        "vn58an-d1e117-d1e177",
+        "vn58an-d1e117-d1e285",
+        "vn58an-d1e117-d1e296",
+        "vn58an-d1e117-d1e356",
+        "vn58an-d1e117-d1e366",
+        "vn58an-d1e117-d1e392"
+      ]
+    }
+  },
+  "vn58an-d1e117-d1e110": {
+    "summary": "First argument that human beings cannot acquire knowledge by themselves without a teacher: it is pointless to seek another's help for what one can attain alone, and it is evidently not pointless to seek help in order to know.",
+    "claims": [],
+    "concepts": [
+      "self-acquired knowledge",
+      "need for a teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e117-d1e119": {
+    "summary": "Second argument for the need of a teacher: nothing passes from potency to act except through something already in act. The human being is of itself only potentially a knower, and so becomes one in act only through another who actually knows, that is, a teacher.",
+    "claims": [],
+    "concepts": [
+      "potency and act",
+      "need for a teacher",
+      "knower in potency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e117-d1e137": {
+    "summary": "Third argument for the need of a teacher: Aristotle says that the learner must believe, and Augustine that belief is owed to authority; so no one learns except by believing an authority, that is, from someone who teaches.",
+    "claims": [],
+    "concepts": [
+      "belief",
+      "authority",
+      "learning",
+      "need for a teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e117-d1e153": {
+    "summary": "Argument to the contrary: art arises when from many experiences one universal judgement about similar things is formed (Metaphysics I). A human being can gather experience alone and by natural reason form the universal, since the intellect produces universality in things.",
+    "claims": [],
+    "concepts": [
+      "experience",
+      "universal concept",
+      "origin of the arts",
+      "self-acquired knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e117-d1e177": {
+    "summary": "Lays the basis of the answer in an account of how intellectual knowledge arises. Knowledge is by assimilation, through species and not through the substance of things; the possible intellect is a blank tablet, and the agent intellect makes potentially intelligible things actually so, as light does colours. So informed, the intellect naturally conceives first the simple notions, such as being and one, then the first principles, and in these lies the potential knowledge of all particular conclusions, which study draws into act. All intellectual knowledge is thus acquired and none is innate, but that of principles is acquired naturally and that of conclusions by voluntary study. Pure truth and matters of faith are excepted, since for these God must teach within.",
+    "claims": [
+      "All intellectual knowledge is acquired and none innate, that of principles naturally and that of conclusions by voluntary study.",
+      "Knowledge of all particular conclusions is contained potentially in the first principles.",
+      "Pure truth and matters of faith cannot be acquired by oneself, but only by divine illumination."
+    ],
+    "concepts": [
+      "possible and agent intellect",
+      "first principles",
+      "intelligible species",
+      "acquired knowledge",
+      "blank tablet"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e117-d1e119",
+        "vn58an-d1e117-d1e153"
+      ]
+    }
+  },
+  "vn58an-d1e117-d1e285": {
+    "summary": "Confirms the account from Averroes on De anima III: the intellect has two actions, to understand and to make forms intelligible by stripping them of matter; and things understood come about in us either naturally, as the first propositions do, or by will, as what is acquired from them.",
+    "claims": [
+      "First propositions are understood naturally, and what follows from them is acquired by will."
+    ],
+    "concepts": [
+      "Averroes",
+      "abstraction",
+      "first principles",
+      "possible and agent intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e117-d1e177"
+      ]
+    }
+  },
+  "vn58an-d1e117-d1e296": {
+    "summary": "Henry's answer, by comparison with healing: sometimes nature cures a sick person without medicine and sometimes it is too weak. So a person of great natural acuteness, with only the inner light of the agent intellect, can go step by step from first principles to the last conclusions and acquire perfect knowledge without an outside teacher; one less gifted cannot acquire it perfectly, but can reach some degree of it, more with diligent study. People also differ in the divine light that assists them. The arts were first discovered in this way, though no one has brought anything to perfection alone.",
+    "claims": [
+      "A person of great natural acuteness can acquire knowledge from purely natural powers without an outside teacher.",
+      "Someone less gifted can acquire by themselves only some degree of knowledge, though diligence can make up for what nature lacks.",
+      "The arts were first discovered without a teacher, but no one has perfected any alone."
+    ],
+    "concepts": [
+      "self-acquired knowledge",
+      "natural acuteness",
+      "healing analogy",
+      "diligence in study",
+      "origin of the arts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e117-d1e177",
+        "vn58an-d1e117-d1e153"
+      ]
+    }
+  },
+  "vn58an-d1e117-d1e356": {
+    "summary": "Reply to the first argument: it is not pointless to seek another's help, because one acquires knowledge more easily, more quickly and more perfectly through a teacher than alone, as the next question will show.",
+    "claims": [
+      "Knowledge is acquired more easily, quickly and perfectly through a teacher than alone."
+    ],
+    "concepts": [
+      "need for a teacher",
+      "teaching",
+      "self-acquired knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e117-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e117-d1e366": {
+    "summary": "Reply to the second argument: the same thing in the same respect cannot bring itself from potency to act, but where there are an active and a passive principle in one thing, it can move itself, as living things do through soul and body. The human soul has the agent intellect, which can make all things, and the possible intellect, which can become all things; so it can bring itself into act.",
+    "claims": [
+      "The soul can bring itself from potency to act because it has both an active and a passive principle, the agent and the possible intellect."
+    ],
+    "concepts": [
+      "possible and agent intellect",
+      "self-motion",
+      "potency and act",
+      "mental word"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e117-d1e119",
+        "vn58an-d1e117-d1e177"
+      ]
+    }
+  },
+  "vn58an-d1e117-d1e392": {
+    "summary": "Reply to the third argument: learning in the proper sense does require a teacher, since it is relative to teaching. But one also comes to know by discovery, in which no one need be believed and one simply proceeds from what is prior to what is later; this is learning only in a broad sense.",
+    "claims": [
+      "Learning in the proper sense requires a teacher, but one can also come to know by one's own discovery, without believing anyone."
+    ],
+    "concepts": [
+      "discovery",
+      "learning",
+      "belief",
+      "authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e117-d1e137"
+      ]
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:47Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1405.xml"
+  },
+  "vn58an-d1e1405": {
+    "summary": "Asks whether theology is to be expounded to everyone. Henry answers with Chrysostom that spiritual gifts, unlike bodily ones, are to be dispensed prudently: Scripture is expounded to the faithful and to those ready to listen and obey, but withheld from obstinate unbelievers, heretics and Christians sunk in carnal vice, who are harmed by it and despise it.",
+    "claims": [
+      "Scripture is to be expounded only to those to whom it is useful and pleasing.",
+      "Exposition is offered to all at first but withdrawn from those found obstinate."
+    ],
+    "concepts": [
+      "exposition",
+      "unworthy hearers",
+      "obstinacy",
+      "mysteries"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1405-d1e110",
+        "vn58an-d1e1405-d1e135",
+        "vn58an-d1e1405-d1e155",
+        "vn58an-d1e1405-d1e163",
+        "vn58an-d1e1405-d1e340",
+        "vn58an-d1e1405-d1e356"
+      ]
+    }
+  },
+  "vn58an-d1e1405-d1e110": {
+    "summary": "First argument that this science is to be expounded to all alike: the Gospel must be preached to every creature for salvation, and Augustine says the Scriptures that urge faith are of no use unless rightly understood, which requires exposition.",
+    "claims": [],
+    "concepts": [
+      "exposition",
+      "preaching",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1405-d1e135": {
+    "summary": "Second argument: the preaching of the Gospel is like a net gathering every kind of fish; it calls all kinds of people to pardon, and can do so only if it is expounded so that they can grasp it.",
+    "claims": [],
+    "concepts": [
+      "preaching",
+      "exposition",
+      "universal call"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1405-d1e155": {
+    "summary": "Argument to the contrary: Matthew 7 forbids giving what is holy to dogs or pearls to swine, and the Gloss says that mysteries are not to be opened to such people.",
+    "claims": [],
+    "concepts": [
+      "mysteries",
+      "unworthy hearers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1405-d1e163": {
+    "summary": "Henry's determination, following Chrysostom. Some thought that mercy must extend to sharing God's own gifts with all, but God gives only bodily benefits to good and bad alike and keeps spiritual ones for the good; a steward of his graces must be prudent. Scripture should therefore be expounded only to those to whom it is useful and pleasing, the faithful and obedient. It must be withheld from 'dogs', pagans and heretics living in impiety, and 'swine', Christians wallowing in carnal vices, who gain nothing from it, are harmed the more, and turn on the preacher. An exception is anyone who is willing to listen without contempt and is ready to obey if convinced, as Augustine was when he heard Ambrose; such a person may be helped more by exposition than by the bare letter.",
+    "claims": [
+      "Scripture is not to be expounded to all without distinction, but only to those to whom it is useful and pleasing.",
+      "God gives bodily benefits to good and bad alike, but spiritual ones only to the good.",
+      "Exposition is to be withheld from obstinate pagans and heretics and from Christians who persist in carnal vice.",
+      "Those who will listen without contempt and are ready to obey may receive exposition even before they believe."
+    ],
+    "concepts": [
+      "unworthy hearers",
+      "exposition",
+      "obstinacy",
+      "stewardship of spiritual gifts",
+      "mysteries"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1405-d1e155"
+      ]
+    }
+  },
+  "vn58an-d1e1405-d1e340": {
+    "summary": "Reply to the first argument: the teaching of faith is to be urged on and expounded to all until their obstinacy is established, but no longer after that. God himself hid these things from the wise and prudent, in whom, the Gloss says, Christ condemns pride, not sharpness of mind.",
+    "claims": [
+      "Scripture is to be expounded to all until their obstinacy is established, and not afterwards."
+    ],
+    "concepts": [
+      "obstinacy",
+      "exposition",
+      "pride"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1405-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1405-d1e356": {
+    "summary": "Reply to the second argument: preaching calls all peoples at the beginning, but once some make themselves obstinate, exposition is to be withdrawn from them.",
+    "claims": [
+      "Exposition is to be withdrawn from those who make themselves obstinate."
+    ],
+    "concepts": [
+      "obstinacy",
+      "preaching",
+      "universal call"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1405-d1e135",
+        "vn58an-d1e1405-d1e340"
+      ]
+    }
+  }
+}

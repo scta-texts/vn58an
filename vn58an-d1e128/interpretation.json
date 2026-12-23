@@ -1,0 +1,344 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e128.xml"
+  },
+  "vn58an-d1e128": {
+    "summary": "Can one human being acquire knowledge from the teaching of another? Against those for whom learning is remembering or receiving an influx, Henry holds that one can: the teacher, having ordered concepts from first principles to conclusions, sets them out in signs, and the learner's reason forms the same concepts in itself. As art only assists nature, the teacher is an accidental cause, like a finger pointing at a star, whereas the learner's reason is the proper cause and the truer teacher.",
+    "claims": [
+      "One human being can teach another by proposing signs in the order in which natural reason would proceed.",
+      "The learner's own reason is the proper cause of knowledge, the outside teacher an accidental one.",
+      "The learner already knows confusedly and in general what is taught."
+    ],
+    "concepts": [
+      "teaching",
+      "signs",
+      "art and nature",
+      "inner teacher",
+      "confused and distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e128-d1e110",
+        "vn58an-d1e128-d1e123",
+        "vn58an-d1e128-d1e133",
+        "vn58an-d1e128-d1e144",
+        "vn58an-d1e128-d1e165",
+        "vn58an-d1e128-d1e174",
+        "vn58an-d1e128-d1e186",
+        "vn58an-d1e128-d1e197",
+        "vn58an-d1e128-d1e205",
+        "vn58an-d1e128-d1e212",
+        "vn58an-d1e128-d1e259",
+        "vn58an-d1e128-d1e337",
+        "vn58an-d1e128-d1e360",
+        "vn58an-d1e128-d1e378",
+        "vn58an-d1e128-d1e382",
+        "vn58an-d1e128-d1e393",
+        "vn58an-d1e128-d1e410"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e110": {
+    "summary": "First argument that no one acquires knowledge through another human being's teaching: whoever gives knowledge must bring the learner from potential to actual knowing, but a human teacher can only show particular sensible signs, which as such move the senses and not the intellect.",
+    "claims": [],
+    "concepts": [
+      "teaching",
+      "sensible signs",
+      "potency and act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e128-d1e123": {
+    "summary": "Second argument against human teaching, drawn from the first: knowledge must be produced in the intellect, and the action of an outside human being, who only puts particular sensible things before us, does not go beyond the senses.",
+    "claims": [],
+    "concepts": [
+      "teaching",
+      "sensible signs",
+      "intellect and sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e133": {
+    "summary": "Third argument against human teaching: we have knowledge only through an intelligible species, and no human being can inform another's intellect with one, since they present only sensible particulars, which are intelligible only in potency.",
+    "claims": [],
+    "concepts": [
+      "teaching",
+      "intelligible species",
+      "sensible signs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e144": {
+    "summary": "Fourth argument against human teaching: a teacher only proposes signs of things. If the learner is wholly ignorant of the thing, the sign too is unknown, for sign and signified are correlatives; if the learner already knows the thing, no knowledge is acquired through the sign.",
+    "claims": [],
+    "concepts": [
+      "signs",
+      "teaching",
+      "correlatives",
+      "prior knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e128-d1e165": {
+    "summary": "Fifth argument against human teaching, from the same ground: signs are either unknown, and then teach nothing, like Greek words to a Latin speaker, or known, which presupposes that the things they signify are already known.",
+    "claims": [],
+    "concepts": [
+      "signs",
+      "teaching",
+      "prior knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e174": {
+    "summary": "Sixth argument against human teaching: Augustine says that one can know something by signs only if one knows that of which they are signs. So a human being teaches only what the learner already knew, which is not to teach but to remind.",
+    "claims": [],
+    "concepts": [
+      "signs",
+      "teaching",
+      "recollection",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e186": {
+    "summary": "Seventh argument against human teaching: if one human being gave knowledge to another, the knower would make the learner like themselves by means of the form of knowledge, so that knowledge would generate knowledge. But knowledge is not an active quality like heat.",
+    "claims": [],
+    "concepts": [
+      "teaching",
+      "active qualities",
+      "generation of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e128-d1e197": {
+    "summary": "First argument to the contrary: whoever makes another know what they did not know before gives them knowledge, and experience shows that human beings do this by words, which, as Plato says, were invented for that purpose.",
+    "claims": [],
+    "concepts": [
+      "teaching",
+      "words",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e128-d1e205": {
+    "summary": "Second argument to the contrary: Paul calls himself preacher and teacher of the nations in faith and truth, and he would not be a teacher unless he brought others to knowledge.",
+    "claims": [],
+    "concepts": [
+      "teaching",
+      "Paul",
+      "sacred scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e128-d1e212": {
+    "summary": "Recalls the opinions refuted in question 4. If to know were to remember, human teaching would only stir the memory; and for Avicenna, who has knowledge given by an intelligence, a teacher would only remove an obstacle and so teach accidentally. Henry grants that the soul receives matters of faith and revelation, and in some way pure truth, from above, but it is against philosophical truth to say that it acquires no other knowledge: as a natural form it is perfected in a natural way, by acquiring knowledge from sensible things.",
+    "claims": [
+      "The human soul, as a natural form, is perfected naturally by acquiring knowledge from sensible things.",
+      "Matters of faith and revelation, and in some way pure truth, are received from above."
+    ],
+    "concepts": [
+      "recollection",
+      "Avicenna",
+      "acquisition of knowledge",
+      "revelation",
+      "natural perfection of the soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e128-d1e259": {
+    "summary": "Henry's answer. Where art shares an effect with nature, it works in the same way as nature and only as its helper, as the physician does. Since a flawless inquirer would go in order from principles to the last conclusions, the teacher must have such an ordered set of concepts and set it out by signs, and the learner, prompted by the signs, forms the same concepts. The ordering of concepts is the proper cause of knowledge; the teacher, who orders only outward signs, is a cause accidentally, like a finger that guides the eye to a star which is seen by its own brightness.",
+    "claims": [
+      "A human being teaches by setting out in signs the ordered concepts through which natural reason would proceed if it could not err.",
+      "The learner's own reason is the proper cause of knowledge, and the outside teacher is a cause only accidentally."
+    ],
+    "concepts": [
+      "teaching",
+      "art and nature",
+      "order of concepts",
+      "signs",
+      "pointing finger"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e212"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e337": {
+    "summary": "Notes that verbal signs are causes of knowledge even more accidentally than the finger in the example. The finger of itself guides the eye to the line on which the star is seen, but words represent things not naturally but by institution, and so are causes of teaching accidentally twice over, as is the teacher. This is what Aristotle means by saying that hearing contributes to knowledge accidentally.",
+    "claims": [
+      "Words, being signs by institution, are only accidental causes of knowledge, and even their guidance of the intellect is accidental."
+    ],
+    "concepts": [
+      "signs by institution",
+      "words",
+      "accidental causality",
+      "teaching",
+      "hearing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e259"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e360": {
+    "summary": "Reply to the first argument: as particulars the teacher's signs do not go beyond the senses, but by way of the imagination and the light of the agent intellect they become intelligible and move the intellect, prompting it to form concepts in the order in which the teacher proposes the signs.",
+    "claims": [
+      "Sensible signs, made intelligible by the agent intellect, prompt the learner's intellect to form ordered concepts."
+    ],
+    "concepts": [
+      "sensible signs",
+      "agent intellect",
+      "imagination",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e110",
+        "vn58an-d1e128-d1e259"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e378": {
+    "summary": "Reply to the second and third arguments: the same solution answers them.",
+    "claims": [],
+    "concepts": [
+      "sensible signs",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e123",
+        "vn58an-d1e128-d1e133",
+        "vn58an-d1e128-d1e360"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e382": {
+    "summary": "Reply to the fourth argument: a learner must already know the things, but in a different way from the one sought: they know the thing confusedly and in general and do not have the distinct and specific knowledge that they seek.",
+    "claims": [
+      "The learner already knows the thing confusedly and in general, and seeks distinct knowledge of it."
+    ],
+    "concepts": [
+      "confused and distinct knowledge",
+      "prior knowledge",
+      "learning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e393": {
+    "summary": "Reply to the fifth and sixth arguments: the learner knows the signs by knowing the things in general, and names are meant to express only a confused understanding. Distinct knowledge is expressed by the definition that explains the name, as Aristotle says of the word 'circle'.",
+    "claims": [
+      "Names express a confused understanding of things, and definitions a distinct one."
+    ],
+    "concepts": [
+      "names",
+      "definition",
+      "confused and distinct knowledge",
+      "signs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e165",
+        "vn58an-d1e128-d1e174",
+        "vn58an-d1e128-d1e382"
+      ]
+    }
+  },
+  "vn58an-d1e128-d1e410": {
+    "summary": "Reply to the seventh argument: knowledge is indeed not an active quality, and the teacher does not generate knowledge as a natural agent does, but proposes ordered signs by which the learner's reason forms its own concepts. So the inner agent is more truly called the teacher than the outer one and is judge of what the latter says. A learner should therefore examine the teacher's words, though at first the teacher is to be believed.",
+    "claims": [
+      "The teacher does not generate knowledge in the learner as a natural agent, but the learner acquires it by an inner act of their own.",
+      "The inner agent is more truly a teacher than the outer one, and judges what the outer one says."
+    ],
+    "concepts": [
+      "inner teacher",
+      "active qualities",
+      "judgement",
+      "belief",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e128-d1e186",
+        "vn58an-d1e128-d1e259"
+      ]
+    }
+  }
+}

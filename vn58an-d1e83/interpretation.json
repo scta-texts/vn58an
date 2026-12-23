@@ -1,0 +1,501 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:35Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e83.xml"
+  },
+  "vn58an-d1e83": {
+    "summary": "Can a human being know anything without divine illumination? Henry holds that by purely natural powers, with God's general influence, we can know what is true in a thing, following the senses, and in some way its truth through the species acquired from it. But that created exemplar shares the changeability of things and of the soul, so certain and infallible knowledge of pure truth requires the uncreated exemplar as a means of knowing, impressing itself on our concept; God offers this light freely and nature cannot attain it. He ends by preferring a stricter version: no truth of a thing is seen in any degree without some illumination, which God commonly offers to all.",
+    "claims": [
+      "Human beings can know what is true in things from purely natural powers without special divine illumination.",
+      "Knowing the truth of a thing means knowing its conformity to its exemplar, either the created or the uncreated one.",
+      "No exemplar acquired from things can give infallible knowledge of the truth.",
+      "Pure truth is known only through the illumination of the divine exemplar, which God offers freely."
+    ],
+    "concepts": [
+      "divine illumination",
+      "pure truth",
+      "two exemplars",
+      "natural cognition",
+      "truth of a thing",
+      "eternal exemplar"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e83-d1e110",
+        "vn58an-d1e83-d1e126",
+        "vn58an-d1e83-d1e136",
+        "vn58an-d1e83-d1e159",
+        "vn58an-d1e83-d1e168",
+        "vn58an-d1e83-d1e180",
+        "vn58an-d1e83-d1e192",
+        "vn58an-d1e83-d1e202",
+        "vn58an-d1e83-d1e352",
+        "vn58an-d1e83-d1e482",
+        "vn58an-d1e83-d1e513",
+        "vn58an-d1e83-d1e581",
+        "vn58an-d1e83-d1e658",
+        "vn58an-d1e83-d1e980",
+        "vn58an-d1e83-d1e1079",
+        "vn58an-d1e83-d1e1235",
+        "vn58an-d1e83-d1e1255",
+        "vn58an-d1e83-d1e1277",
+        "vn58an-d1e83-d1e1296",
+        "vn58an-d1e83-d1e1305",
+        "vn58an-d1e83-d1e1337",
+        "vn58an-d1e83-d1e1344",
+        "vn58an-d1e83-d1e1405"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e110": {
+    "summary": "First argument that nothing can be known by natural effort alone without special divine illumination: Paul says that our sufficiency to know anything is from God (2 Cor 3:5). Perceiving truth is knowing, and since whatever is perceived is perceived in some light, this sufficiency must come from the special illumination of a divine light.",
+    "claims": [],
+    "concepts": [
+      "special divine illumination",
+      "natural cognition",
+      "divine light",
+      "sufficiency from God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e126": {
+    "summary": "Second argument for the need of illumination: on 'No one can say Jesus is Lord except in the Holy Spirit', Ambrose says that whatever truth anyone utters is from the Holy Spirit. Whoever knows a truth utters it in the word of the mind, and so knows it from the Spirit, that is, by special illumination.",
+    "claims": [],
+    "concepts": [
+      "special divine illumination",
+      "Holy Spirit",
+      "mental word",
+      "truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e136": {
+    "summary": "Third argument for the need of illumination, from Augustine's Soliloquies: as the earth is not seen unless lit by the sun, so the most certain truths of the disciplines cannot be understood unless lit by a sun of their own, and this is God, who is, who understands and who makes other things understood.",
+    "claims": [],
+    "concepts": [
+      "special divine illumination",
+      "intelligible sun",
+      "disciplines",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e159": {
+    "summary": "Fourth argument for the need of illumination, from Augustine on the Sermon on the Mount: whatever is true in the reasoning of a rational soul, even one blinded by desire, is to be attributed not to the soul but to the light of truth that touches it, however faintly. The objector takes that light to be special divine illumination.",
+    "claims": [],
+    "concepts": [
+      "special divine illumination",
+      "light of truth",
+      "reasoning",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e168": {
+    "summary": "Fifth argument for the need of illumination, from Confessions XII: when two people both see that something is true, neither sees it in the other, but both see it in the unchangeable truth above their minds. As that truth exceeds the limits of our nature, nothing is seen in it without special illumination.",
+    "claims": [],
+    "concepts": [
+      "unchangeable truth",
+      "special divine illumination",
+      "shared knowledge",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e180": {
+    "summary": "First argument to the contrary: Augustine says there is no better way to truth than diligent inquiry, and inquiry would be in vain if it could not reach truth without special divine illumination.",
+    "claims": [],
+    "concepts": [
+      "inquiry after truth",
+      "natural cognition",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e192": {
+    "summary": "Second argument to the contrary: human beings by nature desire to know (Metaphysics I), and they naturally desire only what they can know by nature. So they can know something by nature, with no special illumination.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "natural cognition",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e83-d1e202": {
+    "summary": "First part of the answer. In any ordered series of knowable things, the later can be known naturally only if the first can; since the first of the things that are strictly matters of belief is known only by special illumination, so are the rest. Henry rejects the extension of this to everything knowable as an insult to the created intellect: every nature has an operation of its own, the soul's is to know, and God would not deny it what he gives to lower things. So a human being can know some things from purely natural powers, with God's general influence as first agent not excluded, and this is plain for sense cognition.",
+    "claims": [
+      "Things strictly to be believed can be known only by special divine illumination.",
+      "The human soul can know some things from purely natural powers without special divine illumination, for otherwise it would lack its proper operation.",
+      "God's general influence as first mover in every act of knowing does not prevent that knowledge from being natural."
+    ],
+    "concepts": [
+      "natural cognition",
+      "special divine illumination",
+      "general divine influence",
+      "proper operation",
+      "objects of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e110",
+        "vn58an-d1e83-d1e192"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e352": {
+    "summary": "Second part of the answer, on intellectual knowledge, which is knowing in the proper sense. To know what is true in a thing is different from knowing its truth. By simple understanding the intellect, following sense, grasps the thing as it is; only by composing and dividing does it know the truth of the thing. The intention of being is first and absolute, whereas 'true' is a secondary intention that relates the thing to its exemplar, as 'one' expresses undividedness and 'good' a relation to an end. So a thing can be grasped without its truth, which requires seeing its conformity to its exemplar, and it remains to ask whether this second knowledge is possible by nature alone.",
+    "claims": [
+      "Knowing what is true in a thing is different from knowing the truth of the thing.",
+      "Simple understanding grasps the thing as it is, but only the composing and dividing intellect knows its truth.",
+      "The truth of a thing is known only by grasping its conformity to its exemplar."
+    ],
+    "concepts": [
+      "truth of a thing",
+      "simple understanding",
+      "composition and division",
+      "transcendentals",
+      "exemplar"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e202"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e482": {
+    "summary": "Third part of the answer. Since the truth of a thing is its conformity to an exemplar (Augustine, Anselm), and Plato's Timaeus distinguishes two exemplars, the truth can be known in two ways. The made exemplar is the universal species of the thing in the soul, caused by the thing; the eternal exemplar is the divine art, which contains the ideal reasons of all things and according to which God made the world.",
+    "claims": [
+      "The truth of a thing can be known by reference to two exemplars, the species caused in the soul by the thing and the divine art."
+    ],
+    "concepts": [
+      "two exemplars",
+      "truth as conformity",
+      "created exemplar",
+      "divine ideas",
+      "Plato"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e352"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e513": {
+    "summary": "On the created exemplar. If it is looked at as an object known, like a picture of a man, it gives only an imaginative apprehension, not the truth of the thing; the story of Queen Candace, who recognized Alexander from his picture, illustrates this. If it is the means of knowing within the knower, then by forming a concept that conforms to it the truth of the thing can be known in some way. This is how Aristotle held that knowledge is acquired naturally, from sense, memory and experience, and Augustine agrees that by an acquired universal notion of animal we can tell what is an animal.",
+    "claims": [
+      "The truth of a thing can in some way be known through the created exemplar taken as a means of knowing.",
+      "Looking at a representation as an object known gives only imaginative apprehension, not the truth of the thing."
+    ],
+    "concepts": [
+      "created exemplar",
+      "means of knowing",
+      "experience",
+      "universal concept",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e482"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e581": {
+    "summary": "Argues that the acquired exemplar cannot give wholly certain and infallible knowledge of truth, for three reasons. It is abstracted from a changeable thing and so shares its changeability; the soul, itself changeable and liable to error, cannot be set right by something as changeable as itself or more so; and the species, abstracted from phantasms, resembles the false as much as the true, as dreams and madness show. For certain knowledge the mind must therefore turn from the senses, and from every universal abstracted from them, to the unchangeable truth above it.",
+    "claims": [
+      "No exemplar acquired from things can give wholly certain and infallible knowledge of the truth.",
+      "A changeable mind can be set right only by an unchangeable truth above it.",
+      "A species abstracted from phantasms does not suffice to distinguish the true from the false."
+    ],
+    "concepts": [
+      "infallible knowledge",
+      "created exemplar",
+      "mutability",
+      "unchangeable truth",
+      "phantasm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e513"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e658": {
+    "summary": "Concludes that there are two truths and two ways of knowing truth, and turns to the eternal exemplar. A long history from Augustine explains that the first Academics hid Plato's true doctrine from the materialist Stoics, and that later Academics mistook their words for a denial of all knowledge. The eternal exemplar may be looked at as an object known, which is to see God's essence and is possible in this life only by a special grace such as rapture; or only as a means of knowing. In the second way Plato, and Augustine in all his books, held that pure truth is known, and Henry adopts this: no certain and infallible knowledge of pure truth can be had except by looking to the exemplar of the uncreated light.",
+    "claims": [
+      "Pure truth can be seen only by reference to the eternal exemplar.",
+      "The eternal exemplar as an object known is seen only by those who see the divine essence, which exceeds natural powers and the common grace of this life.",
+      "No one has certain and infallible knowledge of pure truth except by looking to the uncreated light as means of knowing."
+    ],
+    "concepts": [
+      "eternal exemplar",
+      "pure truth",
+      "uncreated light",
+      "Academics",
+      "Plato"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e581",
+        "vn58an-d1e83-d1e482"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e980": {
+    "summary": "Gives the reason for this doctrine. For a concept to be true with pure truth, the soul must be informed so as to be like the truth of the thing; but the soul of itself can change from truth to falsity, nothing can form itself, and an exemplar taken from the thing is not enough. So the uncreated truth must impress itself on our concept and transform it to its own character, as a ring leaves its image in wax without leaving the ring. As this light shines, it makes one truthful in intellect, and as it colours, just in affection; every other impression gives only imperfect and cloudy knowledge.",
+    "claims": [
+      "The uncreated truth impresses itself on our concept and forms it to the likeness the thing has in the first truth.",
+      "The soul cannot form itself to pure truth, nor can an exemplar taken from the thing do so.",
+      "Any impression from an abstracted exemplar alone is imperfect and cloudy and allows no certain judgement."
+    ],
+    "concepts": [
+      "divine illumination",
+      "impression of uncreated truth",
+      "seal and wax",
+      "adequation of thing and intellect",
+      "justice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e581",
+        "vn58an-d1e83-d1e658"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1079": {
+    "summary": "Extends the doctrine to both principles and conclusions, and so to the habits of the true arts, and calls it a truer account than Aristotle's from sense experience alone, though Henry thinks it more likely that Aristotle secretly agreed with Plato. He then asks whether we can reach this illumination itself by nature. We cannot: the soul was created to be formed immediately by the first truth, but its natural powers cannot act so as to attain the eternal rules, which God offers and withdraws freely, sometimes offering them to bad people and not to good. So pure truth is known of nothing by natural acquisition, but only by illumination of the divine light.",
+    "claims": [
+      "Both principles and conclusions are known with pure truth only in the light of the eternal rules.",
+      "God offers the eternal rules freely to whom he wills, not by natural necessity.",
+      "No one can have pure truth about anything by natural acquisition, but only by illumination of the divine light."
+    ],
+    "concepts": [
+      "divine illumination",
+      "eternal rules",
+      "divine freedom",
+      "Aristotle and Plato",
+      "pure truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e658",
+        "vn58an-d1e83-d1e980",
+        "vn58an-d1e83-d1e202"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1235": {
+    "summary": "Reply to the first argument (2 Cor 3:5): our sufficiency is from God as special illuminator in the knowledge of pure truth, but in other knowledge only as universal mover. This is enough for Paul's purpose against those who said that the beginning of faith is from us: if even the beginning of knowledge depends on God as first mover, much more does the beginning of faith, which requires special illumination.",
+    "claims": [
+      "God is the source of all our knowledge as universal mover, but of pure truth as special illuminator.",
+      "The beginning of faith requires special illumination, whereas the beginning of knowledge does not, except of pure truth."
+    ],
+    "concepts": [
+      "beginning of faith",
+      "general divine influence",
+      "special divine illumination",
+      "first mover"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e110",
+        "vn58an-d1e83-d1e202"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1255": {
+    "summary": "Reply to the second argument ('No one can say Jesus is Lord'): it holds for the perfect word, which is knowledge joined with love and requires the will's consent, for which grace is needed. A simple word of truth that is not pure can be spoken without special illumination of the Holy Spirit; the Apostle speaks of matters of pure faith, which no one can so say except from faith.",
+    "claims": [
+      "A perfect mental word, joining knowledge with love, requires the help of special grace.",
+      "A simple word of truth, short of pure truth, can be spoken without special illumination."
+    ],
+    "concepts": [
+      "mental word",
+      "love and knowledge",
+      "grace",
+      "consent of the will",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e126"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1277": {
+    "summary": "Reply to the third argument (the intelligible sun): the objects of the sciences need a higher sun to be known with pure truth and infallible knowledge, but they can be known in another way in the natural light. Henry cites Augustine, De Trinitate XII, that the mind sees intelligible things in an incorporeal light of its own kind, as the eye sees bodies in corporeal light.",
+    "claims": [
+      "The objects of the sciences can be understood in some way in the natural light of the mind, but not with pure truth."
+    ],
+    "concepts": [
+      "natural light of the intellect",
+      "intelligible sun",
+      "infallible knowledge",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e136"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1296": {
+    "summary": "Reply to the fourth argument: what the soul thinks or reasons is to be attributed to the light that touches it only when it knows clear truth; otherwise this is not necessary.",
+    "claims": [
+      "Only the knowledge of clear truth must be attributed to the divine light."
+    ],
+    "concepts": [
+      "light of truth",
+      "clear truth",
+      "reasoning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e159"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1305": {
+    "summary": "Reply to the fifth argument: the same answer applies, or a distinction can be made. If the first truth is the first object seen, then every truth is seen in it, since whoever sees this or that truth sees in a general way the truth without qualification that God is, and likewise with the good; if it is only the means of seeing, only pure truth is seen in it. Augustine uses now one sense, now the other, when he says that the true, good and beautiful in creatures are known through the Creator.",
+    "claims": [
+      "Whoever sees any particular truth sees in general the truth without qualification that is God.",
+      "Only pure truth is seen in the first truth as in a means of seeing."
+    ],
+    "concepts": [
+      "first truth",
+      "first object known",
+      "means of knowing",
+      "goodness",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e168"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1337": {
+    "summary": "Reply to the arguments to the contrary: they prove that some truth can be known without special divine illumination, but not that pure truth can.",
+    "claims": [
+      "Some truth, but not pure truth, can be known without special divine illumination."
+    ],
+    "concepts": [
+      "natural cognition",
+      "pure truth",
+      "special divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e180",
+        "vn58an-d1e83-d1e192"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1344": {
+    "summary": "Proposes another solution, 'perhaps better': by nature alone, without any illumination of the divine exemplar, a human being can know only what is true in a thing, though more clearly than sense does, and cannot perceive the truth itself of the thing in any degree. The concept formed from the created exemplar must be determined by the divine one, clearly for pure truth and faintly for faint truth. This light, though given freely, is in the common course of life offered equally to all by God according to their capacity, unless exceptional wickedness deserves its withdrawal; so inquiry succeeds only with its help.",
+    "claims": [
+      "By purely natural powers one can know only what is true in a thing, not its truth in any degree.",
+      "Even a faint grasp of the truth of a thing requires some illumination by the divine exemplar.",
+      "In the common course of this life God offers this illumination to all equally, according to each one's disposition, unless it is forfeited by great wickedness."
+    ],
+    "concepts": [
+      "divine illumination",
+      "common illumination",
+      "truth of a thing",
+      "divine exemplar",
+      "natural cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e180",
+        "vn58an-d1e83-d1e352",
+        "vn58an-d1e83-d1e980"
+      ]
+    }
+  },
+  "vn58an-d1e83-d1e1405": {
+    "summary": "Reply, on this second solution, to the argument from the desire to know: human beings can know naturally, but not so as to see the truth itself by purely natural powers. By natural appetite they desire to know even things that are known supernaturally, which the common illumination of the divine exemplar cannot reach without a more special one.",
+    "claims": [
+      "Human beings naturally desire to know even what can be known only supernaturally."
+    ],
+    "concepts": [
+      "natural desire to know",
+      "supernatural knowledge",
+      "common illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e83-d1e192",
+        "vn58an-d1e83-d1e1344"
+      ]
+    }
+  }
+}

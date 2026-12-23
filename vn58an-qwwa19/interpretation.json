@@ -1,0 +1,48 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwa19.xml"
+  },
+  "vn58an-qwwa19": {
+    "summary": "Turns to the material cause of theology, distinguishes the subject of a science from its matter in general, and sets out a question on each.",
+    "claims": [
+      "In every science there must be one principal thing, its subject, to which everything else is attributed."
+    ],
+    "concepts": [
+      "material cause of a science",
+      "subject of theology",
+      "matter of theology",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa19-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwa19-d1e107": {
+    "summary": "Introduces article 19, on the material cause of theology. Everything a science considers is called its matter in a general sense, but among these things one must be principal, the subject, to which the rest are attributed. Henry therefore asks first what this science is about as its subject, God or something else, and then what it is about as its matter, whether everything knowable.",
+    "claims": [
+      "In every science there must be one principal thing, called its subject, to which everything else it considers is attributed."
+    ],
+    "concepts": [
+      "material cause of a science",
+      "subject of theology",
+      "matter of theology",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

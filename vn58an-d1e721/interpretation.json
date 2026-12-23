@@ -1,0 +1,158 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:43Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e721.xml"
+  },
+  "vn58an-d1e721": {
+    "summary": "May theology take over everything established in the other sciences? Henry answers that it can take over any truth but should take only what is useful to it, for the glory of God and the good of one's neighbour. The false is brought in only to be refuted and the vain not at all, though no truth is vain if it helps towards the knowledge of God.",
+    "claims": [
+      "Theology can use every truth of the other sciences but should use only what is profitable.",
+      "The false may be brought into theology only to be refuted.",
+      "Everything in creatures can lead to the knowledge of God by some likeness."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "usefulness",
+      "secular learning",
+      "vanity",
+      "limits of theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e721-d1e110",
+        "vn58an-d1e721-d1e126",
+        "vn58an-d1e721-d1e134",
+        "vn58an-d1e721-d1e143",
+        "vn58an-d1e721-d1e156",
+        "vn58an-d1e721-d1e211",
+        "vn58an-d1e721-d1e240"
+      ]
+    }
+  },
+  "vn58an-d1e721-d1e110": {
+    "summary": "First argument for the view that theology may take over everything investigated in the other sciences: all truth, wherever found, is God's and from the Holy Spirit, and theology is the divine science.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "truth",
+      "Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e721-d1e126": {
+    "summary": "Second argument for the same view: in Ecclesiasticus the faithful person promises to proclaim in the words of the Lord whatever they have seen of his works, and the words of the Lord are those of this science.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "works of God",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e721-d1e134": {
+    "summary": "First argument to the contrary: Ambrose says that questions about the number, order and motion of the heavens are foreign to the study of Scripture and should be left to those outside.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "astronomy",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e721-d1e143": {
+    "summary": "Second argument to the contrary: Augustine says that not everything human beings can know about human affairs is to be ascribed to this science.",
+    "claims": [],
+    "concepts": [
+      "use of the sciences in theology",
+      "limits of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e721-d1e156": {
+    "summary": "Henry replies that useful things are measured by the end they serve, so theology may take over any truth from the other sciences, but should do so only when it is useful: for the glory of God, and for the good of the neighbour, whom secular learning sometimes leads to the spiritual life more easily than Scripture does. He supports this by expounding Ecclesiasticus and by Origen's reading of Abraham's marriage to Keturah as the use of outside learning to win others to the faith.",
+    "claims": [
+      "Any truth in the other sciences can be taken into theology, but should be only insofar as it is useful.",
+      "Secular learning is to be used for the glory of God and for the progress of one's neighbour.",
+      "Some people are led to the spiritual life more easily by secular sciences than by Scripture."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "usefulness",
+      "glory of God",
+      "secular learning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e721-d1e126"
+      ]
+    }
+  },
+  "vn58an-d1e721-d1e211": {
+    "summary": "Reply to the authority of Ambrose: he does not mean that such matters may never be used if there is need, but that they are not to be taken in indiscriminately, and he says this of astronomy because Scripture seldom has use for it. The offering of first fruits only, according to the gloss, signifies that we offer the first fruits of pagan wisdom and not the whole, as Paul did in citing the poet.",
+    "claims": [
+      "Material from the secular sciences is to be used sparingly and when needed, not indiscriminately."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "astronomy",
+      "secular wisdom",
+      "first fruits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e721-d1e134",
+        "vn58an-d1e721-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e721-d1e240": {
+    "summary": "Reply to the authority of Augustine: not everything knowable belongs to the integrity of theology, but everything known elsewhere can be ascribed to it as useful. In human sciences some things are harmful and false, to be brought in only for refutation, some true but vain, never to be brought in, and some true and profitable, to be used when needed. Henry adds that no truth is so vain that it should be left out if it does profit theology, since nothing in creatures fails to lead to the knowledge of God by some likeness.",
+    "claims": [
+      "What is false in human sciences may enter theology only to be refuted, what is true but vain never, and what is true and profitable when needed.",
+      "Everything in creatures leads by some likeness to the knowledge of God."
+    ],
+    "concepts": [
+      "use of the sciences in theology",
+      "limits of theology",
+      "vanity",
+      "knowledge of God",
+      "creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e721-d1e143",
+        "vn58an-d1e721-d1e156"
+      ]
+    }
+  }
+}

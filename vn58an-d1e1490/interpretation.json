@@ -1,0 +1,294 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:33Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1490.xml"
+  },
+  "vn58an-d1e1490": {
+    "summary": "Asks whether theology is about everything knowable as its matter. Henry answers that everything belongs to it insofar as it has the character of the believable by relation to God, the first believable object; what does not serve faith stays outside. The science is universal by its higher light, not by a common subject, goes from God to creatures, and includes even truths reason could reach, since faith gives them certainty.",
+    "claims": [
+      "Whatever has the character of the believable through relation to God belongs to the matter of theology.",
+      "The subject of theology is God, not divine being, believable being or God as redeemer.",
+      "Theology is universal by its mode of considering, in the light of faith.",
+      "Truths within reach of reason are fittingly proposed for belief."
+    ],
+    "concepts": [
+      "matter of theology",
+      "the believable",
+      "universal science",
+      "light of faith",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1490-d1e110",
+        "vn58an-d1e1490-d1e123",
+        "vn58an-d1e1490-d1e133",
+        "vn58an-d1e1490-d1e144",
+        "vn58an-d1e1490-d1e155",
+        "vn58an-d1e1490-d1e266",
+        "vn58an-d1e1490-d1e449",
+        "vn58an-d1e1490-d1e506",
+        "vn58an-d1e1490-d1e533",
+        "vn58an-d1e1490-d1e556",
+        "vn58an-d1e1490-d1e611",
+        "vn58an-d1e1490-d1e618",
+        "vn58an-d1e1490-d1e673"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e110": {
+    "summary": "First argument that this science considers everything knowable: the most perfect universal science should consider all things, since Aristotle says that whoever has universal knowledge must in some way know all.",
+    "claims": [],
+    "concepts": [
+      "matter of theology",
+      "universal science",
+      "perfection of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1490-d1e123": {
+    "summary": "Second argument: this science considers whatever can lead to knowledge of God, and every creature can, since each bears a trace of God.",
+    "claims": [],
+    "concepts": [
+      "matter of theology",
+      "traces of God in creatures",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1490-d1e133": {
+    "summary": "First argument to the contrary: a universal science does not consider what is proper to the particular sciences under it, as metaphysics does not treat the generation of animals; this science is universal over all others, so it should consider nothing that they consider in particular.",
+    "claims": [],
+    "concepts": [
+      "universal science",
+      "particular sciences",
+      "matter of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1490-d1e144": {
+    "summary": "Second argument to the contrary: where nature is enough the help of grace is pointless, and nature is enough for the knowledge of natural things; so a science given by grace should not deal with them.",
+    "claims": [],
+    "concepts": [
+      "nature and grace",
+      "natural knowledge",
+      "matter of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1490-d1e155": {
+    "summary": "Henry prepares his answer by distinguishing subject from matter in a science, on the pattern of nature: a subject is partly in act, since it is presupposed as known in some way, and partly in potency, while matter is wholly in potency and gets from the subject the aspect under which it is considered. Only God has that aspect of himself here, so everything else is matter. Further, God is known in three ways, by natural reason from creatures, by faith in obscurity, and by open vision in glory; he is the subject of this science as known in the second way. Things therefore fall under it only as they fall under faith, that is, as they share the character of the believable by relation to God, the first believable object, much as beings are called beings by relation to the first being.",
+    "claims": [
+      "A subject is partly known in advance, whereas the matter of a science is known only through its relation to the subject.",
+      "God alone is the subject of this science; all other things are its matter.",
+      "God is knowable by natural reason, by faith and by open vision, and theology concerns him as known by faith.",
+      "Things fall under this science only insofar as they share the character of the believable through relation to God, the first believable object."
+    ],
+    "concepts": [
+      "subject and matter of a science",
+      "matter of theology",
+      "the believable",
+      "threefold knowledge of God",
+      "attribution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1490-d1e266": {
+    "summary": "Henry's determination and its defence. Every knowable thing belongs to this science insofar as it has the character of the believable; what does not fall under faith or help it, such as the number and motion of the heavens or the size of the earth, does not, though it may be borrowed for its use. Ambrose and Augustine say that Moses and the biblical writers left such things out as useless for salvation. Henry then reviews other accounts of the subject: Hugh's work of restoration, Cassiodorus's whole Christ, God as redeemer, Augustine's things and signs, and 'divine being'. God as redeemer will not do, since creation would then drop out and the science would have had another subject had there been no fall. 'Divine being' will not do either, since what is common here is proper to God and belongs to other things only by relation to him.",
+    "claims": [
+      "Every knowable thing belongs to theology insofar as it has the character of the believable, and nothing else does.",
+      "What does not serve faith, such as astronomical detail, falls outside theology, though theology may make use of it.",
+      "God as redeemer cannot be the subject of theology, since creation would then not belong to it and it would have had another subject had there been no fall.",
+      "Divine being taken as a common notion is not the subject of theology."
+    ],
+    "concepts": [
+      "matter of theology",
+      "the believable",
+      "work of restoration",
+      "divine being",
+      "state of innocence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e155"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e449": {
+    "summary": "Rejects two further proposals for the subject of theology. 'Believable being' cannot be the subject, since the character of the believable belongs first to God and names a way of considering, not a thing considered. Nor should one say that God is the subject 'as knowable by faith', in contrast to philosophers' and the blessed's knowledge of him; that determination concerns only the knower's way of knowing, and faith reaches both what philosophers know of God and what the blessed see. On the side of the thing known God simply is the subject, though on the side of the mode one may say 'under the aspect of the believable'. Here Henry finds one difference from all other sciences: they consider things by natural reason, this one by faith, and what it believes can become understood without faith ever being emptied.",
+    "claims": [
+      "Believable being is not the subject of theology, because 'believable' names a way of considering and not the thing considered.",
+      "On the side of the thing known God is the subject of theology without qualification; the aspect of the believable qualifies only the mode of knowing.",
+      "Theology differs from every other science in considering things by faith and under the aspect of the believable.",
+      "What is believed in this science can become understood, but never so as to empty faith altogether."
+    ],
+    "concepts": [
+      "the believable",
+      "subject of theology",
+      "mode of knowing",
+      "faith and understanding",
+      "difference of theology from other sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e155",
+        "vn58an-d1e1490-d1e266"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e506": {
+    "summary": "Reply to the first argument: it is no imperfection in this science that it does not consider everything, just as natural science is not imperfect for leaving to geometry the properties of abstract magnitude. It is part of its perfection that the few things it considers are enough for its end and it passes over the rest as superfluous.",
+    "claims": [
+      "It belongs to the perfection of theology to consider only what is enough for its end."
+    ],
+    "concepts": [
+      "perfection of theology",
+      "matter of theology",
+      "end of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e110",
+        "vn58an-d1e1490-d1e266"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e533": {
+    "summary": "Reply to the second argument: the knowledge of God sought here is through faith and then through supernatural understanding, not through pure natural reason. Every creature serves the natural knowledge of God, but not every one serves the supernatural, so not every creature is matter of this science, though it can use the traces of God in creatures when needed. To investigate the creator from creatures is accidental to this science and outside its own way of proceeding.",
+    "claims": [
+      "Theology seeks knowledge of God first by faith and then by supernatural understanding, not by natural reason alone.",
+      "It is accidental to theology to investigate the creator from creatures."
+    ],
+    "concepts": [
+      "knowledge of God",
+      "traces of God in creatures",
+      "faith and understanding",
+      "matter of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e123"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e556": {
+    "summary": "Explains the preceding reply by the order of the sciences. Theology goes from God to creatures, drawing from what is believed of God what is to be believed of creatures and rejecting what conflicts with it; the others go from creatures to God, so that in them even his existence is in question, while here it is posited in the first supposition of faith. This makes theology the noblest science, since it is most like God's own knowledge, by which he knows himself first and all else in consequence, and it makes a kind of image of divine wisdom in the human being. Henry says his own Summa will follow this order: first God, then creatures.",
+    "claims": [
+      "Theology proceeds from knowledge of God to knowledge of creatures, the other sciences from creatures to God.",
+      "In theology it cannot be asked whether God exists, since this is posited in the first supposition of faith.",
+      "Theology is the most perfect and noblest science because it is most like God's own knowledge."
+    ],
+    "concepts": [
+      "order of knowledge",
+      "God's knowledge",
+      "image of divine wisdom",
+      "existence of God",
+      "nobility of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e533"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e611": {
+    "summary": "States that the arguments to the contrary must also be answered, because they try to show that nothing known in another science by natural reason can be matter of this science or an object of faith.",
+    "claims": [],
+    "concepts": [
+      "matter of theology",
+      "natural reason",
+      "object of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e133",
+        "vn58an-d1e1490-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e618": {
+    "summary": "Reply to the first argument to the contrary, distinguishing two kinds of universal science. Metaphysics is universal by its subject, since it considers general properties of beings as beings, and so leaves particular beings to other sciences. Theology is universal by its mode, since it considers things in the higher light of faith and divine revelation; no being, however particular, escapes it provided it has the character of the believable. It therefore reaches down to the last singulars and surpasses first philosophy in universality and power.",
+    "claims": [
+      "Metaphysics is universal by its subject, theology by its higher mode of considering, the light of faith and revelation.",
+      "Theology can consider even the most particular things insofar as they concern faith."
+    ],
+    "concepts": [
+      "universal science",
+      "light of faith",
+      "metaphysics",
+      "the believable",
+      "singulars"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e133",
+        "vn58an-d1e1490-d1e266"
+      ]
+    }
+  },
+  "vn58an-d1e1490-d1e673": {
+    "summary": "Reply to the second argument to the contrary. This science is principally about what exceeds reason, such as the Trinity and the first production of things, and secondarily about what reason can reach, such as that God is one and that he made the world. Revelation of the first was needed because nothing unknown can be desired, and five benefits are listed. Belief in the second was fitting because reason does not suffice for most people even in what it can reach: natural incapacity, bad habits or opinions, laziness, worldly cares, and the uncertainty of knowledge drawn from the senses, shown by the disagreement of the philosophers. Faith gives everyone fixed certainty and pure truth, so that one old woman now knows more solid truth about God's secrets than all the philosophers once did.",
+    "claims": [
+      "Theology is principally about what exceeds natural reason and secondarily about what reason can also reach.",
+      "What exceeds reason had to be revealed, since human beings are ordered to it and nothing unknown can be desired.",
+      "Truths within reach of reason are also fittingly proposed for belief, because reason alone does not attain them easily or with certainty.",
+      "Knowledge drawn from the senses is mixed with uncertainty, as the disagreements of the philosophers show."
+    ],
+    "concepts": [
+      "necessity of revelation",
+      "limits of reason",
+      "certainty of faith",
+      "uncertainty of sense knowledge",
+      "matter of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1490-d1e144"
+      ]
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:44Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e743.xml"
+  },
+  "vn58an-d1e743": {
+    "summary": "Do the other sciences agree with the truth of theology? Henry rejects any double truth: what is true in one science cannot be false in another, since truth follows being and all truth imitates the first truth. Apparent conflicts come from errors of philosophers or from principles stretched beyond their range, and every argument against the faith can be dissolved. Philosophy itself is to be separated from the error-ridden tradition of the philosophers, and judgements from proximate causes are only conditional.",
+    "claims": [
+      "Theological and philosophical truth agree in everything.",
+      "No proposition is true in one science and false in another.",
+      "Arguments against the faith rest on false or overextended principles and can be dissolved.",
+      "Judgements about the future from proximate causes are true only under the condition that the first cause concurs."
+    ],
+    "concepts": [
+      "agreement of philosophy and theology",
+      "unity of truth",
+      "natural reason",
+      "philosophical tradition",
+      "first cause"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e743-d1e110",
+        "vn58an-d1e743-d1e134",
+        "vn58an-d1e743-d1e152",
+        "vn58an-d1e743-d1e166",
+        "vn58an-d1e743-d1e186",
+        "vn58an-d1e743-d1e197",
+        "vn58an-d1e743-d1e218",
+        "vn58an-d1e743-d1e361",
+        "vn58an-d1e743-d1e373",
+        "vn58an-d1e743-d1e451",
+        "vn58an-d1e743-d1e458"
+      ]
+    }
+  },
+  "vn58an-d1e743-d1e110": {
+    "summary": "First objection, for the view that theology and the other sciences do not agree in truth, so that what is true in one is to be judged false in the other: the gloss says that the world was armed against the Lord by carnal knowledge and the tradition of the philosophers, and one is armed only with what is contrary to the opponent.",
+    "claims": [],
+    "concepts": [
+      "agreement of philosophy and theology",
+      "philosophical tradition",
+      "contrary truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e743-d1e134": {
+    "summary": "Second objection for the same view: the gloss on Paul says that the wisdom of the philosophers empties out the cross of Christ, since by nature it is judged impossible that the immortal God should die. This would not be so unless its truth were contrary to that of theology.",
+    "claims": [],
+    "concepts": [
+      "agreement of philosophy and theology",
+      "cross of Christ",
+      "secular wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e743-d1e152": {
+    "summary": "Third objection for the same view: sciences that give contrary judgements which are both true do not agree. The philosopher would truly have judged by medicine that Hezekiah was going to die, and the theologian, had they seen the divine counsel, would truly have judged that he would live.",
+    "claims": [],
+    "concepts": [
+      "contrary truths",
+      "Hezekiah",
+      "divine counsel",
+      "agreement of philosophy and theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e743-d1e166": {
+    "summary": "First argument to the contrary: things are true insofar as they imitate the first truth, and one and the same thing imitates it uniformly whatever science or knower grasps it. What is true in one science therefore cannot be false in another.",
+    "claims": [
+      "What is true in one science cannot be false in another, because each thing imitates the first truth uniformly."
+    ],
+    "concepts": [
+      "agreement of philosophy and theology",
+      "first truth",
+      "unity of truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e743-d1e186": {
+    "summary": "Second argument to the contrary: God knows the truth of every science, so if the same thing were true in theology and false elsewhere, God's knowledge would be contrary to itself. One cannot reply that the difference is relative to different sciences, because God's knowledge is not caused by things or by sciences but comes from himself.",
+    "claims": [
+      "If the same thing were true in one science and false in another, God's knowledge would contradict itself."
+    ],
+    "concepts": [
+      "divine knowledge",
+      "unity of truth",
+      "contrary truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e743-d1e197": {
+    "summary": "Third argument to the contrary: the true is convertible with being and the false with non-being. The same thing cannot be a being for one knower or science and a non-being for another, since being is something absolute, and so it cannot be true for one and false for another.",
+    "claims": [
+      "Truth is not relative to different sciences or knowers, because being, with which it is convertible, is absolute."
+    ],
+    "concepts": [
+      "truth and being",
+      "unity of truth",
+      "contrary truths"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e743-d1e218": {
+    "summary": "Henry's reply: the truths proper to faith exceed natural reason, but nothing true in theology can be false by right judgement of reason, nor the reverse. If a worldly thinker judges a truth of faith false, the error is theirs, for they judge what exceeds their power, as a blind person judging colours. Theological and philosophical truth agree in everything, and philosophical truth is a step towards the other. Arguments against the faith rest on mistaken or overextended principles, and all can be dissolved: from nature's inability to restore a body, for instance, it does not follow that no power can. The rash theologian and the rash philosopher, such as Averroes on the Trinity, err alike.",
+    "claims": [
+      "Theological and philosophical truth agree in all things.",
+      "What is true by the judgement of theology cannot be false by the right judgement of natural reason, nor the reverse.",
+      "Arguments against the faith come not from the true principles of philosophy but from error, and all of them can be dissolved."
+    ],
+    "concepts": [
+      "agreement of philosophy and theology",
+      "natural reason",
+      "light of faith",
+      "resurrection of the dead",
+      "Averroes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e743-d1e166"
+      ]
+    }
+  },
+  "vn58an-d1e743-d1e361": {
+    "summary": "Henry adds an authority to the reply: Paulinus, writing to Augustine, says that heretics who spread the inventions of demons do not hold to Christ the head, the source of truth, and that whatever opposes his teaching is madness.",
+    "claims": [
+      "Whatever opposes the teaching of Christ, the source of truth, is madness."
+    ],
+    "concepts": [
+      "heretics",
+      "Christ as source of truth",
+      "authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e743-d1e218"
+      ]
+    }
+  },
+  "vn58an-d1e743-d1e373": {
+    "summary": "Henry adds Augustine's letter to Consentius: it was not reason but false reason that misled those who deny the Son's equality, so neither reason nor wisdom is to be avoided because there are false ones. He then answers the first objection by separating philosophy from philosophical tradition. Philosophy is true knowledge of natural things, discovered from things and not instituted by the philosophers, and it cannot be contrary to God, because creatures are God's true work. The tradition is whatever philosophers put in writing, with many errors, and with these the world was armed against God; that is the wisdom of the world, wisdom only by misuse of the name.",
+    "claims": [
+      "Reason is not to be avoided because there is false reason.",
+      "Philosophy, as true knowledge drawn from things, cannot be contrary to God; the philosophical tradition contains many errors that are.",
+      "The wisdom of the world condemned by Paul is wisdom only by misuse of the name."
+    ],
+    "concepts": [
+      "philosophy",
+      "philosophical tradition",
+      "reason and authority",
+      "secular wisdom",
+      "error"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e743-d1e110",
+        "vn58an-d1e743-d1e218"
+      ]
+    }
+  },
+  "vn58an-d1e743-d1e451": {
+    "summary": "Reply to the second objection: the true wisdom of true philosophers empties out nothing of the faith; if anything is emptied out, it is by the false wisdom of false philosophers, called 'wisdom of word' because it has the name without being wisdom.",
+    "claims": [
+      "Nothing that belongs to faith is emptied out by the true wisdom of true philosophers."
+    ],
+    "concepts": [
+      "secular wisdom",
+      "agreement of philosophy and theology",
+      "philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e743-d1e134",
+        "vn58an-d1e743-d1e373"
+      ]
+    }
+  },
+  "vn58an-d1e743-d1e458": {
+    "summary": "Reply to the third objection: about present and past things truth is determinate and contrary judgements cannot both be true. About future things truth is determined only from their causes, and since the first cause can produce by itself the effects of all proximate causes, a future event is to be judged absolutely according to the first cause and only in a qualified way according to the proximate. The physician should have judged Hezekiah's death only on condition that the first cause held to its course. The prophet's judgement was true absolutely, the medical one false absolutely and true in a qualified sense.",
+    "claims": [
+      "Judgements about future things are to be made absolutely according to the first cause, and only conditionally according to proximate causes.",
+      "The first cause can produce by itself the effects of all proximate causes, though false philosophers deny it.",
+      "True judgements of theology and the other sciences about the same thing cannot be contrary except in a qualified sense."
+    ],
+    "concepts": [
+      "future contingents",
+      "first cause",
+      "proximate causes",
+      "conditional judgement",
+      "Hezekiah"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e743-d1e152"
+      ]
+    }
+  }
+}

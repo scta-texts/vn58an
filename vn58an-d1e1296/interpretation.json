@@ -1,0 +1,166 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1296.xml"
+  },
+  "vn58an-d1e1296": {
+    "summary": "Asks whether a deep exposition of Scripture should be sought. Henry says it should be, wherever the letter hides the truth, until clear truth is reached; but the expositor must assert nothing rashly, must keep to the rule of faith and must suit the teaching to the hearers, reserving deep exposition for the spiritually mature.",
+    "claims": [
+      "Deep exposition is to be sought where the letter hides the truth.",
+      "Exposition must be adapted to the learner's capacity.",
+      "Deep inquiry must remain within the inquirer's measure and the rule of faith."
+    ],
+    "concepts": [
+      "deep exposition",
+      "rule of faith",
+      "capacity of the learner",
+      "caution in asserting",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1296-d1e110",
+        "vn58an-d1e1296-d1e127",
+        "vn58an-d1e1296-d1e141",
+        "vn58an-d1e1296-d1e153",
+        "vn58an-d1e1296-d1e217",
+        "vn58an-d1e1296-d1e295",
+        "vn58an-d1e1296-d1e317"
+      ]
+    }
+  },
+  "vn58an-d1e1296-d1e110": {
+    "summary": "First argument that deep exposition should not be sought: no one should look for what cannot be found, and Augustine tells Volusianus how great the depth of the Christian writings is.",
+    "claims": [],
+    "concepts": [
+      "deep exposition",
+      "depth of Scripture",
+      "limits of inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1296-d1e127": {
+    "summary": "Second argument: Paul forbids being wiser than one ought, and deep investigation of Scripture is just that, since it makes all heretics.",
+    "claims": [],
+    "concepts": [
+      "deep exposition",
+      "heresy",
+      "presumption"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1296-d1e141": {
+    "summary": "Argument to the contrary: Augustine says a great matter deserves diligent inquiry, so the exposition of Scripture, the greatest matter, deserves the most diligent and therefore a deep one.",
+    "claims": [],
+    "concepts": [
+      "deep exposition",
+      "diligence in inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1296-d1e153": {
+    "summary": "Henry's determination, first part. An expositor must consider the evidence of the truth sought and the learner's capacity. On the first count he should not stop until he reaches clear truth, and should stop once he has it: if the letter offers it openly, nothing deeper is needed; if the letter hides it, he must dig until he reaches rock, as Augustine says. Until then he must assert nothing rashly about what is still doubtful, while what is established by evident reality or by the most certain authority of Scripture is to be asserted without hesitation.",
+    "claims": [
+      "Exposition should be pursued until clear truth is reached and should go no further in that kind of exposition.",
+      "Where the letter hides the truth, a deep exposition must be sought.",
+      "Nothing is to be rashly asserted while its truth is still in doubt."
+    ],
+    "concepts": [
+      "deep exposition",
+      "evidence of truth",
+      "caution in asserting",
+      "letter and spiritual sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1296-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e1296-d1e217": {
+    "summary": "Second part of the determination: exposition must be shaped to the learner's capacity. For the many who are slow, a plain and customary exposition is to be preferred; an unusual one, even if true, should be suggested rather than asserted, and one that exceeds the hearers' powers should be postponed or concealed, though in a way that leaves hope. Deep exposition belongs to the perfect and spiritual, and even there nothing should be asserted except according to the rule of faith, since all heresies arose from Scriptures badly understood and boldly asserted. What cannot yet be understood should be believed true and its understanding deferred.",
+    "claims": [
+      "Exposition must always be adapted to the capacity of the learner.",
+      "Unusual expositions should be suggested to ordinary hearers, not asserted, and those beyond their powers deferred.",
+      "Heresies arise when what is badly understood in Scripture is rashly asserted.",
+      "Where understanding fails, the text is still to be believed true and understanding deferred."
+    ],
+    "concepts": [
+      "capacity of the learner",
+      "deep exposition",
+      "rule of faith",
+      "heresy",
+      "caution in asserting"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1296-d1e153"
+      ]
+    }
+  },
+  "vn58an-d1e1296-d1e295": {
+    "summary": "Reply to the first argument: no one in this life can search out all the depths of this science, so its study has no fixed end. By God's grace, though, one can reach many deep things that far exceed the investigation of natural reason, since the Spirit searches even the depths of God.",
+    "claims": [
+      "No one can exhaust the depths of Scripture in this life.",
+      "Through grace a person can investigate many deep things of this science that exceed natural reason."
+    ],
+    "concepts": [
+      "deep exposition",
+      "grace",
+      "limits of reason",
+      "depth of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1296-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1296-d1e317": {
+    "summary": "Reply to the second argument, distinguishing two kinds of deep inquiry. One exceeds the measure of the inquirer's intellect and especially the rules of faith; it is presumptuous and makes heretics. The other stays within that measure, guided by right reason according to the rules of faith; it is charitable, studious and sober, and is not being wiser than one ought. Deep inquiry is therefore suited only to spiritual and perfect people and harmful to others.",
+    "claims": [
+      "Deep inquiry is presumptuous when it exceeds the inquirer's intellect or the rules of faith, and commendable when it keeps within them.",
+      "Deep investigation is suited only to spiritual and perfect people."
+    ],
+    "concepts": [
+      "deep exposition",
+      "presumption",
+      "sobriety in inquiry",
+      "rule of faith",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1296-d1e127"
+      ]
+    }
+  }
+}

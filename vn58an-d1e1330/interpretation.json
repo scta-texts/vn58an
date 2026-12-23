@@ -1,0 +1,189 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:56Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1330.xml"
+  },
+  "vn58an-d1e1330": {
+    "summary": "Asks whether Scripture must be expounded in several ways in every place. Henry says it must wherever history is narrated, since the spiritual sense is principally intended throughout; the exception is where the letter itself expresses the spiritual meaning, as in open moral precepts. With Cassian and Augustine he distinguishes sayings to be taken literally only, mystically only, or both ways.",
+    "claims": [
+      "Multiple exposition is to be sought everywhere except where the letter already expresses the spiritual sense.",
+      "The literal sense comes first and the spiritual sense is sought beneath it."
+    ],
+    "concepts": [
+      "multiple senses of Scripture",
+      "spiritual sense",
+      "literal sense",
+      "moral precepts"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1330-d1e110",
+        "vn58an-d1e1330-d1e129",
+        "vn58an-d1e1330-d1e150",
+        "vn58an-d1e1330-d1e167",
+        "vn58an-d1e1330-d1e179",
+        "vn58an-d1e1330-d1e309",
+        "vn58an-d1e1330-d1e318",
+        "vn58an-d1e1330-d1e325",
+        "vn58an-d1e1330-d1e337"
+      ]
+    }
+  },
+  "vn58an-d1e1330-d1e110": {
+    "summary": "First argument that this science should be expounded in several ways everywhere: Augustine tells the catechist to narrate everything so that the hearer may believe, hope and love, and these correspond to the three mystical senses added to the historical one.",
+    "claims": [],
+    "concepts": [
+      "multiple senses of Scripture",
+      "catechesis",
+      "faith, hope and charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1330-d1e129": {
+    "summary": "Second argument: Paul says all inspired Scripture is useful for teaching, reproving, correcting and instructing, which express all the modes of expounding; since Scripture is inspired everywhere, all the modes apply everywhere.",
+    "claims": [],
+    "concepts": [
+      "multiple senses of Scripture",
+      "inspiration of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1330-d1e150": {
+    "summary": "First argument to the contrary: Augustine praises whoever can take everything according to the letter while avoiding blasphemy and keeping to the faith, and much in Scripture can be so taken.",
+    "claims": [],
+    "concepts": [
+      "literal sense",
+      "multiple senses of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1330-d1e167": {
+    "summary": "Second argument to the contrary: Augustine says Scripture sometimes has nothing to be sought beyond what it sounds, sometimes both letter and mystery, and sometimes mystery only; so some places have the literal sense alone.",
+    "claims": [],
+    "concepts": [
+      "literal sense",
+      "mystical sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1330-d1e179": {
+    "summary": "Henry's determination: since the law is spiritual, a spiritual sense must be sought wherever history is described, and multiple exposition is needed everywhere except where the letter itself already states the spiritual sense, as in 'You shall love the Lord your God' and other open moral precepts. There a further mystery would obscure, not illumine, and Christ rebuked his disciples for seeking one. Cassian's comparison supports a threefold division: like foods that need no cooking, foods that must be cooked and foods good either way, some sayings are to be taken only literally, some only mystically (those who made wooden crosses to carry show the danger of missing this), and some both ways.",
+    "claims": [
+      "Multiple exposition is to be sought everywhere in Scripture, except where the spiritual sense is itself expressed by the letter.",
+      "The spiritual sense is what Scripture principally intends throughout.",
+      "Some sayings are to be expounded only literally, some only mystically and some in both ways."
+    ],
+    "concepts": [
+      "multiple senses of Scripture",
+      "spiritual sense",
+      "literal sense",
+      "moral precepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1330-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e1330-d1e309": {
+    "summary": "Reply to the first argument: Augustine's believing, hoping and loving do not mean three expositions but growth in the three theological virtues, which any exposition can bring about.",
+    "claims": [
+      "Any exposition of Scripture, single or multiple, can promote faith, hope and charity."
+    ],
+    "concepts": [
+      "theological virtues",
+      "catechesis",
+      "exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1330-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1330-d1e318": {
+    "summary": "Reply to the second argument: matching Paul's four uses with the four senses is only an accommodation. In reality any saying of Scripture can serve all four at the right time and place.",
+    "claims": [
+      "Paul's four uses of Scripture match its four senses only by accommodation."
+    ],
+    "concepts": [
+      "four senses",
+      "usefulness of Scripture",
+      "accommodation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1330-d1e129"
+      ]
+    }
+  },
+  "vn58an-d1e1330-d1e325": {
+    "summary": "Reply to the first argument to the contrary: taking the text as the letter sounds is praiseworthy as a first step. Augustine himself says that the whole discourse should be discussed first historically and then prophetically, so he does not exclude a spiritual sense to be sought second, everywhere, beneath the letter.",
+    "claims": [
+      "The literal sense comes first, but it does not exclude a spiritual sense to be sought under it."
+    ],
+    "concepts": [
+      "literal sense",
+      "spiritual sense",
+      "order of exposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1330-d1e150",
+        "vn58an-d1e1330-d1e179"
+      ]
+    }
+  },
+  "vn58an-d1e1330-d1e337": {
+    "summary": "Reply to the second argument to the contrary: Augustine speaks of the expositions that the nature of the event itself suggests. A purely natural event suggests only history, one done by divine command suggests both history and mystery, and one that natural properties do not allow, such as God breathing, suggests mystery only. Even in the first case another sense may be found through the properties of things, as the Gloss does with 'Abraham begot Isaac'; the letter there suffices, but does not forbid more.",
+    "claims": [
+      "Events invite historical, mystical or both kinds of exposition according to their own nature.",
+      "Even where nothing beyond the letter need be sought, a further sense may still be found through the properties of things."
+    ],
+    "concepts": [
+      "literal sense",
+      "mystical sense",
+      "properties of things",
+      "natural and miraculous events"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1330-d1e167"
+      ]
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:36:59Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e609.xml"
+  },
+  "vn58an-d1e609": {
+    "summary": "Is theology a science distinct from the others? Henry sets out a full classification of the ways sciences differ and concludes that theology is distinct from all others though not disconnected from them: it uses them, certifies them and shares objects with them. Its difference lies chiefly in its way of considering: it treats things as referred to God, through the first cause, and from God to creatures, by the light of faith and a further infused light.",
+    "claims": [
+      "Theology is a science distinct from all others, though connected with them.",
+      "Theology may treat the same things as philosophy but does so with a different end, through different causes and under a different aspect.",
+      "Theology resolves everything into the first cause, whereas philosophy explains by proximate causes."
+    ],
+    "concepts": [
+      "distinction of sciences",
+      "philosophy and theology",
+      "mode of consideration",
+      "first cause",
+      "light of faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e609-d1e110",
+        "vn58an-d1e609-d1e126",
+        "vn58an-d1e609-d1e138",
+        "vn58an-d1e609-d1e149",
+        "vn58an-d1e609-d1e335",
+        "vn58an-d1e609-d1e374",
+        "vn58an-d1e609-d1e387",
+        "vn58an-d1e609-d1e443",
+        "vn58an-d1e609-d1e489",
+        "vn58an-d1e609-d1e498"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e110": {
+    "summary": "First objection: theology is not distinct from the other sciences, because sciences that teach the same things about the same subjects are one. Ambrose is cited as saying that whatever people admire in the secular disciplines can be found in divine Scripture.",
+    "claims": [],
+    "concepts": [
+      "distinction of sciences",
+      "theology and the other sciences",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e609-d1e126": {
+    "summary": "Second objection: sciences between which demonstration may pass are not wholly distinct, since Aristotle forbids passing from one genus to another. But theology passes into all the others: they must accept what it lays down, and it takes over what they prove.",
+    "claims": [],
+    "concepts": [
+      "distinction of sciences",
+      "demonstration",
+      "subject genus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e609-d1e138": {
+    "summary": "Argument to the contrary: sciences are distinct when one can be taught, learned and known without the other. Theology is so related to the others, since Paul speaks of a wisdom hidden in mystery which none of the princes of this world (the philosophers, says the gloss) knew.",
+    "claims": [],
+    "concepts": [
+      "distinction of sciences",
+      "wisdom",
+      "philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e609-d1e149": {
+    "summary": "Henry opens his reply with a general map of how sciences differ, either because they are not about the same thing or because they do not treat it in the same way, and works through the first branch. Theology is not wholly disconnected from any science, since every being depends on the first being. It is distinct from them as the science that uses is distinct from those that serve it (the rational sciences supply instruments, the real sciences supply true statements as matter), and as the more certain is distinct from those it certifies and regulates. It is neither the whole nor a part in relation to the others, nor does it share a subject with them under an accidental qualification, for God is an accident of nothing and has no accidents.",
+    "claims": [
+      "No science is wholly disconnected from theology, because the subjects of all the others are connected with its subject, the first being.",
+      "Theology is the science that uses the others, and they serve it either as instruments or by supplying matter.",
+      "Theology is not a part of any other science, nor a whole divided into partial sciences; it is better called universal with respect to all of them."
+    ],
+    "concepts": [
+      "distinction of sciences",
+      "subject of theology",
+      "subservient sciences",
+      "subalternation",
+      "universal science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e110",
+        "vn58an-d1e609-d1e126"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e335": {
+    "summary": "Henry turns to the second branch, sciences that differ in their way of considering, either from the nature of the thing or partly from the one who considers it. Theology differs from all others in this way even where it treats the same things, and this can happen in three respects: with a view to something else, through something else, or according to something else. It cannot be about something wholly other than philosophy, since philosophy covers all being and there is no science of non-being.",
+    "claims": [
+      "Theology is distinct from the other sciences by its way of considering things, even when it treats the same things.",
+      "Theology is not about something wholly different from what philosophy treats, since philosophy considers the whole of being and there is no science of non-being."
+    ],
+    "concepts": [
+      "distinction of sciences",
+      "mode of consideration",
+      "philosophy and theology",
+      "being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e374": {
+    "summary": "First difference of mode, in the end pursued: the other sciences consider beings in order to know their quiddities in themselves, and so are many. Theology considers the same beings only insofar as they somehow bear the character of divine being and are thereby referred to God.",
+    "claims": [
+      "Theology considers beings not to know their quiddities in themselves but insofar as they are referred to God."
+    ],
+    "concepts": [
+      "mode of consideration",
+      "quiddity",
+      "attribution to God",
+      "philosophy and theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e335"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e387": {
+    "summary": "Second difference, in the causes used: philosophy explains things by their proximate and proper causes, and reaches the first cause only by way of the motion of the heavens, whereas theology resolves all causes into the first cause simply, the will of God. Henry uses Augustine's example of the sick wise man and the case of Hezekiah: the physician judged rightly from the proximate cause that he would die, the prophet from the divine counsel that he would live. The necessity that comes from the higher cause is unconditional, while every necessity from a lower cause is conditional.",
+    "claims": [
+      "The proper method of theology is to resolve all causes into the absolutely first cause.",
+      "Necessity from the counsel of the higher cause is necessity simply; necessity from a lower cause is conditional and qualified.",
+      "The philosopher who does not see the higher cause ought not to deny it, since natural necessity is subject to a higher ordering."
+    ],
+    "concepts": [
+      "first cause",
+      "proximate causes",
+      "will of God",
+      "conditional necessity",
+      "philosophy and theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e335"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e443": {
+    "summary": "Third difference, in the aspect considered: the philosopher moves from creatures to God, knows God only through creatures and by common attributes, and grasps things by the light of natural reason alone. The theologian moves from the creator to the creature, considers also what is proper to the divine persons, and holds things first as believed by the light of faith and then as understood by a further light poured in above natural reason. Partial difference of mode belongs to subalternation, which is put off to a later question.",
+    "claims": [
+      "The philosopher proceeds from creatures to God, the theologian from God to creatures.",
+      "The theologian considers God according to what is proper to the persons, which cannot be known from creatures.",
+      "The theologian considers things first as believed by the light of faith, then as understood by a further infused light above natural reason."
+    ],
+    "concepts": [
+      "philosophy and theology",
+      "light of faith",
+      "infused light",
+      "divine persons",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e335"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e489": {
+    "summary": "Reply to the first objection: theology does treat the same things as the other sciences, but in a different way, and that is enough for a difference of science.",
+    "claims": [
+      "A different way of considering the same things is enough to make sciences different."
+    ],
+    "concepts": [
+      "distinction of sciences",
+      "mode of consideration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e110",
+        "vn58an-d1e609-d1e443"
+      ]
+    }
+  },
+  "vn58an-d1e609-d1e498": {
+    "summary": "Reply to the second objection: that theology takes over what belongs to other sciences does not prove that they are the same, only that they are connected, as metaphysics is with the other philosophical sciences or a subalternating science with a subalternated one. Henry accepts such a connection and refers to his treatment of theology's preeminence.",
+    "claims": [
+      "Theology is distinct from the other sciences but not without some connection with them."
+    ],
+    "concepts": [
+      "distinction of sciences",
+      "connection of sciences",
+      "metaphysics",
+      "subalternation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e609-d1e126"
+      ]
+    }
+  }
+}
