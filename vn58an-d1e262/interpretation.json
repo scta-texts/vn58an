@@ -1,0 +1,188 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e262.xml"
+  },
+  "vn58an-d1e262": {
+    "summary": "Are all human beings equally fit to know with certitude? No. Without settling whether souls themselves are unequal, Henry prefers to trace natural differences to the body and the sensitive powers that furnish the intellect with images, and accidental ones to virtue, study and upbringing. Rationality is equal in all as to species and varies only through individual, hypostatic dispositions.",
+    "claims": [
+      "People are unequally fit for certain knowledge.",
+      "This inequality seems to lie in bodily and acquired dispositions rather than in the substance of the soul.",
+      "Rationality is equal as to the species and unequal as to its exercise in individuals."
+    ],
+    "concepts": [
+      "aptitude for knowledge",
+      "bodily disposition",
+      "rationality",
+      "individuation",
+      "impediments to truth"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e262-d1e110",
+        "vn58an-d1e262-d1e126",
+        "vn58an-d1e262-d1e143",
+        "vn58an-d1e262-d1e152",
+        "vn58an-d1e262-d1e287",
+        "vn58an-d1e262-d1e309",
+        "vn58an-d1e262-d1e411",
+        "vn58an-d1e262-d1e437"
+      ]
+    }
+  },
+  "vn58an-d1e262-d1e110": {
+    "summary": "First objection, that all are equally fit for certain knowledge: an effect varies in degree only if its cause does. The cause of human knowing is being rational, a specific and substantial difference that admits no more and less.",
+    "claims": [],
+    "concepts": [
+      "rationality",
+      "specific difference",
+      "aptitude for knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e262-d1e126": {
+    "summary": "Second objection: more and less arise from the presence of a contrary, but knowledge has no contrary, so neither does its certitude. One person therefore cannot know more certainly than another.",
+    "claims": [],
+    "concepts": [
+      "contrariety",
+      "degrees of certitude",
+      "more and less"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e262-d1e143": {
+    "summary": "Argument to the contrary: experience shows that not all are equally ready to learn, since with equal labour people progress unequally. They are therefore not equally disposed to knowledge, nor to its certitude.",
+    "claims": [
+      "People are not equally prone to learning, as experience shows."
+    ],
+    "concepts": [
+      "aptitude for knowledge",
+      "learning",
+      "experience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e262-d1e152": {
+    "summary": "Henry's determination: people are not equally fit for certain knowledge, for a natural and an accidental cause. Some place the natural cause in the soul itself, holding that one person is allotted a better soul than another, either absolutely (he compares heretics who explained Christ's excellence so) or because a better disposed body receives a better soul. Leaving this doubtful matter undetermined, Henry thinks the difference comes rather from the body and the lower powers: well-disposed organs of imagination and sense give purer, steadier and better ordered images, from which purer species are abstracted. The accidental cause lies in moral virtue, especially chastity, and in study and early upbringing. The impediments to truth listed by Aristotle fit this scheme: bad habits from childhood and laziness are accidental, the dominance of imagination is natural.",
+    "claims": [
+      "Not all human beings are equally fit to know with certitude.",
+      "The natural inequality seems to come not from the soul itself but from the disposition of the body and the lower powers that serve the intellect.",
+      "Moral virtue, study and good early habits make people more apt for certain knowledge, and vice, laziness and bad upbringing less so."
+    ],
+    "concepts": [
+      "aptitude for knowledge",
+      "bodily disposition",
+      "phantasm",
+      "moral virtue and knowledge",
+      "impediments to truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e262-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e262-d1e287": {
+    "summary": "Reply to the first objection, first part: 'rational' names a power related both to an act and to a subject. In relation to the act it admits more and less, since one person is more able than another to understand and to receive the impression of truth, and so may be called more rational.",
+    "claims": [
+      "In relation to its act, rationality admits of degrees among human beings."
+    ],
+    "concepts": [
+      "rationality",
+      "power and act",
+      "more and less"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e262-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e262-d1e309": {
+    "summary": "Reply to the first objection, second part: in relation to its subject, rationality belongs to a human being either by reason of the species, and then it is equal in all, since each soul is the whole species, or by reason of the individual, and then it admits more and less from the body and matter. The soul itself does not age or change: as Aristotle says, an old man with a young man's eye would see like the young. As the same person is apter at one age or season than another, so different persons differ in bodily disposition while their souls are equal in substance. Diversity of individuals comes through hypostatic dispositions, for which Henry quotes Damascene on nature and hypostasis; the quotation runs on into the next paragraph.",
+    "claims": [
+      "With respect to the species, rationality is equal in all human beings; with respect to the individual, it admits more and less because of the body.",
+      "Human souls do not differ in what is substantial to the species.",
+      "Differences in the soul's activity come from the body and from individual accidents, not from the substance of the soul."
+    ],
+    "concepts": [
+      "rationality",
+      "unity of species",
+      "individuation",
+      "bodily disposition",
+      "nature and hypostasis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e262-d1e110",
+        "vn58an-d1e262-d1e287"
+      ]
+    }
+  },
+  "vn58an-d1e262-d1e411": {
+    "summary": "Continues the citation begun in the previous paragraph: a natural property (rational, living) constitutes a nature and divides species from species, while a hypostatic property (white, black, accidents of the soul) divides one hypostasis from another. Henry concludes that acts such as willing and understanding come simply from the specific nature, but the inclination to perform them in this or that way comes from an accident that determines the individual. One person's greater aptitude for certain knowledge is therefore due to such an accident and not to the nature or species.",
+    "claims": [
+      "Acts such as willing and understanding are determined by the nature of the species, but the inclination to act in one way or another by an accident of the individual.",
+      "Greater aptitude for certain knowledge comes from an individual accident, not from the specific nature, which is equal in everyone."
+    ],
+    "concepts": [
+      "natural property",
+      "hypostatic property",
+      "individual accident",
+      "aptitude for knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e262-d1e309"
+      ]
+    }
+  },
+  "vn58an-d1e262-d1e437": {
+    "summary": "Reply to the second objection: more and less do not come only from a contrary. In different subjects or objects they can come from the agent, which impresses the purity of a form more or less strongly; so one truth moves an intellect more than another, and the same truth moves one intellect more than another's. Within one subject, and derivatively in different ones, they come from a contrary that impedes the agent. Knowledge can thus vary in certitude without having a contrary.",
+    "claims": [
+      "More and less can be caused by the strength of the agent, even where the form has no contrary.",
+      "The same truth can move one person's intellect more than another's, and so be known more certainly."
+    ],
+    "concepts": [
+      "more and less",
+      "contrariety",
+      "agent causality",
+      "degrees of certitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e262-d1e126"
+      ]
+    }
+  }
+}

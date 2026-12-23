@@ -1,0 +1,634 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
+    "generated_at": "2026-12-23T04:44:23Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "scope": "Ancestor entries for articles 1-20, on knowledge and theology, and for the whole work. No later article has interpreted items.",
+    "source_structure": "/scta-projectfiles/vn58an.xml",
+    "structure_commit": "fb833862807bf336ea197e65c462266e40d14772"
+  },
+  "vn58an-d1e64": {
+    "summary": "Before asking how theology is a science, Henry asks whether and how human beings can know at all. Against the sceptics he defends certain knowledge through sense and intellect. By nature we know what is true in things, but pure, infallible truth requires the light of the divine exemplar, which is a means of knowing and not an object seen. Knowledge is innate only in potency: it is acquired from the senses, naturally for principles and by discourse for conclusions, with teachers and angels assisting.",
+    "claims": [
+      "Human beings can know something with certainty.",
+      "No exemplar taken from things gives infallible knowledge; pure truth requires the divine exemplar.",
+      "The divine light is a means of knowing and isn't itself seen in this life.",
+      "Only potential knowledge is innate; all actual and habitual knowledge is acquired.",
+      "Learners' own reason is the proper cause of their knowledge, while God alone teaches in the highest sense."
+    ],
+    "concepts": [
+      "divine illumination",
+      "pure truth",
+      "divine exemplar",
+      "scepticism",
+      "acquired knowledge",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea1",
+        "vn58an-d1e72",
+        "vn58an-d1e83",
+        "vn58an-d1e94",
+        "vn58an-d1e106",
+        "vn58an-d1e117",
+        "vn58an-d1e128",
+        "vn58an-d1e139",
+        "vn58an-d1e150",
+        "vn58an-d1e161",
+        "vn58an-d1e173",
+        "vn58an-d1e184",
+        "vn58an-d1e195"
+      ]
+    }
+  },
+  "vn58an-d1e209": {
+    "summary": "On the certitude of knowledge. Against the Academics Henry holds that human beings know some things with certitude. He separates certitude as freedom from error, which can be reached naturally, from certitude as open vision of the truth, which needs the uncreated exemplar. Certitude varies with the object's degree of being, its nearness to first principles, and the bodily and acquired dispositions of the knower.",
+    "claims": [
+      "Whatever is known is known with some certitude.",
+      "Clear truth is seen only by looking to the uncreated exemplar.",
+      "Faith is more secure from error than demonstration, though less clear.",
+      "Things are knowable in proportion to their being."
+    ],
+    "concepts": [
+      "certitude of knowledge",
+      "freedom from error",
+      "uncreated exemplar",
+      "degrees of certitude",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea2",
+        "vn58an-d1e217",
+        "vn58an-d1e228",
+        "vn58an-d1e239",
+        "vn58an-d1e251",
+        "vn58an-d1e262",
+        "vn58an-d1e273"
+      ]
+    }
+  },
+  "vn58an-d1e285": {
+    "summary": "On what can be known. The intellect can know all beings if it is given a proportioned light, but not absolute non-being. Philosophy and the natural light, tied to the senses, don't reach the quiddities of separate things. An infused light, which nature can receive but not acquire, makes them knowable.",
+    "claims": [
+      "Being is the first thing known.",
+      "Philosophy knows spiritual substances only in general.",
+      "Human nature is ordered to a light beyond its own powers."
+    ],
+    "concepts": [
+      "scope of human knowledge",
+      "limits of natural reason",
+      "supernatural light",
+      "first known",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea3",
+        "vn58an-d1e293",
+        "vn58an-d1e304",
+        "vn58an-d1e315",
+        "vn58an-d1e327",
+        "vn58an-d1e338"
+      ]
+    }
+  },
+  "vn58an-d1e350": {
+    "summary": "On the desire to know. Everyone naturally desires to know, through the will and before any knowledge. The desire extends to what exceeds natural reason, and rests only in the first truth, for whose sake all else is desired.",
+    "claims": [
+      "Natural and deliberate desire to know belong to one power, the will.",
+      "Human beings naturally desire to see the divine essence, but attain it only by gift.",
+      "Every desired truth is desired as a likeness of the first truth."
+    ],
+    "concepts": [
+      "natural desire to know",
+      "will and intellect",
+      "first truth",
+      "natural desire to see God",
+      "receptive potency"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea4",
+        "vn58an-d1e358",
+        "vn58an-d1e369",
+        "vn58an-d1e380",
+        "vn58an-d1e392",
+        "vn58an-d1e403",
+        "vn58an-d1e414",
+        "vn58an-d1e425",
+        "vn58an-d1e436",
+        "vn58an-d1e447"
+      ]
+    }
+  },
+  "vn58an-d1e459": {
+    "summary": "On study. It is necessary as the way to the highest truth, but it should be ordered, fitted in method to its matter, and directed to love. Philosophy is studied with moderation for the sake of Scripture, whose study has no limit in this life.",
+    "claims": [
+      "Matters of faith should be studied, both to derive further beliefs and to understand them.",
+      "No knowledge is an ultimate end of study in this life.",
+      "Method must fit the matter, the science and the inquirer.",
+      "Only the study of Scripture has no limit."
+    ],
+    "concepts": [
+      "study",
+      "Sacred Scripture",
+      "study of philosophy",
+      "method of inquiry",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea5",
+        "vn58an-d1e467",
+        "vn58an-d1e478",
+        "vn58an-d1e489",
+        "vn58an-d1e501",
+        "vn58an-d1e512",
+        "vn58an-d1e523",
+        "vn58an-d1e534"
+      ]
+    }
+  },
+  "vn58an-d1e547": {
+    "summary": "On theology as a science. It is a science in a broad sense, because faith is certain cognition, and strictly insofar as what is believed is understood by a special supernatural light. It is wisdom above all human sciences, the most unified of them, and the most perfect in this life.",
+    "claims": [
+      "The first objects of belief are the principles of theology.",
+      "A science is wisdom by the certitude of its object, not by its evidence to us.",
+      "Theology considers everything under one aspect, as related to God.",
+      "Scripture admits no addition or diminution."
+    ],
+    "concepts": [
+      "theology as a science",
+      "theology as wisdom",
+      "evidence",
+      "unity of science",
+      "perfection of theology"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea6",
+        "vn58an-d1e555",
+        "vn58an-d1e566",
+        "vn58an-d1e577",
+        "vn58an-d1e589"
+      ]
+    }
+  },
+  "vn58an-d1e601": {
+    "summary": "Henry compares theology with the other sciences. It is distinct from them, the most certain, more universal than metaphysics, and first in time, origin and dignity, though last in the order of teaching. It subalternates all of them and is subalternated to none, not even to the knowledge of God and the blessed. The others are ordered to it and may be used by it in unequal measure, and their truth never conflicts with its own.",
+    "claims": [
+      "Theology subalternates all other sciences and is subalternated to none.",
+      "Theology is simply the most certain science, though faith lacks evidence.",
+      "Theology judges the other sciences by the articles of faith, but only where they bear on them.",
+      "Purely speculative philosophy may be learned only for theology or as preparation for another science.",
+      "Theological and philosophical truth agree in everything."
+    ],
+    "concepts": [
+      "theology and the other sciences",
+      "subalternation",
+      "certainty of theology",
+      "dignity of theology",
+      "use of philosophy in theology",
+      "agreement of faith and reason"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea7",
+        "vn58an-d1e609",
+        "vn58an-d1e620",
+        "vn58an-d1e631",
+        "vn58an-d1e643",
+        "vn58an-d1e654",
+        "vn58an-d1e665",
+        "vn58an-d1e676",
+        "vn58an-d1e687",
+        "vn58an-d1e698",
+        "vn58an-d1e710",
+        "vn58an-d1e721",
+        "vn58an-d1e732",
+        "vn58an-d1e743"
+      ]
+    }
+  },
+  "vn58an-d1e755": {
+    "summary": "On the final cause of theology. It is useful and supremely necessary, because human beings are ordered to a vision of God above their nature and must begin from belief. It is simply speculative. It was written down only when sin had obscured the inner law and faith, in stages, and is complete in two testaments, though its exposition grows until the end of the world.",
+    "claims": [
+      "Theology is supremely necessary for reaching the supernatural end.",
+      "Theology is speculative, not practical, mixed or affective.",
+      "Writing became necessary only through the abundance of sin.",
+      "No third testament is to be expected."
+    ],
+    "concepts": [
+      "final cause",
+      "necessity of theology",
+      "theology as speculative",
+      "writing of Scripture",
+      "completeness of Scripture",
+      "vision of God"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea8",
+        "vn58an-d1e763",
+        "vn58an-d1e774",
+        "vn58an-d1e785",
+        "vn58an-d1e797",
+        "vn58an-d1e808",
+        "vn58an-d1e819"
+      ]
+    }
+  },
+  "vn58an-d1e831": {
+    "summary": "On the author of Scripture, the efficient cause of theology. One God is the author of both Testaments and the principal author of Scripture, whose human writers are true but secondary authors. To believe this is reasonable though not demonstrated, and Scripture is believed principally on God's authority.",
+    "claims": [
+      "One God is the author of the Old and the New Testament.",
+      "God alone is Scripture's principal author, and the human writers are secondary and ministerial authors.",
+      "Miracles, Christ's teaching, believers' lives and the world's conversion make it reasonable to believe that God is its author.",
+      "Human witnesses give certainty only by the divine power shown in them."
+    ],
+    "concepts": [
+      "author of Scripture",
+      "inspiration",
+      "divine authority",
+      "motives of credibility",
+      "Old and New Testament"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea9",
+        "vn58an-d1e839",
+        "vn58an-d1e850",
+        "vn58an-d1e861"
+      ]
+    }
+  },
+  "vn58an-d1e873": {
+    "summary": "On the authority of Scripture, compared with that of the Church and of natural reason. The true Church and Scripture cannot disagree: the Church has priority in bringing someone to faith, Scripture in confirming it. Scripture and right reason cannot be contrary: evident reason shows when the letter is misunderstood, but Scripture prevails over merely probable reasoning.",
+    "claims": [
+      "One coming to faith should believe the Church more, while the established believer trusts Scripture more.",
+      "Scripture is always preferred to probable reasoning.",
+      "If the letter of Scripture seems contrary to evident reason, it has been misunderstood.",
+      "Scripture and right reason cannot be contrary, since truth is not contrary to truth."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "natural reason",
+      "evidence",
+      "faith and reason"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa10",
+        "vn58an-d1e881",
+        "vn58an-d1e892",
+        "vn58an-d1e903"
+      ]
+    }
+  },
+  "vn58an-d1e915": {
+    "summary": "On the teacher of theology. God alone teaches it in the proper sense, since he gives understanding; human beings teach outwardly as ministers. The office is not open to women, nor as a rule to the young or to notorious sinners, but members of religious orders may hold it. The first teachers were rightly uneducated, so that divine power would show; later ones need secular learning to make the faith understood.",
+    "claims": [
+      "Without qualification only God teaches theology.",
+      "The office of teaching requires learning, mature age and holiness of life.",
+      "The first teachers of the faith were rightly simple and uneducated.",
+      "Later teachers must know the secular sciences insofar as they serve the faith."
+    ],
+    "concepts": [
+      "teacher of theology",
+      "divine teaching",
+      "teaching by office",
+      "holiness of life",
+      "secular sciences"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa11",
+        "vn58an-d1e923",
+        "vn58an-d1e934",
+        "vn58an-d1e945",
+        "vn58an-d1e957",
+        "vn58an-d1e968",
+        "vn58an-d1e979",
+        "vn58an-d1e990"
+      ]
+    }
+  },
+  "vn58an-d1e1008": {
+    "summary": "On the hearer of theology. Everyone needs the preaching that teaches what is necessary for salvation; lectures on Scripture's deeper meaning are for the mature, able and trained, and are closed to women. Scripture is first offered to all and withheld only from the obstinate, and no secret doctrine is kept from simple believers.",
+    "claims": [
+      "Every Christian must hear what is necessary for salvation, and preaching is enough for this.",
+      "Mastery of theology requires secular learning, but salvation does not.",
+      "One who accepts nothing beyond natural reason cannot be a hearer of theology.",
+      "Only those who obstinately resist Scripture after hearing it are to be excluded."
+    ],
+    "concepts": [
+      "hearer of theology",
+      "preaching",
+      "public lectures",
+      "knowledge necessary for salvation",
+      "admission of hearers"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa12",
+        "vn58an-d1e1016",
+        "vn58an-d1e1027",
+        "vn58an-d1e1038",
+        "vn58an-d1e1050",
+        "vn58an-d1e1061",
+        "vn58an-d1e1072",
+        "vn58an-d1e1083",
+        "vn58an-d1e1094"
+      ]
+    }
+  },
+  "vn58an-d1e1106": {
+    "summary": "On how theology is learned. It is learned from the articles of faith as first principles, held by infused faith and special illumination. Study with a light higher than faith gives a habit of understanding, midway between faith and vision, which exists together with faith until glory. Sanctifying grace is needed only for theology as savoured wisdom.",
+    "claims": [
+      "Theology cannot be learned without infused faith and special divine illumination.",
+      "The student of theology gains a habit of understanding above faith.",
+      "Faith and understanding of the same thing can exist together in this life, but vision removes faith.",
+      "The articles and the letter of Scripture need a teacher."
+    ],
+    "concepts": [
+      "learning theology",
+      "light of faith",
+      "higher illumination",
+      "faith and understanding",
+      "belief and understanding"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa13",
+        "vn58an-d1e1114",
+        "vn58an-d1e1125",
+        "vn58an-d1e1136",
+        "vn58an-d1e1148",
+        "vn58an-d1e1159",
+        "vn58an-d1e1170",
+        "vn58an-d1e1181",
+        "vn58an-d1e1192",
+        "vn58an-d1e1203"
+      ]
+    }
+  },
+  "vn58an-d1e1215": {
+    "summary": "On how theology is handed down. Its mode is supremely uniform, since one simple discourse carries many truths fitted to different capacities. It is authoritative and narrative, not argumentative: it asks for belief, and rational understanding comes later by exposition or illumination.",
+    "claims": [
+      "Theology's way of handing down its teaching is of the highest simplicity and uniformity.",
+      "The first handing down of theology is authoritative and narrative.",
+      "It gives certainty of adherence, not of evidence."
+    ],
+    "concepts": [
+      "mode of handing down theology",
+      "authority and reason",
+      "narrative mode",
+      "certainty of adherence"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa14",
+        "vn58an-d1e1223",
+        "vn58an-d1e1234"
+      ]
+    }
+  },
+  "vn58an-d1e1246": {
+    "summary": "On whether Scripture is to be expounded. It must be, because it is wrapped in mysteries, looks absurd in places and is perverted by heretics. The Old Testament must be expounded too, as prophecy confirming the New. The letter is explained wherever it is unclear, and the mystical sense is sought in whatever principally expresses the author's intent.",
+    "claims": [
+      "Exposition may bring out what is latent in Scripture but add nothing foreign.",
+      "The Old Testament is observed spiritually, not literally.",
+      "Not every detail of Scripture carries a mystical sense."
+    ],
+    "concepts": [
+      "exposition of Scripture",
+      "obscurity of Scripture",
+      "Old Testament",
+      "prophecy",
+      "mystical sense"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa15",
+        "vn58an-d1e1254",
+        "vn58an-d1e1265",
+        "vn58an-d1e1276"
+      ]
+    }
+  },
+  "vn58an-d1e1288": {
+    "summary": "On the exposition itself. Scripture has exactly four senses: the historical, given by words, and three mystical ones, given by the things narrated and answering to faith, charity and hope. Every sense is true, but an exposition must also fit the context and edify. Authority comes first for establishing faith and reason for understanding it, and exposition should be clear and suited to the hearer.",
+    "claims": [
+      "Scripture has exactly four senses, and the mystical ones are founded on the historical.",
+      "Truth underlies every sense of Scripture.",
+      "Canonical authority outranks reason for belief, and true reason outranks authority for understanding.",
+      "Reason that follows faith increases its merit."
+    ],
+    "concepts": [
+      "four senses of Scripture",
+      "signification of things",
+      "truth of Scripture",
+      "authority and reason",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa16",
+        "vn58an-d1e1296",
+        "vn58an-d1e1307",
+        "vn58an-d1e1318",
+        "vn58an-d1e1330",
+        "vn58an-d1e1341",
+        "vn58an-d1e1352",
+        "vn58an-d1e1363",
+        "vn58an-d1e1374",
+        "vn58an-d1e1385"
+      ]
+    }
+  },
+  "vn58an-d1e1397": {
+    "summary": "On the hearers. Scripture is expounded to the faithful and to those ready to listen, but withheld from the obstinate. Every kind of exposition is for everyone, but its mode must suit their capacity, and the simple should rest on authority.",
+    "claims": [
+      "Exposition is withdrawn once obstinacy is established.",
+      "Subtle rational exposition harms those who can't grasp it."
+    ],
+    "concepts": [
+      "capacity of the learner",
+      "unworthy hearers",
+      "obstinacy",
+      "faith of the simple"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa17",
+        "vn58an-d1e1405",
+        "vn58an-d1e1416"
+      ]
+    }
+  },
+  "vn58an-d1e1429": {
+    "summary": "On the expositor. Human beings expound theology as ministers of God, its principal author and expositor. Apart from sudden infusion this takes a spiritual and trained person, and always a special divine illumination added to the light of faith.",
+    "claims": [
+      "Human beings expound theology only as ministers of God.",
+      "Learning is necessary for expounding Scripture but not sufficient.",
+      "No one can expound Scripture without a special illumination beyond that of faith."
+    ],
+    "concepts": [
+      "expositor of theology",
+      "special illumination",
+      "light of faith",
+      "infused wisdom",
+      "tradition of the Church"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa18",
+        "vn58an-d1e1437",
+        "vn58an-d1e1448",
+        "vn58an-d1e1459"
+      ]
+    }
+  },
+  "vn58an-d1e1471": {
+    "summary": "On the subject and matter of theology. God, taken simply and absolutely, is its subject; everything else is its matter, insofar as it is believable by relation to God. Theology goes from God to creatures and is universal by its higher light, whereas metaphysics starts from creatures and has being, not God, as its subject.",
+    "claims": [
+      "God is the subject and end of theology.",
+      "Neither God as redeemer nor believable being is the subject of theology.",
+      "Theology is universal by the light of faith.",
+      "Truths within reason's reach are fittingly proposed for belief."
+    ],
+    "concepts": [
+      "subject of theology",
+      "matter of theology",
+      "attribution",
+      "the believable",
+      "universal science"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa19",
+        "vn58an-d1e1479",
+        "vn58an-d1e1490"
+      ]
+    }
+  },
+  "vn58an-d1e1502": {
+    "summary": "On speech about God. Theology must use human speech, which leads to the supernatural by transfer. Its most proper language is things and deeds, its style mixes the clear and the obscure, and eloquence must serve meaning.",
+    "claims": [
+      "Human words reach the supernatural by transfer, not by proper signification.",
+      "Things express the divine more truly than words.",
+      "What is necessary for salvation is stated clearly in Scripture."
+    ],
+    "concepts": [
+      "human speech",
+      "transfer of names",
+      "signification of things",
+      "obscurity of Scripture",
+      "eloquence"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwa20",
+        "vn58an-d1e1510",
+        "vn58an-d1e1521",
+        "vn58an-d1e1532",
+        "vn58an-d1e1544"
+      ]
+    }
+  },
+  "vn58an": {
+    "summary": "Partial summary of Henry of Ghent's *Summa quaestionum ordinariarum*, resting on articles 1–20 only, the introduction on knowledge and theology; the articles on God that follow are not covered. Henry first asks whether human beings can know at all. By nature we know what is true in things, but pure truth requires the light of the divine exemplar. Everyone naturally desires to know, and the desire rests only in the first truth. Theology is then examined through its causes: God is its principal author, its true teacher and its subject; its end is the vision of God; it is simply speculative. It is a science broadly because faith is certain, and strictly insofar as a supernatural light above that of faith gives understanding of what is believed. It is subalternated to no other knowledge, not even to that of God and the blessed. Its truth never conflicts with that of philosophy, and Scripture and right reason cannot be contrary.",
+    "claims": [
+      "Pure, infallible truth is known only by the light of the divine exemplar.",
+      "Theology is subalternated to no science, not even to the knowledge of the blessed.",
+      "Between faith and vision there is a middle knowledge, by which some in this life understand what they believe.",
+      "God, taken absolutely, is the subject of theology.",
+      "Scripture and right reason cannot be contrary."
+    ],
+    "concepts": [
+      "divine illumination",
+      "theology as a science",
+      "light of faith",
+      "higher illumination",
+      "subalternation",
+      "subject of theology",
+      "authority of Scripture",
+      "faith and reason"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e64",
+        "vn58an-d1e209",
+        "vn58an-d1e285",
+        "vn58an-d1e350",
+        "vn58an-d1e459",
+        "vn58an-d1e547",
+        "vn58an-d1e601",
+        "vn58an-d1e755",
+        "vn58an-d1e831",
+        "vn58an-d1e873",
+        "vn58an-d1e915",
+        "vn58an-d1e1008",
+        "vn58an-d1e1106",
+        "vn58an-d1e1215",
+        "vn58an-d1e1246",
+        "vn58an-d1e1288",
+        "vn58an-d1e1397",
+        "vn58an-d1e1429",
+        "vn58an-d1e1471",
+        "vn58an-d1e1502"
+      ],
+      "partial": true,
+      "coverage": "20 of 75 direct children have interpretations"
+    }
+  }
+}

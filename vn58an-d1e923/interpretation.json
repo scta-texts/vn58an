@@ -1,0 +1,183 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:06Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e923.xml"
+  },
+  "vn58an-d1e923": {
+    "summary": "Asks whether God alone teaches theology. In the proper sense he does, since he alone gives the light, natural or infused, by which it is understood. Human beings, and angels, teach in a secondary way by proposing what is to be believed, which is needed because even the habit of faith does not supply the particular articles.",
+    "claims": [
+      "Without qualification only God teaches theology, because he alone gives understanding of it.",
+      "Human beings teach theology outwardly and as ministers.",
+      "The particular articles of faith must be proposed to the believer, inwardly by God or outwardly by a teacher."
+    ],
+    "concepts": [
+      "divine teaching",
+      "human teacher",
+      "light of faith",
+      "divine illumination",
+      "teacher of theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e923-d1e110",
+        "vn58an-d1e923-d1e129",
+        "vn58an-d1e923-d1e139",
+        "vn58an-d1e923-d1e152",
+        "vn58an-d1e923-d1e185",
+        "vn58an-d1e923-d1e292",
+        "vn58an-d1e923-d1e335",
+        "vn58an-d1e923-d1e344"
+      ]
+    }
+  },
+  "vn58an-d1e923-d1e110": {
+    "summary": "First objection that God alone teaches Scripture: Augustine says no one rightly learns what belongs to living with God unless God makes him teachable, and Scripture contains just such things.",
+    "claims": [],
+    "concepts": [
+      "divine teaching",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e923-d1e129": {
+    "summary": "Second objection: whoever cannot do the lesser cannot do the greater. No one can learn this science by himself, but only by God's gift; still less can he teach it. (The text calls teaching the 'lesser', though the argument requires learning to be so.)",
+    "claims": [],
+    "concepts": [
+      "divine teaching",
+      "learning theology",
+      "human teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e923-d1e139": {
+    "summary": "Argument to the contrary: Paul says that God gave some as pastors and teachers to build up the Church, and calls himself teacher of the gentiles in faith and truth.",
+    "claims": [],
+    "concepts": [
+      "human teacher",
+      "teacher of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e923-d1e152": {
+    "summary": "Begins the determination. That God teaches this science is not in doubt; what needs explaining is how he and how man do. In every act of learning God teaches by supplying the natural means: the possible intellect, the light of the agent intellect and, above all, the image of the first truth presiding over the mind. For what is known supernaturally these do not suffice; a higher infused light is needed, the light of faith, and for anything beyond faith's reach a clearer illumination still.",
+    "claims": [
+      "God teaches in every act of learning by giving the mind its natural means of knowing and the presence of the first truth.",
+      "Matters of faith cannot be learned without a supernatural light infused above the natural light."
+    ],
+    "concepts": [
+      "divine teaching",
+      "divine illumination",
+      "light of faith",
+      "agent intellect",
+      "first truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e923-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e923-d1e185": {
+    "summary": "Applies this to theology. God alone teaches it by impressing the light of faith or another illumination. On the human side the case differs from natural sciences, which a person can acquire unaided from sense, first principles and general illumination: we know the simple terms of what is believed, but cannot form the particular propositions to be believed, even with the habit of faith, unless they are proposed inwardly by God or outwardly by man or angel. God prefers to use men, to honour them and bind them in charity. So a man truly teaches in a way, by proposing Scripture in order, but only God enlightens the understanding.",
+    "claims": [
+      "By natural powers a person can acquire natural sciences without a teacher, but not theology.",
+      "Even with the habit of faith a person cannot form the particular articles to be believed unless they are proposed to him.",
+      "A human teacher proposes the doctrine outwardly, but only God illuminates the intellect to understand it."
+    ],
+    "concepts": [
+      "divine teaching",
+      "human teacher",
+      "light of faith",
+      "articles of faith",
+      "divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e923-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e923-d1e292": {
+    "summary": "States the conclusion. Without qualification God alone teaches this science, since he alone gives understanding of it, which is what teaching properly is; in a certain respect man teaches it too, and an angel can, in another way than God. Augustine's examples of Cornelius and the eunuch show why God works through men: otherwise the human condition would be belittled and charity would have no way to join souls.",
+    "claims": [
+      "Without qualification only God teaches theology, because to teach it properly is to give understanding of it.",
+      "In a certain respect human beings and angels also teach theology."
+    ],
+    "concepts": [
+      "divine teaching",
+      "human teacher",
+      "angels",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e923-d1e152",
+        "vn58an-d1e923-d1e185"
+      ]
+    }
+  },
+  "vn58an-d1e923-d1e335": {
+    "summary": "Reply to the first objection: God alone makes a person teachable inwardly, by enlightening the mind and infusing the light of faith, but this does not exclude the outward ministry of a human teacher.",
+    "claims": [
+      "God's inward teaching does not exclude the outward ministry of a human teacher."
+    ],
+    "concepts": [
+      "divine teaching",
+      "human teacher",
+      "light of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e923-d1e110",
+        "vn58an-d1e923-d1e185"
+      ]
+    }
+  },
+  "vn58an-d1e923-d1e344": {
+    "summary": "Reply to the second objection: no one can learn or teach this science without the inner help of divine light, but a person can still teach outwardly as a minister, with God always the principal teacher within.",
+    "claims": [
+      "A human being teaches theology as a minister, while God is the principal teacher in every act of teaching."
+    ],
+    "concepts": [
+      "human teacher",
+      "divine teaching",
+      "divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e923-d1e129",
+        "vn58an-d1e923-d1e185"
+      ]
+    }
+  }
+}

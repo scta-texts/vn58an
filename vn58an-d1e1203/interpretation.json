@@ -1,0 +1,160 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1203.xml"
+  },
+  "vn58an-d1e1203": {
+    "summary": "Asks whether the writers of Scripture understood it perfectly. Against those who made prophets mere mouthpieces, Henry holds that the Spirit gave them understanding of what they wrote, as perfect as their time and place required. A complete grasp of every meaning the text can bear belongs only to the most enlightened, such as Moses.",
+    "claims": [
+      "The writers of Scripture understood what they wrote.",
+      "Their understanding was perfect relative to what was expedient, but not always absolutely."
+    ],
+    "concepts": [
+      "writers of Scripture",
+      "inspiration",
+      "perfect understanding",
+      "prophecy",
+      "multiple meanings of Scripture"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1203-d1e110",
+        "vn58an-d1e1203-d1e130",
+        "vn58an-d1e1203-d1e147",
+        "vn58an-d1e1203-d1e156",
+        "vn58an-d1e1203-d1e245",
+        "vn58an-d1e1203-d1e298",
+        "vn58an-d1e1203-d1e309"
+      ]
+    }
+  },
+  "vn58an-d1e1203-d1e110": {
+    "summary": "First objection, that the writers of Scripture did not understand it perfectly: Jonah seems not to have known that his words about Nineveh were a threat meant for correction and not a prophecy, since he sat waiting to see what would happen to the city.",
+    "claims": [],
+    "concepts": [
+      "writers of Scripture",
+      "prophecy",
+      "Jonah"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1203-d1e130": {
+    "summary": "Second objection: Jeremiah was troubled because God had promised peace to Jerusalem and the sword came. He did not understand that the promise was for a distant time, so others too may have been ignorant of what they wrote.",
+    "claims": [],
+    "concepts": [
+      "writers of Scripture",
+      "prophecy",
+      "Jeremiah"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1203-d1e147": {
+    "summary": "Argument to the contrary: Paul says for himself and the other writers that they received the Spirit from God to know what God gave them, and that they speak of this. They therefore knew what they wrote.",
+    "claims": [],
+    "concepts": [
+      "writers of Scripture",
+      "inspiration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1203-d1e156": {
+    "summary": "Begins the determination against heretics who held that prophets spoke as people possessed, without understanding. Paul excludes this: the Spirit taught the writers not only words but meanings. With Augustine Henry distinguishes bodily, imaginary and intellectual vision; without the third the others are fruitless or misleading, as Belshazzar and Nebuchadnezzar saw but Daniel understood. A true prophet has intellectual vision, though Scripture often sets down only what was seen, to leave readers the work of understanding it.",
+    "claims": [
+      "The prophets and writers of Scripture understood what they wrote, and did not speak as people possessed.",
+      "Complete revelation requires intellectual vision of the truth, not only bodily or imaginary vision."
+    ],
+    "concepts": [
+      "writers of Scripture",
+      "inspiration",
+      "kinds of vision",
+      "prophecy",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1203-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e1203-d1e245": {
+    "summary": "Answers whether this understanding was perfect. In the sense of all that it was expedient to know at that place and time, all the sacred writers understood perfectly what they wrote. In the absolute sense, grasping every true exposition that the text can hold with all its conditions, this need be true only of those most fully enlightened, such as Moses, who, Augustine says, saw in his words every truth that we have found or can find in them.",
+    "claims": [
+      "All the sacred writers understood what they wrote as perfectly as was expedient for their time and place.",
+      "Only the most fully enlightened, such as Moses, understood every true meaning that their words can hold."
+    ],
+    "concepts": [
+      "writers of Scripture",
+      "perfect understanding",
+      "multiple meanings of Scripture",
+      "Moses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1203-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e1203-d1e298": {
+    "summary": "Reply to the first objection: Jonah understood the mystical sense of the threat, but may have been ignorant of another, literal sense; he took it that Nineveh would literally be destroyed after forty days, so he waited outside to see the outcome. The clause giving the literal sense is damaged in the print.",
+    "claims": [
+      "Jonah understood the mystical sense of his words, though perhaps not all of their literal sense."
+    ],
+    "concepts": [
+      "Jonah",
+      "mystical sense",
+      "literal sense",
+      "writers of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1203-d1e110",
+        "vn58an-d1e1203-d1e245"
+      ]
+    }
+  },
+  "vn58an-d1e1203-d1e309": {
+    "summary": "Reply to the second objection: Jeremiah understood what good things God promised through him, but not when the promise would be kept, because, for some hidden reason, it was not expedient for him to know.",
+    "claims": [
+      "Jeremiah understood what was promised but not the time of its fulfilment, which it was not expedient for him to know."
+    ],
+    "concepts": [
+      "Jeremiah",
+      "prophecy",
+      "writers of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1203-d1e130",
+        "vn58an-d1e1203-d1e245"
+      ]
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1170.xml"
+  },
+  "vn58an-d1e1170": {
+    "summary": "Asks whether one who studies theology gains knowledge beyond faith. Henry holds that he does: between faith from hearing and the vision of glory there is a middle knowledge, in which supernatural light lets the intellect see by evidence of reason that things are as faith holds. It stays incomplete and mixed with obscurity, and concerns eternal divine things rather than past events, but it is what study of Scripture aims at.",
+    "claims": [
+      "The student of theology acquires a habit of understanding above the habit of faith.",
+      "This understanding is had in a supernatural light and rests on evidence of reason, not only on authority.",
+      "In this life it never becomes vision and never loses all obscurity."
+    ],
+    "concepts": [
+      "understanding of faith",
+      "middle knowledge between faith and vision",
+      "divine illumination",
+      "evidence of reason",
+      "theology as science"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1170-d1e110",
+        "vn58an-d1e1170-d1e121",
+        "vn58an-d1e1170-d1e131",
+        "vn58an-d1e1170-d1e147",
+        "vn58an-d1e1170-d1e154",
+        "vn58an-d1e1170-d1e198",
+        "vn58an-d1e1170-d1e321",
+        "vn58an-d1e1170-d1e389",
+        "vn58an-d1e1170-d1e453",
+        "vn58an-d1e1170-d1e473",
+        "vn58an-d1e1170-d1e484",
+        "vn58an-d1e1170-d1e521"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e110": {
+    "summary": "First objection, that one who learns theology gains no knowledge beyond faith: Paul says that in this body we walk by faith and not by sight, and a gloss that we are now enlightened by faith alone.",
+    "claims": [],
+    "concepts": [
+      "faith and vision",
+      "understanding of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1170-d1e121": {
+    "summary": "Second objection: knowledge through a mirror and in an enigma does not go beyond the habit of faith, and all our present knowledge is of this kind.",
+    "claims": [],
+    "concepts": [
+      "enigmatic knowledge",
+      "habit of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1170-d1e131": {
+    "summary": "Third objection: all our present knowledge is partial and will be destroyed when the complete comes. Only faith will be destroyed, because it is enigmatic; any other knowledge would be made complete, as charity will. So we now have no other knowledge than faith.",
+    "claims": [],
+    "concepts": [
+      "enigmatic knowledge",
+      "faith and vision",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1170-d1e147": {
+    "summary": "Argument to the contrary: if learning theology gave no knowledge beyond faith, it would be pointless to study in order to investigate what is believed.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "understanding of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1170-d1e154": {
+    "summary": "Begins the determination with a comparison: one can know of a lunar eclipse by hearing a master, by seeing it, or by reasoning from the motions of sun and moon. In the same way matters of faith are known by faith alone, from hearing; by vision, as the saints know them; or, in between, by evidence of reason, which shows the mind that the thing is as faith holds. By a supernatural light and special illumination one can, for example, come to know from the natures of the terms that the Holy Spirit proceeds from the Father and the Son.",
+    "claims": [
+      "Between faith and vision there is a middle way of knowing what is believed, by evidence of reason.",
+      "By supernatural light the intellect can come to know, from the natures of the terms, the truth of what it believes, such as the procession of the Holy Spirit from Father and Son."
+    ],
+    "concepts": [
+      "faith and vision",
+      "evidence of reason",
+      "middle knowledge between faith and vision",
+      "divine illumination",
+      "procession of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e198": {
+    "summary": "Explains understanding as 'reading within': as the intellect by natural light finds substances beneath accidents, meanings beneath words and causes beneath effects, so by supernatural light it finds truths beneath the figures and enigmatic terms of Scripture. The spiritual man thus assents by evidence of reason and not only from hearing. To gain this one must first believe and then study, with God's help, which is never lacking to those who do what is in their power. Henry insists that Augustine speaks of understanding in this life, against those who take Isaiah's 'unless you believe, you will not understand' only of the life to come.",
+    "claims": [
+      "By supernatural light the intellect can penetrate the truths hidden beneath what is believed, as by natural light it finds essences beneath accidents.",
+      "God's supernatural illumination is never lacking to one who does what is in his power.",
+      "Isaiah's 'unless you believe, you will not understand' applies to understanding in this life as well as in the next."
+    ],
+    "concepts": [
+      "understanding of faith",
+      "divine illumination",
+      "belief and understanding",
+      "study",
+      "doing what is in one's power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e154"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e321": {
+    "summary": "States the conclusion: one who learns theology in the right way gains, above the habit of faith, a habit of understanding, so that what he first believed on another's authority he then assents to moved by the truth itself. The same thing is milk to one who only believes and solid food to one who understands. Unless such understanding were possible, study and exposition of Scripture would be useless once its content was firmly believed.",
+    "claims": [
+      "One who learns theology acquires a habit of understanding above the habit of faith.",
+      "The theologian comes to assent by the truth of what is believed, not only by another's authority."
+    ],
+    "concepts": [
+      "habit of understanding",
+      "habit of faith",
+      "belief and understanding",
+      "solid food"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e198"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e389": {
+    "summary": "Limits the claim with Augustine's three kinds of belief. Some things are always believed and never understood, such as past historical events; some are understood as soon as believed, such as the truths of the human disciplines; and some are first believed and then understood, the eternal divine things, by those clean of heart. The last are theology's principal concern. From knowledge of the Trinity one goes on to see that the rest of what was believed is certain, or at least that it was possible and fitting.",
+    "claims": [
+      "Past historical events are believed but never understood.",
+      "Eternal divine things are first believed and later understood by the pure of heart.",
+      "Understanding shows some beliefs to be certain and others to be possible and fitting."
+    ],
+    "concepts": [
+      "kinds of belief",
+      "understanding of faith",
+      "history",
+      "Trinity",
+      "purity of heart"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e321"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e453": {
+    "summary": "Reply to the first objection: 'only by faith' excludes the knowledge of vision in the next life, not understanding. Understanding in this life is never free of all the obscurity of faith.",
+    "claims": [
+      "Understanding of what is believed in this life is never entirely free from faith's obscurity."
+    ],
+    "concepts": [
+      "faith and vision",
+      "obscurity of faith",
+      "understanding of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e110",
+        "vn58an-d1e1170-d1e321"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e473": {
+    "summary": "Reply to the second objection: our present knowledge does not go beyond faith in the sense of being a pure understanding, unmixed with faith and removing it altogether. In a certain respect, however, we can understand what was before only believed, as the next question will show.",
+    "claims": [
+      "In this life one can in some respect understand what was before only believed, but not in a way that removes faith."
+    ],
+    "concepts": [
+      "understanding of faith",
+      "faith and vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e121",
+        "vn58an-d1e1170-d1e321"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e484": {
+    "summary": "Reply to the third objection: knowledge is called partial in two senses. Because of the obscurity of the mirror and enigma faith is partial, and it must give way to vision; because of its incompleteness all present understanding is partial, and it will not be destroyed but made complete, as charity will be. Now we know the terms of what is believed by natural light through images, and the truth of the articles incompletely by supernatural light; in the light of glory we shall see the terms themselves and so the truth of the propositions completely.",
+    "claims": [
+      "Faith will be done away with in glory because it is obscure, but understanding of what is believed will be made complete.",
+      "In the light of glory the truth of the propositions will be known completely from the terms."
+    ],
+    "concepts": [
+      "faith and vision",
+      "understanding of faith",
+      "light of glory",
+      "terms and propositions",
+      "enigmatic knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e131",
+        "vn58an-d1e1170-d1e321"
+      ]
+    }
+  },
+  "vn58an-d1e1170-d1e521": {
+    "summary": "Lists five kinds of intellectual knowledge by light, mode and object: supernatural in all three, as angels and saints have of God in glory; supernatural light in a natural mode about natural things, as believers have of what is naturally known; supernatural light in a natural mode about supernatural things, had by believers now, obscurely by faith alone or with some clarity by science and reason; natural in all three, as philosophers have of sensible things; and natural light in a natural mode about supernatural things, as philosophers have of spiritual substances.",
+    "claims": [
+      "Theological understanding in this life is by supernatural light, in a natural mode, of supernatural things.",
+      "Philosophers know spiritual substances by natural light and in a natural mode."
+    ],
+    "concepts": [
+      "supernatural light",
+      "modes of knowledge",
+      "natural light",
+      "theology as science",
+      "spiritual substances"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1170-d1e484"
+      ]
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e338.xml"
+  },
+  "vn58an-d1e338": {
+    "summary": "Can human beings know by grace what exceeds nature? Yes. God moves spiritual creatures not only by a general providence through the natural light but also by a special providence through an infused light. Nature cannot acquire this light but is able to receive it, and through it the intellect is proportioned to objects that are too bright for it, not foreign to it.",
+    "claims": [
+      "By an infused light human beings can know what exceeds natural reason.",
+      "Human nature is able to receive grace without being able to acquire it.",
+      "Beatitude requires a knowledge that is given by grace."
+    ],
+    "concepts": [
+      "infused light",
+      "grace",
+      "obediential potency",
+      "divine providence",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e338-d1e110",
+        "vn58an-d1e338-d1e130",
+        "vn58an-d1e338-d1e140",
+        "vn58an-d1e338-d1e156",
+        "vn58an-d1e338-d1e167",
+        "vn58an-d1e338-d1e239",
+        "vn58an-d1e338-d1e248",
+        "vn58an-d1e338-d1e270"
+      ]
+    }
+  },
+  "vn58an-d1e338-d1e110": {
+    "summary": "First argument that what exceeds nature cannot be known even by grace: agent and patient must be proportioned, and the known acts on the knower. There is no proportion between the human intellect and what exceeds its nature, for otherwise it would not exceed it.",
+    "claims": [],
+    "concepts": [
+      "proportion",
+      "supernatural knowledge",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e338-d1e130": {
+    "summary": "Second argument: the grace required would itself be supernatural and so could not be received by nature but only by another grace, and that by another, to infinity, which is impossible.",
+    "claims": [],
+    "concepts": [
+      "grace",
+      "infinite regress",
+      "receptivity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e338-d1e140": {
+    "summary": "Third argument: the intellect is to its natural spiritual light as the bodily eye is to bodily light. No higher light can raise the eye to see what it cannot see by its natural light, so neither can the intellect be raised.",
+    "claims": [],
+    "concepts": [
+      "bodily eye",
+      "natural light",
+      "supernatural light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e338-d1e156": {
+    "summary": "Argument to the contrary: natural knowledge does not go beyond the help of the senses. If nothing more could be known by grace, human beatitude, which lies in the ultimate knowledge, would lie in knowledge of sensible effects. Since that is the heresy of the philosophers, another knowledge by grace must be granted besides the one had by nature.",
+    "claims": [
+      "Human beatitude requires knowledge given by grace beyond what can be had by nature."
+    ],
+    "concepts": [
+      "beatitude",
+      "grace",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e338-d1e167": {
+    "summary": "Henry's determination: following Augustine, divine providence works in the world in two ways, by a general, natural course and by a special, voluntary action that does in things more than their seminal reasons contain, answering to their obediential potency. As God moves bodies in both ways, he fittingly moves spiritual creatures in both: by a natural light to know and do what is within nature, and by an infused supernatural light to know and will what is beyond it. Human beings are thus ordered to something higher than nature can attain, and made to need God's help lest, being self-sufficient, they should despise him, a point Henry supports at length from Chrysostom.",
+    "claims": [
+      "God moves the human intellect in two ways: by a natural light to what falls under natural knowledge, and by an infused light to what exceeds natural reason.",
+      "Human beings are ordered to a higher end than they can reach by nature, so that they always need God's help."
+    ],
+    "concepts": [
+      "divine providence",
+      "obediential potency",
+      "infused light",
+      "seminal reasons",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e338-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e338-d1e239": {
+    "summary": "Reply to the first objection: the intellect is not proportioned to the supernatural by the light of nature, but the light of grace makes it so, as the natural light proportions it to what it can know naturally.",
+    "claims": [
+      "The light of grace makes the intellect proportioned to supernatural objects."
+    ],
+    "concepts": [
+      "proportion",
+      "light of grace",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e338-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e338-d1e248": {
+    "summary": "Reply to the second objection: the light of grace cannot be acquired by nature nor is it naturally inborn, but nature can receive it, because it is ordered to receive this gift from the creator and through it know what it cannot reach alone. No infinite series of graces is needed. Damascene confirms the principle: a nature cannot perform an act for which it has not received the power by nature.",
+    "claims": [
+      "Human nature can receive the light of grace, though it cannot acquire it.",
+      "No nature can exercise an act whose power it has not received by nature."
+    ],
+    "concepts": [
+      "light of grace",
+      "receptive potency",
+      "natural ordination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e338-d1e130"
+      ]
+    }
+  },
+  "vn58an-d1e338-d1e270": {
+    "summary": "Reply to the third objection: the comparison fails. Beyond what is sensible in bodily light there is no further sensible, but beyond what is intelligible in natural light there is something intelligible in a supernatural light. It is distant from the intellect not as taste from sight, which is not visible at all, but as an excessively bright object from weak sight, which can be reached if the sight is strengthened by a clearer light, as with the bat's eye and the sun.",
+    "claims": [
+      "Supernatural objects are intelligible in themselves and exceed our intellect only as an overly bright object exceeds weak sight."
+    ],
+    "concepts": [
+      "supernatural light",
+      "intelligible object",
+      "bat's eye",
+      "strengthening of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e338-d1e140"
+      ]
+    }
+  }
+}

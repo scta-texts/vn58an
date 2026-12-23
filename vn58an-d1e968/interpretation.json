@@ -1,0 +1,196 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e968.xml"
+  },
+  "vn58an-d1e968": {
+    "summary": "Asks whether a sinner can teach theology. A sinner can have the science, since it is not lost by sin, but the office calls for holiness of life as well as learning, since the teacher aims at salvation. Henry then distinguishes: heretics are excluded; secret sinners of sound doctrine may teach; those who teach for gain and notorious sinners should not for their own part, but may be tolerated and heard while the Church permits.",
+    "claims": [
+      "Sin does not take away the science of theology or the ability to teach it.",
+      "The office of teaching theology requires both learning and holiness of life.",
+      "Heretics may not teach at all, but sinners of sound doctrine may be heard while the Church permits."
+    ],
+    "concepts": [
+      "sinful teachers",
+      "holiness of life",
+      "teaching by office",
+      "heresy",
+      "scandal"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e968-d1e110",
+        "vn58an-d1e968-d1e121",
+        "vn58an-d1e968-d1e138",
+        "vn58an-d1e968-d1e147",
+        "vn58an-d1e968-d1e158",
+        "vn58an-d1e968-d1e315",
+        "vn58an-d1e968-d1e413",
+        "vn58an-d1e968-d1e422",
+        "vn58an-d1e968-d1e430"
+      ]
+    }
+  },
+  "vn58an-d1e968-d1e110": {
+    "summary": "First argument that the teacher of this science need not be just: Christ told the apostles not to forbid the man who did not walk with him, although such a man was bad.",
+    "claims": [],
+    "concepts": [
+      "sinful teachers",
+      "teacher of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e968-d1e121": {
+    "summary": "Second argument: Paul rejoices that some proclaim Christ insincerely and out of rivalry, though they were certainly bad, because Christ is proclaimed in any case. He would not have said so if such people could not teach.",
+    "claims": [],
+    "concepts": [
+      "sinful teachers",
+      "preaching",
+      "intention"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e968-d1e138": {
+    "summary": "First argument to the contrary, from a gloss on the names of the apostles: only those are fit to teach who are enlightened by wisdom, obey God's commands and encourage others with vigour.",
+    "claims": [],
+    "concepts": [
+      "holiness of life",
+      "fitness to teach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e968-d1e147": {
+    "summary": "Second argument to the contrary: Chrysostom says that teaching without doing condemns the teacher, and no one may do what condemns him.",
+    "claims": [],
+    "concepts": [
+      "sinful teachers",
+      "teaching and practice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e968-d1e158": {
+    "summary": "Begins the determination by distinguishing two senses of 'teacher'. In the sense of one able to teach, a sinner can be a teacher, even a better one, since the habit of science is not lost by sin, just as a smith needs no moral virtue to make good knives. In the sense of one holding the office, only a person who can teach without danger to the hearers should be given it, as a skilled physician who angered every patient should not be licensed. As a saw needs both hard matter and teeth, the teacher needs learning and also holiness of life, without which he can inform but not hold others in goodness, and even scandalizes. A sinner should therefore not hold the office.",
+    "claims": [
+      "A sinner can have the science of theology and the ability to teach it, because its habit is not lost by sin.",
+      "The office of teaching theology should be given only to one who can teach without danger to the hearers.",
+      "A suitable teacher of theology needs both learning and holiness of life."
+    ],
+    "concepts": [
+      "sinful teachers",
+      "holiness of life",
+      "habit of science",
+      "teaching by office",
+      "fitness to teach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e968-d1e138",
+        "vn58an-d1e968-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e968-d1e315": {
+    "summary": "Refines the answer by kinds of sinner. A heretic may not teach at all, since he is excommunicated and corrupts his hearers. One who sins by the very act of teaching, for gain or vainglory, ought to hold back for his own part, though he is to be tolerated. Some say that any secret sinner sins in teaching what he does not do; Henry finds this unreasonable, since a sinner may do other good works and by them dispose himself fittingly to grace, and teaching benefits his neighbour more. A notorious sinner ought not to teach, because he gives scandal, but if his doctrine is sound he may be heard as long as the Church permits him.",
+    "claims": [
+      "A heretic may not teach theology at all.",
+      "A secret sinner of sound doctrine whose sin does not lie in the teaching itself may teach.",
+      "A notorious sinner should not teach, but may be heard while the Church permits him, if his doctrine is sound."
+    ],
+    "concepts": [
+      "sinful teachers",
+      "heresy",
+      "scandal",
+      "disposition to grace",
+      "Church's permission to teach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e968-d1e158"
+      ]
+    }
+  },
+  "vn58an-d1e968-d1e413": {
+    "summary": "Reply to the first two arguments: they concern the teacher who works for hire. He may teach by permission for others' benefit, but for his own part should not, since the office requires deeds more than words.",
+    "claims": [
+      "One who teaches for gain may be permitted to teach for others' benefit, though for his own part he should not."
+    ],
+    "concepts": [
+      "sinful teachers",
+      "Church's permission to teach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e968-d1e110",
+        "vn58an-d1e968-d1e121",
+        "vn58an-d1e968-d1e315"
+      ]
+    }
+  },
+  "vn58an-d1e968-d1e422": {
+    "summary": "Reply to the first argument to the contrary: it describes the complete teacher, who ought to teach by right. One who falls short of this can still teach by permission.",
+    "claims": [
+      "One who is not a complete teacher can still teach by permission."
+    ],
+    "concepts": [
+      "fitness to teach",
+      "Church's permission to teach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e968-d1e138",
+        "vn58an-d1e968-d1e315"
+      ]
+    }
+  },
+  "vn58an-d1e968-d1e430": {
+    "summary": "Reply to the second argument to the contrary: teaching without doing does condemn the teacher, above all when it gives scandal, so such a man should not teach for his own part; but if the Church permits him he can teach and be heard.",
+    "claims": [
+      "Teaching without doing condemns the teacher, above all when it gives scandal, but he may be heard while the Church permits him."
+    ],
+    "concepts": [
+      "sinful teachers",
+      "scandal",
+      "teaching and practice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e968-d1e147",
+        "vn58an-d1e968-d1e315"
+      ]
+    }
+  }
+}

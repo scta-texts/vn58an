@@ -1,0 +1,335 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e403.xml"
+  },
+  "vn58an-d1e403": {
+    "summary": "Do human beings desire to know what exceeds natural reason? Yes, by nature. The intellect is in potency to all intelligibles, and its imperfect knowledge of God from creatures only excites its desire, which cannot rest short of the vision of the first truth. Against Averroes such knowledge cannot be acquired naturally, and against other philosophers it is not therefore impossible or undesired: nature can receive it as a gift of grace, by the way of faith.",
+    "claims": [
+      "Human beings naturally desire to see the essence of the first truth.",
+      "They have a natural capacity to receive this knowledge, but no natural power to attain it.",
+      "The philosophers erred by presuming too much of nature or by denying what it has."
+    ],
+    "concepts": [
+      "natural desire to see God",
+      "receptive potency",
+      "separate substances",
+      "Averroes",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e403-d1e110",
+        "vn58an-d1e403-d1e123",
+        "vn58an-d1e403-d1e131",
+        "vn58an-d1e403-d1e144",
+        "vn58an-d1e403-d1e153",
+        "vn58an-d1e403-d1e164",
+        "vn58an-d1e403-d1e176",
+        "vn58an-d1e403-d1e211",
+        "vn58an-d1e403-d1e225",
+        "vn58an-d1e403-d1e257",
+        "vn58an-d1e403-d1e292",
+        "vn58an-d1e403-d1e308",
+        "vn58an-d1e403-d1e373",
+        "vn58an-d1e403-d1e400",
+        "vn58an-d1e403-d1e408",
+        "vn58an-d1e403-d1e415"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e110": {
+    "summary": "First objection that one does not desire to know what exceeds natural reason: natural appetite arises from the power of nature and cannot exceed it, and nature cannot attain what exceeds it.",
+    "claims": [],
+    "concepts": [
+      "natural appetite",
+      "power of nature",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e123": {
+    "summary": "Second objection: a desire for the unattainable is in vain, and natural reason cannot attain what exceeds it. As no natural desire is in vain, there is none for such knowledge.",
+    "claims": [],
+    "concepts": [
+      "natural desire not in vain",
+      "limits of natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e131": {
+    "summary": "Third objection, reversing an argument of Averroes: he concludes that we can grasp the truths we naturally desire to know, because otherwise the desire would be idle. But natural reason cannot grasp what exceeds it, so there is no natural desire to know it.",
+    "claims": [],
+    "concepts": [
+      "natural desire not in vain",
+      "Averroes",
+      "limits of natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e144": {
+    "summary": "Fourth objection: one would not desire such knowledge by natural powers without believing it possible, and this is known only by faith. Faith would then be had by purely natural powers, which is false.",
+    "claims": [],
+    "concepts": [
+      "faith",
+      "natural powers",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e153": {
+    "summary": "First argument to the contrary: what is naturally in potency to something naturally desires to be brought to act in it, as matter desires all forms. Human beings are naturally in potency to know everything, including supernatural things.",
+    "claims": [
+      "Human beings naturally desire the knowledge to which they are naturally in potency, including that of supernatural things."
+    ],
+    "concepts": [
+      "potency of the intellect",
+      "natural desire",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e164": {
+    "summary": "Second argument to the contrary: all naturally desire true beatitude, for nature desires only what is simply better, and by Boethius a longing for the highest true and good is planted in human minds. But the goods of beatitude are beyond the knowledge of natural reason.",
+    "claims": [
+      "The beatitude that all naturally desire is beyond the knowledge of natural reason."
+    ],
+    "concepts": [
+      "beatitude",
+      "natural desire",
+      "highest truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e176": {
+    "summary": "Reports the position of Averroes: human beings can by their natural powers come to understand the first principle and the separate substances, so they desire to know them and their appetite does not rest until they do. Henry accepts the conclusion but calls its basis erroneous: knowledge by phantasms can reach that separate substances are, and only in general what they are, since their effects are effects of their art and reveal the art, not the essence. The light of the agent intellect does not extend so far.",
+    "claims": [
+      "From sensible effects one can know that separate substances are, and in general what they are, but not their specific nature.",
+      "The conclusion that human beings desire to know separate substances is true, but Averroes bases it on an error."
+    ],
+    "concepts": [
+      "Averroes",
+      "separate substances",
+      "quiddity",
+      "phantasm",
+      "agent intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e211": {
+    "summary": "Reports the opposite position of philosophers who place the end of human knowledge in this life, in the speculative sciences and a modest knowledge of divine things. Since the quiddities of separate substances cannot be reached by nature, they would say that there is no desire to know them, lest the desire be in vain.",
+    "claims": [],
+    "concepts": [
+      "error of the philosophers",
+      "speculative sciences",
+      "separate substances",
+      "natural desire not in vain"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e403-d1e225": {
+    "summary": "First of three ways of refuting that position, from the intellect: it is in potency to all intelligibles, not only those abstracted from the senses but also those separate in themselves, which are hard for us but not impossible. If prime matter could receive some forms by nature and others only by supernatural action, it would naturally desire both; likewise the intellect naturally desires knowledge of natural things, which it can attain by its own action, and of supernatural ones, which it can attain only supernaturally.",
+    "claims": [
+      "The intellect naturally desires every knowledge to which it is in potency, including what it can receive only by supernatural action."
+    ],
+    "concepts": [
+      "potency of the intellect",
+      "natural desire",
+      "supernatural knowledge",
+      "prime matter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e211",
+        "vn58an-d1e403-d1e153"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e257": {
+    "summary": "Second way, from the incompleteness of the knowledge we have: whatever finds itself imperfect in some act desires perfection in it. We know from their effects that separate substances exist and what they are in general, and this imperfect knowledge necessarily stirs a desire to know what they are in particular. A known effect always excites desire to know its cause, as wonder led the first philosophers to philosophize.",
+    "claims": [
+      "Knowing God and separate substances from creatures does not quiet the desire to know but excites it further.",
+      "Knowledge of an effect always arouses the desire to know its unknown cause."
+    ],
+    "concepts": [
+      "imperfect knowledge",
+      "wonder",
+      "cause and effect",
+      "separate substances",
+      "natural desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e211"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e292": {
+    "summary": "Third way, from the desire to escape ignorance: philosophers began to philosophize to flee it. Human beings find from creatures that there are things beyond natural knowledge and that their nature is unknown to them, so their appetite cannot but tend to know them, the more so the more they learn about them from creatures.",
+    "claims": [
+      "The awareness of one's ignorance of the nature of higher things necessarily moves one to desire to know them."
+    ],
+    "concepts": [
+      "flight from ignorance",
+      "natural desire",
+      "limits of natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e211",
+        "vn58an-d1e403-d1e257"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e308": {
+    "summary": "Henry's conclusion: human beings desire to know what exceeds natural reason, and their appetite cannot rest until it reaches open knowledge of the essence of the first truth. Seeing all the angels would only inflame it more, since a mind capable of the highest good and truth cannot be filled by less. The philosophers saw this yet placed human perfection in lower things. Some erred by giving nature too much, holding that separate essences are knowable by natural powers, others by denying it what it has, a power to receive this knowledge as a gift. The middle way is that human beings can receive this knowledge but not attain it by their own action; the way to it is faith, by grace, and in the next life save by special privilege.",
+    "claims": [
+      "Human beings naturally desire to know what exceeds natural reason, and their desire cannot rest short of the vision of the divine essence.",
+      "Human nature can receive knowledge of separate essences as a gift but cannot reach it by its own action.",
+      "Faith is the way by which the mind is purified to come to this knowledge, by grace and ordinarily only in the life to come."
+    ],
+    "concepts": [
+      "natural desire to see God",
+      "vision of God",
+      "receptive potency",
+      "faith",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e176",
+        "vn58an-d1e403-d1e211",
+        "vn58an-d1e403-d1e225",
+        "vn58an-d1e403-d1e257",
+        "vn58an-d1e403-d1e292"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e373": {
+    "summary": "Reply to the first and second objections: this knowledge does not exceed the capacity of nature, which can possess it, though it attains it only by grace and infused light. A thing is naturally inclined not only to what it can reach by itself but also to what it is naturally ordered to attain by another's gift; it must still have in itself the natural power to receive it, as Damascene argues against those who deny that we have a power of willing of our own.",
+    "claims": [
+      "Natural appetite extends to what a thing is ordered to attain by another's gift, and not only to what it can attain by itself."
+    ],
+    "concepts": [
+      "natural ordination",
+      "receptive potency",
+      "infused light",
+      "natural appetite"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e110",
+        "vn58an-d1e403-d1e123",
+        "vn58an-d1e403-d1e308"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e400": {
+    "summary": "Reply to the third objection: Averroes proved truly that separate substances can be known by human beings as to what they are, but not, as he thought, by acquiring this knowledge through natural powers; it is a free gift.",
+    "claims": [
+      "Knowledge of what separate substances are is possible for human beings as a free gift, not as an acquisition of nature."
+    ],
+    "concepts": [
+      "Averroes",
+      "separate substances",
+      "gift of grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e131",
+        "vn58an-d1e403-d1e308"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e408": {
+    "summary": "Reply to an argument labelled the fourth, that natural reason judges it impossible for human beings to know these things: this is false, though the philosophers thought so because they did not hold that human beings are raised above what they can do by nature. No such objection stands in the printed list, where the fourth is the one answered next as the fifth.",
+    "claims": [
+      "Natural reason does not show it to be impossible for human beings to know what exceeds nature."
+    ],
+    "concepts": [
+      "natural reason",
+      "elevation above nature",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e308"
+      ]
+    }
+  },
+  "vn58an-d1e403-d1e415": {
+    "summary": "Reply to the argument about faith, here called the fifth but listed as the fourth: one could know by purely natural powers, without faith, that the intellect is in potency to such knowledge, that one is ignorant of it and that one cannot reach it alone, and so naturally desire it. Had the philosopher stayed with this and not presumed, awareness of weakness would have driven them to call on God's help, and they would have received a gift showing the way. Trusting in their own talent, they fell either into presuming to attain such knowledge by themselves or into despairing of it.",
+    "claims": [
+      "By natural reason alone one can know that the intellect is in potency to what exceeds nature and that it cannot attain it unaided.",
+      "The philosophers erred through pride, either presuming to attain this knowledge by their own powers or despairing of it."
+    ],
+    "concepts": [
+      "natural reason",
+      "divine help",
+      "presumption and despair",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e403-d1e144",
+        "vn58an-d1e403-d1e308"
+      ]
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e380.xml"
+  },
+  "vn58an-d1e380": {
+    "summary": "Is the desire to know natural? Yes. All agents, even without cognition, tend to their end, and the intellect, being by nature in potency to all intelligibles, tends to its perfection before knowing anything. This natural desire belongs to the will itself and not, as some hold, to the cognitive power; it comes before the desire that follows cognition.",
+    "claims": [
+      "Human beings naturally desire to know, before all acquired knowledge.",
+      "Natural and deliberate desire to know belong to the same power, the will.",
+      "Natural agents act for an end without cognition."
+    ],
+    "concepts": [
+      "natural desire to know",
+      "natural appetite",
+      "will and nature",
+      "action for an end"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e380-d1e110",
+        "vn58an-d1e380-d1e123",
+        "vn58an-d1e380-d1e131",
+        "vn58an-d1e380-d1e141",
+        "vn58an-d1e380-d1e146",
+        "vn58an-d1e380-d1e152",
+        "vn58an-d1e380-d1e196",
+        "vn58an-d1e380-d1e218",
+        "vn58an-d1e380-d1e230",
+        "vn58an-d1e380-d1e246",
+        "vn58an-d1e380-d1e251",
+        "vn58an-d1e380-d1e273"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e110": {
+    "summary": "First objection that the desire to know is not natural: appetite is naturally determined to the good as its proper object, so it is not naturally inclined to the true.",
+    "claims": [],
+    "concepts": [
+      "natural appetite",
+      "the true and the good"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e380-d1e123": {
+    "summary": "Second objection: nature is determined to one thing only, so if human beings naturally desired to know they would desire to know one thing alone, which is false.",
+    "claims": [],
+    "concepts": [
+      "natural appetite",
+      "determination of nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e380-d1e131": {
+    "summary": "Third objection: there is no appetite without knowledge, so a natural desire to know would require natural knowledge, which was rejected earlier.",
+    "claims": [],
+    "concepts": [
+      "natural appetite",
+      "innate knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e380-d1e141": {
+    "summary": "Fourth objection: will is distinguished from nature, so since human beings desire to know by will they do not do so by nature.",
+    "claims": [],
+    "concepts": [
+      "will and nature",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e380-d1e146": {
+    "summary": "Argument to the contrary: the opening of Aristotle's Metaphysics, that all human beings desire by nature to know.",
+    "claims": [],
+    "concepts": [
+      "natural desire to know",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e380-d1e152": {
+    "summary": "First part of the determination: natural agents as well as deliberate ones act for an end, against those who held that natural things happen by chance. To act for an end is to be moved by desire of it, so there must be a natural appetite without cognition besides the deliberate appetite that follows cognition. As human beings have no natural knowledge, they do not naturally desire to know by the second, 'animal' appetite; but natural appetite tends to its end by a hidden instinct of nature, as a grain of wheat tends to sprout and matter to form.",
+    "claims": [
+      "All agents, natural as well as deliberate, act for an end and so have an appetite for it.",
+      "There is a natural appetite without cognition, distinct from the appetite that follows cognition."
+    ],
+    "concepts": [
+      "natural appetite",
+      "action for an end",
+      "instinct of nature",
+      "final causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e146"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e196": {
+    "summary": "Second part of the determination: the human intellect is by nature in potency to all intelligibles and so imperfect, and what is imperfect tends naturally to its perfection. Before any knowledge, human beings therefore desire simply to know by a purely natural appetite; after some imperfect knowledge they desire by a cognitive appetite to know this or that more fully. The natural appetite comes first.",
+    "claims": [
+      "Before acquiring any knowledge, human beings naturally desire simply to know, by an appetite without cognition.",
+      "The natural desire to know precedes the cognitive desire to know this or that."
+    ],
+    "concepts": [
+      "natural desire to know",
+      "imperfection and perfection",
+      "potency of the intellect",
+      "cognitive appetite"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e218": {
+    "summary": "Reply to the first objection: appetite is indeed determined to the good, but it desires the true as the good of the intellect, just as the intellect grasps the good as something true. By presenting their objects to one another will and intellect move each other.",
+    "claims": [
+      "The true is desired by the will under the aspect of good."
+    ],
+    "concepts": [
+      "the true and the good",
+      "will and intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e230": {
+    "summary": "Reply to the second objection: nature is determined to one thing in kind, not in number. As matter desires form in general and not one form only, the will desires knowledge generally as the good of the intellect, and so all knowledge, since the intellect can be perfected by every kind.",
+    "claims": [
+      "Natural appetite is determined to one general object, so the natural desire to know extends to all knowledge."
+    ],
+    "concepts": [
+      "determination of nature",
+      "matter and form",
+      "natural desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e123"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e246": {
+    "summary": "Reply to the third objection: it is already answered, since purely natural appetite does not arise from knowledge.",
+    "claims": [
+      "Purely natural appetite does not presuppose cognition."
+    ],
+    "concepts": [
+      "natural appetite",
+      "cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e131",
+        "vn58an-d1e380-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e251": {
+    "summary": "Reply to the fourth objection, first giving the view of some: will and nature are distinct principles, the natural appetite to know residing in the cognitive power through the seed of knowledge and the cognitive appetite in the will. Henry thinks this 'perhaps false': acts specifically the same about the same object belong to one power, and to desire is always to desire the good as good. The will that desires deliberately from cognition is thus the same power that desires naturally without it, both for itself and for the other powers.",
+    "claims": [
+      "The natural and the deliberate appetite to know belong to one and the same power, the will."
+    ],
+    "concepts": [
+      "will and nature",
+      "natural appetite",
+      "unity of power",
+      "seed of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e380-d1e273": {
+    "summary": "Conclusion of the reply to the fourth objection: the will is distinguished from nature only as it deliberates on the basis of prior cognition, not taken simply and in general. Within the will itself one must distinguish what is nature and what is deliberating reason.",
+    "claims": [
+      "The will is opposed to nature only insofar as it is deliberative; in itself it includes a natural aspect."
+    ],
+    "concepts": [
+      "will and nature",
+      "deliberation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e380-d1e141",
+        "vn58an-d1e380-d1e251"
+      ]
+    }
+  }
+}

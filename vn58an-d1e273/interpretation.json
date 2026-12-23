@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e273.xml"
+  },
+  "vn58an-d1e273": {
+    "summary": "Are all knowables of their own nature equally certain? No: certitude follows truth and truth follows being, so God is most certain in himself, then immaterial substances, then material things according to their distance from matter and change, down to time, motion and accidental being. What is most certain in itself may yet be hardest for us.",
+    "claims": [
+      "Knowability and certitude in the thing follow its degree of being and truth.",
+      "The first being is most certain by nature; changeable and material things least.",
+      "Creatures are equally truly what they are, but not equally truly beings."
+    ],
+    "concepts": [
+      "degrees of being",
+      "being and truth",
+      "knowability in itself and to us",
+      "divine ideas",
+      "matter"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e273-d1e110",
+        "vn58an-d1e273-d1e130",
+        "vn58an-d1e273-d1e144",
+        "vn58an-d1e273-d1e153",
+        "vn58an-d1e273-d1e344",
+        "vn58an-d1e273-d1e355"
+      ]
+    }
+  },
+  "vn58an-d1e273-d1e110": {
+    "summary": "First objection, that all knowables are in themselves equally certain: a thing is related to truth and cognition as it is to being, and everything is equally truly what it is, the corporeal truly corporeal as the incorporeal is incorporeal.",
+    "claims": [],
+    "concepts": [
+      "being and truth",
+      "knowability",
+      "degrees of certitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e273-d1e130": {
+    "summary": "Second objection: the truth of a creature is its likeness to its exemplar, and each thing imitates its own idea equally, a little worm no less than an angel. Every truth can then be known with equal certitude.",
+    "claims": [],
+    "concepts": [
+      "divine ideas",
+      "exemplar",
+      "truth of things",
+      "likeness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e273-d1e144": {
+    "summary": "Argument to the contrary: a thing is certain by nature insofar as it manifests itself clearly to the intellect's judgment. Not all things do so equally, because matter prevents it in material things.",
+    "claims": [
+      "Matter impedes material things from manifesting themselves clearly to the intellect."
+    ],
+    "concepts": [
+      "matter",
+      "manifestation of truth",
+      "knowability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e273-d1e153": {
+    "summary": "Henry's determination: the certitude of knowledge follows the truth of the thing known, and truth follows being, so things are certain by nature in the degree in which they are. The first being, which is through its own essence, is most certain in itself; then come immaterial substances; then material things, less so the more matter and change they have. Mathematics is more certain than physics and arithmetic than geometry, heavenly bodies more than the elements; morals follow natural things in uncertainty, motion and time are barely knowable, and accidental being falls under no human science. The difficulty of knowing separate things is on our side, that of knowing material things, above all prime matter, on theirs.",
+    "claims": [
+      "The certitude with which a thing can be known follows the degree of its truth and being.",
+      "God is by nature known with the highest certitude, then spiritual substances, and last material things.",
+      "The difficulty of knowing immaterial things lies in us, and that of knowing material things in the things themselves."
+    ],
+    "concepts": [
+      "being and truth",
+      "degrees of being",
+      "knowability in itself and to us",
+      "matter",
+      "accidental being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e273-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e273-d1e344": {
+    "summary": "Reply to the first objection: each thing is equally truly what it is, since no proposition is truer than one predicating a thing of itself, but not everything has being equally truly in the absolute sense. To argue that a worm is as truly what it is as an angel, and therefore is as truly, is the fallacy of passing from a qualified to an unqualified sense.",
+    "claims": [
+      "Everything is equally truly what it is, but not everything has being equally truly."
+    ],
+    "concepts": [
+      "degrees of being",
+      "identity",
+      "fallacy of the qualified sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e273-d1e110",
+        "vn58an-d1e273-d1e153"
+      ]
+    }
+  },
+  "vn58an-d1e273-d1e355": {
+    "summary": "Reply to the second objection: each thing resembles its idea equally truly, but not to an equal extent. By Augustine, things may resemble God in being, in living, or in wisdom, and the more a thing resembles the first the truer it is. The small creature matches what is 'small' in its exemplar as the greatest matches the greatest; small and great are said of God not absolutely, but only insofar as God is imitable by creatures in different degrees.",
+    "claims": [
+      "Creatures imitate their exemplar equally truly but not to an equal degree, and are truer the more they resemble God.",
+      "Differences of greater and less belong to the divine exemplar only as it is imitable by creatures."
+    ],
+    "concepts": [
+      "divine ideas",
+      "likeness to God",
+      "degrees of being",
+      "imitability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e273-d1e130"
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1159.xml"
+  },
+  "vn58an-d1e1159": {
+    "summary": "Asks whether sanctifying grace is required to learn theology. To discern and to defend what is believed it is not, since unformed faith and a freely given illumination are enough. But to know theology as savoury wisdom, which moves the affections and alone attains the science's end, one needs grace and a faith working through love.",
+    "claims": [
+      "Sanctifying grace is not required to discern or defend what is believed.",
+      "Sanctifying grace is required to know theology as savoured wisdom.",
+      "The most complete way of knowing theology joins love to understanding."
+    ],
+    "concepts": [
+      "sanctifying grace",
+      "theology as wisdom",
+      "affective knowledge",
+      "unformed faith",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1159-d1e110",
+        "vn58an-d1e1159-d1e130",
+        "vn58an-d1e1159-d1e145",
+        "vn58an-d1e1159-d1e150",
+        "vn58an-d1e1159-d1e369"
+      ]
+    }
+  },
+  "vn58an-d1e1159-d1e110": {
+    "summary": "First argument that sanctifying grace is required for theology: no one can learn it unless the Holy Spirit rests in him, and he rests only through sanctifying grace. Chrysostom says that it is perversity of heart, not the depth of the mysteries, that keeps people from knowing them.",
+    "claims": [],
+    "concepts": [
+      "sanctifying grace",
+      "Holy Spirit",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1159-d1e130": {
+    "summary": "Second argument: Augustine tells those eager for wisdom but careless of justice that they cannot reach what they want without keeping justice, and justice cannot be kept without sanctifying grace.",
+    "claims": [],
+    "concepts": [
+      "sanctifying grace",
+      "justice",
+      "wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1159-d1e145": {
+    "summary": "Argument to the contrary, by reference to the gloss already cited on 1 Corinthians 13, that the wicked know the hidden things of both Testaments.",
+    "claims": [],
+    "concepts": [
+      "sanctifying grace",
+      "sinful hearers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1159-d1e150": {
+    "summary": "Henry's determination distinguishes three ways of knowing theology: by faith alone discerning what is to be believed; knowing how to defend it; and assenting with the affections to what the intellect knows, so that the science is savoured and is 'wisdom' in the proper sense, sapida scientia. The first two can be had without sanctifying grace, through unformed faith and a special illumination freely given. The third cannot: it needs faith working through love, and only it reaches the end of the science and profits for salvation. Those without it see the light of wisdom but do not taste its sweetness, as those far from the ray of divine light are lit but not set ablaze.",
+    "claims": [
+      "Theology can be learned without sanctifying grace as far as discerning and defending what is to be believed.",
+      "Theology as savoured wisdom, in which the affections assent to what the intellect knows, requires sanctifying grace.",
+      "Only one who knows theology in this third way knows it completely and reaches its end."
+    ],
+    "concepts": [
+      "sanctifying grace",
+      "theology as wisdom",
+      "affective knowledge",
+      "faith working through love",
+      "unformed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1159-d1e110",
+        "vn58an-d1e1159-d1e130",
+        "vn58an-d1e1159-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e1159-d1e369": {
+    "summary": "Closes the question by saying that the objections are answered by what has been said.",
+    "claims": [],
+    "concepts": [
+      "sanctifying grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1159-d1e150"
+      ]
+    }
+  }
+}

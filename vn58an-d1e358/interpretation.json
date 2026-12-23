@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e358.xml"
+  },
+  "vn58an-d1e358": {
+    "summary": "Do human beings desire to know? Yes: the will, whose object is the good as such, desires for each power its own good, and so desires truth as the good of the intellect. The will desires this naturally before any knowledge and rationally on the basis of imperfect knowledge. Henry adds that the intellect moves the will only as an end, while the will moves the intellect as an agent.",
+    "claims": [
+      "Human beings desire to know through the will, which desires truth as the good of the intellect.",
+      "Natural appetite precedes knowledge, while rational appetite presupposes some imperfect knowledge.",
+      "The will moves the intellect as an efficient cause, and the intellect moves the will only as an end does."
+    ],
+    "concepts": [
+      "desire to know",
+      "will and intellect",
+      "natural appetite",
+      "rational appetite",
+      "the true and the good"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e358-d1e110",
+        "vn58an-d1e358-d1e141",
+        "vn58an-d1e358-d1e149",
+        "vn58an-d1e358-d1e154",
+        "vn58an-d1e358-d1e210",
+        "vn58an-d1e358-d1e251"
+      ]
+    }
+  },
+  "vn58an-d1e358-d1e110": {
+    "summary": "First objection that human beings do not desire to know: they would desire to know either what they know or what they do not. Not the first, since what is known is already possessed and appetite is for what is not had; not the second, since appetite arises from knowledge according to Augustine.",
+    "claims": [],
+    "concepts": [
+      "desire to know",
+      "appetite",
+      "knowledge presupposed by desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e358-d1e141": {
+    "summary": "Second objection: a natural power is moved only by its own object, and the object of appetite is the good, not the true, which moves to knowing.",
+    "claims": [],
+    "concepts": [
+      "object of the will",
+      "the true and the good",
+      "appetite"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e358-d1e149": {
+    "summary": "Argument to the contrary: people labour in order to know, which they would not do unless they desired it.",
+    "claims": [
+      "People labour to know because they desire to know."
+    ],
+    "concepts": [
+      "desire to know",
+      "labour"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e358-d1e154": {
+    "summary": "Henry's determination: among ordered powers, the one that looks to a universal end moves the others to their own acts and ends, as the heavens move lower things, a king his barons, and the master art the arts under it. The will has the good simply as its end, while each other power has some particular good, as the intellect has the true. The will therefore desires for the other powers their own goods and orders these to its own. Human beings thus desire to know through the will, but according to the intellect.",
+    "claims": [
+      "The will, whose end is the good as such, moves all the other powers of the soul to their acts and ends.",
+      "Human beings desire to know by the will, but the knowledge desired is the good of the intellect."
+    ],
+    "concepts": [
+      "will",
+      "universal end",
+      "powers of the soul",
+      "the true as good of the intellect",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e358-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e358-d1e210": {
+    "summary": "Reply to the first objection: the will has a natural appetite, which does not proceed from any knowledge, like matter's appetite for form, and by it one desires what is wholly unknown. It also has a rational appetite, which proceeds from knowledge, and this is what Augustine means. By this one desires what is known imperfectly, potentially and in general but unknown in actuality, perfectly and in particular; the part known stirs the desire for the part unknown.",
+    "claims": [
+      "The will has a natural appetite that precedes all knowledge and a rational appetite that follows it.",
+      "By rational appetite one desires to know what is known imperfectly and in general but not yet perfectly and in particular."
+    ],
+    "concepts": [
+      "natural appetite",
+      "rational appetite",
+      "imperfect knowledge",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e358-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e358-d1e251": {
+    "summary": "Reply to the second objection: the object of the will is only the good, but this includes the proper goods of the powers under it, so the will desires the true not as true but as the good of the intellect, and the intellect grasps the good as true. The two powers move each other, or rather the person who wills and understands: the intellect moves the will metaphorically, as an end moves, by proposing the end, while the will moves the intellect properly, as an efficient agent. Each reflects on itself and the other, so that whatever is an object of one is an object of the other.",
+    "claims": [
+      "The will desires the true under the aspect of the good of the intellect.",
+      "The intellect moves the will metaphorically, as an end does; the will moves the intellect properly, as an agent.",
+      "Will and intellect reflect on each other and on their own acts, so that each has as object whatever the other has."
+    ],
+    "concepts": [
+      "will and intellect",
+      "the true and the good",
+      "final and efficient causality",
+      "reflexivity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e358-d1e141",
+        "vn58an-d1e358-d1e154"
+      ]
+    }
+  }
+}

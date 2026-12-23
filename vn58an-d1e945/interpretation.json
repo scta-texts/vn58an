@@ -1,0 +1,155 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e945.xml"
+  },
+  "vn58an-d1e945": {
+    "summary": "Asks whether a young man can teach theology. As a rule he should not, since teaching is the work of wisdom, which matures with age, and since youth exposes the teacher to praise and blame and lowers the hearers' trust. Special grace and need can justify exceptions such as Timothy and Daniel, which do not make a rule.",
+    "claims": [
+      "As a rule theology should be taught by those of mature age.",
+      "A young man of proven wisdom and character may teach by special privilege.",
+      "Miraculous exceptions are not models to follow."
+    ],
+    "concepts": [
+      "age of teachers",
+      "young teachers",
+      "wisdom",
+      "special grace"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e945-d1e110",
+        "vn58an-d1e945-d1e123",
+        "vn58an-d1e945-d1e131",
+        "vn58an-d1e945-d1e142",
+        "vn58an-d1e945-d1e237",
+        "vn58an-d1e945-d1e279",
+        "vn58an-d1e945-d1e301"
+      ]
+    }
+  },
+  "vn58an-d1e945-d1e110": {
+    "summary": "First argument that a young man can teach theology: Paul tells Timothy to command and teach and to let no one despise his youth, which would deserve contempt if the young were not allowed to teach.",
+    "claims": [],
+    "concepts": [
+      "young teachers",
+      "teacher of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e945-d1e123": {
+    "summary": "Second argument: God stirred the spirit of the boy Daniel to give judgment, and one who may not teach may not judge.",
+    "claims": [],
+    "concepts": [
+      "young teachers",
+      "judgment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e945-d1e131": {
+    "summary": "Argument to the contrary from a gloss: John preached and Christ was baptized at thirty to show that no one should be made priest or preacher before mature age, as Joseph, David and Ezekiel took up their offices at that age; teaching goes together with preaching and prophecy.",
+    "claims": [],
+    "concepts": [
+      "age of teachers",
+      "preaching",
+      "prophecy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e945-d1e142": {
+    "summary": "Henry's determination. Everything should be used at the time when it is most effective, and wisdom is best used in age, when passions have settled. Teaching is the work of wisdom, and theology is wisdom above all sciences, so as a rule a young man should not teach it; the Paris theologians have a privilege that no one begin in the faculty before thirty-five. Delay also protects the teacher from being crushed by blame or puffed up by praise, and helps hearers, who respect age and expect more wisdom from it.",
+    "claims": [
+      "As a rule a young man should not be a teacher of theology, since wisdom is best exercised in mature age.",
+      "Mature age protects the teacher from blame and flattery, and gives hearers greater reverence and trust."
+    ],
+    "concepts": [
+      "age of teachers",
+      "wisdom",
+      "teacher of theology",
+      "University of Paris"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e945-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e945-d1e237": {
+    "summary": "Reply to the first argument: a young man may be a teacher by special privilege if grace has so equipped and confirmed him that no fall is feared and his wisdom is established, above all when need requires, as with Timothy, whose character made up for his age and whom the young Church needed. Gregory answers differently, that Scripture sometimes calls the age approaching manhood 'adolescence'.",
+    "claims": [
+      "By special privilege a young man of proven wisdom and character can be a teacher, especially when there is need."
+    ],
+    "concepts": [
+      "young teachers",
+      "special grace",
+      "privilege"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e945-d1e110",
+        "vn58an-d1e945-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e945-d1e279": {
+    "summary": "Reply to the second argument: in Daniel too learning and character made up for age. God stirred a spirit already in him, because otherwise an innocent woman would have been condemned; true old age is maturity of mind and uprightness of life, not number of years.",
+    "claims": [
+      "Maturity of mind and uprightness of life, not number of years, make the old age that deserves honour."
+    ],
+    "concepts": [
+      "young teachers",
+      "maturity of mind"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e945-d1e123",
+        "vn58an-d1e945-d1e237"
+      ]
+    }
+  },
+  "vn58an-d1e945-d1e301": {
+    "summary": "Adds that such cases are not to be taken as a general model. Jeremiah and Daniel received the spirit of prophecy as boys by miracle, and miracles, Gregory says, are not to be made examples for action.",
+    "claims": [
+      "The miraculous choice of young teachers does not set a rule for others."
+    ],
+    "concepts": [
+      "young teachers",
+      "miracles",
+      "age of teachers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e945-d1e237",
+        "vn58an-d1e945-d1e279"
+      ]
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:15Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e217.xml"
+  },
+  "vn58an-d1e217": {
+    "summary": "Can a human being know anything with certitude? Yes, against the Academics: first principles are known without error and conclusions are certain when reduced to them. But Henry separates certitude as freedom from error, attainable by natural powers, from certitude as open vision of truth, which needs the uncreated exemplar and is complete only in the next life. The senses are a starting point for certitude, not its judge.",
+    "claims": [
+      "Human beings can know some things with certitude in the ordinary course of this life.",
+      "Certitude as security from error differs from certitude as clear vision of the truth.",
+      "Clear truth is seen only by looking to the uncreated exemplar, and perfectly only after this life."
+    ],
+    "concepts": [
+      "certitude of knowledge",
+      "first principles",
+      "divine illumination",
+      "uncreated exemplar",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e217-d1e110",
+        "vn58an-d1e217-d1e133",
+        "vn58an-d1e217-d1e143",
+        "vn58an-d1e217-d1e154",
+        "vn58an-d1e217-d1e233",
+        "vn58an-d1e217-d1e257"
+      ]
+    }
+  },
+  "vn58an-d1e217-d1e110": {
+    "summary": "First objection: Augustine says that pure truth is not to be sought from the bodily senses, but a human being knows nothing by themselves except from the senses. Since certain knowledge requires grasping pure truth, nothing can be known with certitude.",
+    "claims": [],
+    "concepts": [
+      "certitude of knowledge",
+      "sense cognition",
+      "pure truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e217-d1e133": {
+    "summary": "Second objection: every sensible thing has a false likeness from which it cannot be told apart, and a truth can be known with certitude only when distinguished from the false. Since human beings know only through sensibles, they know nothing with certitude.",
+    "claims": [],
+    "concepts": [
+      "false likeness",
+      "sense cognition",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e217-d1e143": {
+    "summary": "Argument to the contrary: whoever has an infallible rule of knowing can know with certitude, and the first principles are such a rule, most evident and beyond deception according to Aristotle. Human beings possess it as naturally acquired, so they can have certain knowledge.",
+    "claims": [
+      "The truth of the first principles is a rule of knowing in which one cannot err."
+    ],
+    "concepts": [
+      "first principles",
+      "certitude of knowledge",
+      "infallible rule"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e217-d1e154": {
+    "summary": "Henry's determination: against the Academics, human beings can know with certitude even in the ordinary way of this life, because they know the first principles without error and deduce later truths from them. He distinguishes two kinds of certitude: freedom from error or doubt, and open vision of the truth. The first can be reached by natural powers looking to the created exemplar alone (if, he adds, that exemplar suffices without illumination by the eternal one); the second cannot be had without looking to the uncreated exemplar, since knowledge through phantasms is always somewhat obscured. Even with the uncreated exemplar as the ground of knowing rather than its object, certitude stays imperfect until the next life, which is why people often do not know how certainly they know, or think they know what they do not.",
+    "claims": [
+      "A human being can know some things with certitude in this life, by reducing conclusions to first principles.",
+      "Certain knowledge is of two kinds: knowledge free from all error, and knowledge that sees the truth openly.",
+      "Clear and pure truth cannot be known in this life except by looking to the uncreated exemplar, and perfect certitude is reserved for the life to come."
+    ],
+    "concepts": [
+      "certitude of knowledge",
+      "freedom from error",
+      "divine illumination",
+      "uncreated exemplar",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e217-d1e143"
+      ]
+    }
+  },
+  "vn58an-d1e217-d1e233": {
+    "summary": "Reply to the first objection: Augustine's saying is true insofar as clear truth requires looking to the exemplar of uncreated light, not because truth itself is impure but because it is impure in us when clouded by phantasms, as sunlight is to bleary eyes. Some certitude can still be drawn from the senses, not by resting in their judgment but by the intellect's abstracting a purified intelligible species and judging by it. Augustine is urging us to turn from the senses to intelligible things.",
+    "claims": [
+      "Some certitude of truth can be had from the senses, provided the intellect abstracts from them and judges for itself rather than resting in their judgment."
+    ],
+    "concepts": [
+      "sense cognition",
+      "abstraction",
+      "phantasm",
+      "intelligible species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e217-d1e110",
+        "vn58an-d1e217-d1e154"
+      ]
+    }
+  },
+  "vn58an-d1e217-d1e257": {
+    "summary": "Reply to the second objection: a sensible thing has a false likeness only as regards its sensible and imaginary species, as gold and brass look alike to sight or dream images are taken for things. Reason, rising above the senses, does tell the true from the false. Augustine therefore means only that the judgment of truth is not located in the senses.",
+    "claims": [
+      "The senses cannot tell the true from its likeness, but reason transcending the senses can."
+    ],
+    "concepts": [
+      "false likeness",
+      "judgment of reason",
+      "sense cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e217-d1e133",
+        "vn58an-d1e217-d1e233"
+      ]
+    }
+  }
+}

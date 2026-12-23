@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea5.xml"
+  },
+  "vn58an-qwwea5": {
+    "summary": "Introduces Article 5 on the study owed to knowledge and lists its seven questions on whether, what, how, why and how long to study.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea5-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwea5-d1e107": {
+    "summary": "Opens Article 5, on the pursuit of knowledge. The desire to know would be in vain if people did not apply study and care, so Henry asks what kind of study is due to knowledge. Seven questions follow: whether one should study in order to know, whether to know everything, whether to know what is above the philosophical sciences, whether to know all that these contain, whether to study everything in the same way, whether to seek knowledge for its own sake, and whether to set a limit to study.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "desire to know",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

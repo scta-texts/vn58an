@@ -1,0 +1,138 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e251.xml"
+  },
+  "vn58an-d1e251": {
+    "summary": "Do all who know the same things know them with equal certitude? No. (The printed heading belongs to the previous question.) The truth of the thing is one and simple, but one knower may see it more clearly or in more detail than another, by a sharper natural intellect or by longer practice.",
+    "claims": [
+      "Different people can know the same truth with different degrees of certitude.",
+      "The difference lies in the knower, not in the thing known.",
+      "Truth as adequation relates each intellect to the thing and does not make intellects equal to one another."
+    ],
+    "concepts": [
+      "degrees of certitude",
+      "intensive and extensive",
+      "truth as adequation",
+      "acquired habit"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e251-d1e110",
+        "vn58an-d1e251-d1e127",
+        "vn58an-d1e251-d1e137",
+        "vn58an-d1e251-d1e146",
+        "vn58an-d1e251-d1e190",
+        "vn58an-d1e251-d1e225"
+      ]
+    }
+  },
+  "vn58an-d1e251-d1e110": {
+    "summary": "First objection, that all who know the same things know them with equal certitude: certitude follows the way of understanding, and by Augustine one person cannot understand a thing more than another.",
+    "claims": [],
+    "concepts": [
+      "degrees of understanding",
+      "equality of knowledge",
+      "certitude of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e251-d1e127": {
+    "summary": "Second objection: certitude lies in the cognition of truth, and truth is an adequation of thing and intellect, hence a kind of equality, which admits no more and less.",
+    "claims": [],
+    "concepts": [
+      "truth as adequation",
+      "equality",
+      "certitude of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e251-d1e137": {
+    "summary": "Argument to the contrary: otherwise teacher and learner would know equally, since the learner knows what the teacher knows. This is false, because what is moved has something of what the mover has, but not in the same way.",
+    "claims": [
+      "A learner does not know in the same way as the teacher what both know."
+    ],
+    "concepts": [
+      "teacher and learner",
+      "mover and moved",
+      "degrees of certitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e251-d1e146": {
+    "summary": "Henry's determination: intellect stands to the intelligible as sense to the sensible, so as one person sees the same thing more certainly than another with the bodily eye, one may know it more certainly with the mind's eye. This has two causes in the knower: a naturally clearer and keener intellect, and an acquired disposition, since practice in examining a truth gives a firmer habit and a more distinct view of its particular aspects, as one who often compares an image with its archetype sees better where it matches and where it fails.",
+    "claims": [
+      "One person can know the same thing more certainly than another.",
+      "Differences of certitude among knowers come from natural acuity and from acquired practice."
+    ],
+    "concepts": [
+      "degrees of certitude",
+      "mind's eye",
+      "natural disposition",
+      "acquired habit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e251-d1e190": {
+    "summary": "Reply to the first objection by distinction. If 'more or less' qualifies understanding in respect of the thing, no one understands it more than another, because an essence has one simple truth and to understand it otherwise is to understand falsely. If it qualifies understanding in respect of the knower, one can understand more than another, either extensively, by distinguishing more of the parts of its quiddity, or intensively, by penetrating its truth more clearly and being less hindered by falsehoods.",
+    "claims": [
+      "On the side of the thing understood there is no more or less in understanding.",
+      "On the side of the knower one person can understand the same thing more than another, both extensively and intensively."
+    ],
+    "concepts": [
+      "degrees of understanding",
+      "intensive and extensive",
+      "essence",
+      "quiddity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e251-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e251-d1e225": {
+    "summary": "Reply to the second objection: truth is an adequation of thing and intellect in each knower, but not an adequation of several intellects to one another. Two is equal to two as four is to four, yet two is not equal to four; so each apprehension may be adequate to the truth as manifested to it while one exceeds the other.",
+    "claims": [
+      "The adequation in truth holds between each intellect and the thing, not between the intellects of different knowers."
+    ],
+    "concepts": [
+      "truth as adequation",
+      "equality",
+      "manifestation of truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e251-d1e127"
+      ]
+    }
+  }
+}

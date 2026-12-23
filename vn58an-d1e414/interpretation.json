@@ -1,0 +1,141 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:01Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e414.xml"
+  },
+  "vn58an-d1e414": {
+    "summary": "Do human beings desire to know everything? In general yes, both rationally and naturally. In particular they do so only by natural appetite, and as regards the species that make up the universe, not individuals. The desire is not in vain, because in glory all things can be seen together in the first truth, though without equalling God's knowledge.",
+    "claims": [
+      "Human beings naturally desire to know all the species of things.",
+      "Rational desire can extend to everything only in general.",
+      "The desire to know everything can be fulfilled in the vision of the first truth."
+    ],
+    "concepts": [
+      "desire to know everything",
+      "natural appetite",
+      "rational appetite",
+      "vision of God"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e414-d1e110",
+        "vn58an-d1e414-d1e129",
+        "vn58an-d1e414-d1e137",
+        "vn58an-d1e414-d1e144",
+        "vn58an-d1e414-d1e183",
+        "vn58an-d1e414-d1e205"
+      ]
+    }
+  },
+  "vn58an-d1e414-d1e110": {
+    "summary": "First argument that human beings desire to know everything: the intellect is in potency to all universal and spiritual forms as matter is to material ones, and matter desires all its forms.",
+    "claims": [],
+    "concepts": [
+      "potency of the intellect",
+      "matter and form",
+      "desire to know everything"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e414-d1e129": {
+    "summary": "Second argument: one desires to know that in respect of which one is imperfect and in potency, and human beings are so in respect of knowledge of all things.",
+    "claims": [],
+    "concepts": [
+      "imperfection",
+      "potency of the intellect",
+      "desire to know everything"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e414-d1e137": {
+    "summary": "Argument to the contrary: natural appetite cannot be idle, so a desire to know everything could be fulfilled. A human being could then be perfect in the knowledge of all things and equal God, which is impossible.",
+    "claims": [],
+    "concepts": [
+      "natural desire not in vain",
+      "omniscience",
+      "equality with God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e414-d1e144": {
+    "summary": "Henry's determination by distinction: knowledge and the desire for it may be general and indistinct, or determinate and particular; and the desire may be rational or natural. In a general way one can desire to know everything, by rational appetite through the notion of being, or by natural appetite. By a distinct rational appetite one cannot, since no one can turn to everything at once, as one person cannot stop all the holes of a ship at the same time. By natural appetite one does desire to know all things in particular, but only as to the species that belong to the essential perfection of the universe, not as to individuals.",
+    "claims": [
+      "In general, human beings can desire to know everything, both by rational and by natural appetite.",
+      "By rational appetite no one can desire to know everything distinctly and in particular.",
+      "Natural appetite extends to knowledge of all the species of the universe but not of all individuals."
+    ],
+    "concepts": [
+      "desire to know everything",
+      "general and particular knowledge",
+      "rational appetite",
+      "natural appetite",
+      "species and individual"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e414-d1e183": {
+    "summary": "Reply to the first two arguments: human beings, being in potency to all knowledge, desire by natural appetite to know all things in particular, but by rational appetite only in general. As matter desires every form but is carried to a particular one only when determined by an outside agent, so the intellect turns by rational appetite to some particular object only when determined by some knowledge.",
+    "claims": [
+      "Rational appetite is carried to a particular knowable only when determined by prior knowledge."
+    ],
+    "concepts": [
+      "natural appetite",
+      "rational appetite",
+      "matter and form",
+      "determination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e414-d1e110",
+        "vn58an-d1e414-d1e129",
+        "vn58an-d1e414-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e414-d1e205": {
+    "summary": "Reply to the contrary argument: a desire is idle only if it cannot be fulfilled, not if it never is. This one can be fulfilled in final happiness, by seeing all things at once in the first truth. Such knowledge would still not equal God's, either in clarity or in the number of things known, since God actually knows all, while the created intellect is perfected by species and cannot be perfected by infinitely many at once.",
+    "claims": [
+      "The desire to know everything can be fulfilled in glory, by seeing all things together in the first truth.",
+      "The knowledge of the blessed equals God's neither in clarity nor in the number of things known."
+    ],
+    "concepts": [
+      "vision of God",
+      "natural desire not in vain",
+      "divine knowledge",
+      "knowledge of the blessed"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e414-d1e137"
+      ]
+    }
+  }
+}

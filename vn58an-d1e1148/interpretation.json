@@ -1,0 +1,103 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1148.xml"
+  },
+  "vn58an-d1e1148": {
+    "summary": "Asks whether the light of faith is enough for learning theology. It is enough for believing and discerning what is to be believed, which everyone needs, but understanding, explaining and defending it, which belong to the learned and are theology in the proper sense, need an illumination higher than faith.",
+    "claims": [
+      "The light of faith is enough for knowing what is to be believed.",
+      "Theology as understanding requires a light above the light of faith."
+    ],
+    "concepts": [
+      "light of faith",
+      "higher illumination",
+      "belief and understanding",
+      "theology as science"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1148-d1e110",
+        "vn58an-d1e1148-d1e124",
+        "vn58an-d1e1148-d1e137",
+        "vn58an-d1e1148-d1e217"
+      ]
+    }
+  },
+  "vn58an-d1e1148-d1e110": {
+    "summary": "Argument that the light of faith does not suffice for learning theology: if it did, whoever is stronger in faith would make more progress in the science, which Augustine says is false.",
+    "claims": [],
+    "concepts": [
+      "light of faith",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1148-d1e124": {
+    "summary": "Argument to the contrary: Augustine says that Scripture asserts nothing but faith. Nothing else is therefore to be learned in this science, and faith is learned by the light of faith alone.",
+    "claims": [],
+    "concepts": [
+      "light of faith",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1148-d1e137": {
+    "summary": "Henry's determination. It is necessary for everyone to receive this science so as to assent to what is to be believed, and for the greater members of the Church also to see how it helps the pious and to defend it against the impious. For the first the light of faith is enough, since such things are known only by believing. For the second a higher illumination is needed, since there what is believed is also understood; Henry finds it in Augustine's distinction in On the Trinity XIV and in Paul's 'word of wisdom' and 'word of knowledge'. To know theology by understanding it in this way is to know it properly.",
+    "claims": [
+      "The light of faith is enough for knowing what is to be believed.",
+      "To understand, explain and defend what is believed requires an illumination higher than that of faith.",
+      "To know theology properly is to understand it by that higher illumination."
+    ],
+    "concepts": [
+      "light of faith",
+      "higher illumination",
+      "belief and understanding",
+      "defence of the faith",
+      "theology as science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1148-d1e110",
+        "vn58an-d1e1148-d1e124"
+      ]
+    }
+  },
+  "vn58an-d1e1148-d1e217": {
+    "summary": "Reply to the argument to the contrary: Scripture asserts only what belongs to faith, but this can be known in two ways: by discerning what is to be believed, for which the light of faith is enough, or by seeing how it helps the pious and is defended against the impious, which requires a light above faith, as it is a higher knowledge.",
+    "claims": [
+      "The same matters of faith can be known by faith alone or, through a higher light, with understanding."
+    ],
+    "concepts": [
+      "light of faith",
+      "higher illumination",
+      "belief and understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1148-d1e124",
+        "vn58an-d1e1148-d1e137"
+      ]
+    }
+  }
+}

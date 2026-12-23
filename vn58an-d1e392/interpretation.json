@@ -1,0 +1,141 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e392.xml"
+  },
+  "vn58an-d1e392": {
+    "summary": "Do all human beings desire to know equally? By natural appetite they do as regards the form of the species, but not as regards their bodies and individual dispositions. By rational appetite they do not, because desire grows with knowledge already had and is weakened by many accidental causes.",
+    "claims": [
+      "Rational desire to know is unequal because it grows with the knowledge already had.",
+      "Natural desire to know is equal as to the species and unequal as to individual disposition."
+    ],
+    "concepts": [
+      "degrees of desire",
+      "natural appetite",
+      "rational appetite",
+      "species and individual"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e392-d1e110",
+        "vn58an-d1e392-d1e123",
+        "vn58an-d1e392-d1e131",
+        "vn58an-d1e392-d1e138",
+        "vn58an-d1e392-d1e184",
+        "vn58an-d1e392-d1e204"
+      ]
+    }
+  },
+  "vn58an-d1e392-d1e110": {
+    "summary": "First objection, that all desire to know equally: an effect is proportioned to its cause, and the source of the desire is equal in all, namely the nature of the soul for natural appetite and knowledge of the first principles for cognitive appetite.",
+    "claims": [],
+    "concepts": [
+      "degrees of desire",
+      "natural appetite",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e392-d1e123": {
+    "summary": "Second objection: the desire to know arises from imperfection and need, and every human being is of themselves equally imperfect and in need of knowledge.",
+    "claims": [],
+    "concepts": [
+      "degrees of desire",
+      "imperfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e392-d1e131": {
+    "summary": "Argument to the contrary: if all desired equally all would strive equally to know, since equal moving principles give equal motion.",
+    "claims": [
+      "If all desired knowledge equally, all would strive for it equally."
+    ],
+    "concepts": [
+      "degrees of desire",
+      "effort"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e392-d1e138": {
+    "summary": "Henry's determination: by rational appetite people desire to know unequally. The essential cause is that they are unequally informed: the more one knows of a thing, the more one is assimilated to the end and the stronger the desire, until it rests in complete knowledge, as natural motion quickens towards its term. The accidental causes are many, such as poverty and occupation with temporal things. By natural appetite all desire equally on the side of form and species, but unequally on the side of matter and the individual, as some are more apt for knowledge or for one science than another.",
+    "claims": [
+      "The more a person knows of something, the more they desire to know it, until knowledge is complete.",
+      "By natural appetite all desire to know equally as to the species, but unequally as to the individual and its bodily disposition.",
+      "Poverty and worldly occupations accidentally cool the desire to know."
+    ],
+    "concepts": [
+      "degrees of desire",
+      "natural appetite",
+      "rational appetite",
+      "assimilation to the end",
+      "species and individual"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e392-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e392-d1e184": {
+    "summary": "Reply to the first objection: the source of rational appetite is not equal in all, since not all are equally informed by the knowledge that moves it; nor is that of natural appetite on the side of matter, since the soul follows the body's dispositions and knowing belongs to the composite. On the side of the soul all would desire equally if not hindered by the body, unless one holds that better souls are infused into some bodies, a question he sets aside.",
+    "claims": [
+      "The soul would desire knowledge equally in all if it were not impeded by the body."
+    ],
+    "concepts": [
+      "degrees of desire",
+      "bodily disposition",
+      "soul and body"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e392-d1e110",
+        "vn58an-d1e392-d1e138"
+      ]
+    }
+  },
+  "vn58an-d1e392-d1e204": {
+    "summary": "Reply to the second objection: imperfection as mere lack causes desire only accidentally, as privation causes generation. The proper cause of cognitive appetite is what is already known incompletely, which is unequal; that of natural appetite is the inner inclination to knowledge, equal in all as to form but more or less impeded by matter.",
+    "claims": [
+      "Lack of knowledge causes the desire for it only accidentally.",
+      "The proper cause of the desire to know is incomplete knowledge in cognitive appetite and an inner inclination in natural appetite."
+    ],
+    "concepts": [
+      "privation",
+      "cause of desire",
+      "inner inclination",
+      "imperfect knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e392-d1e123",
+        "vn58an-d1e392-d1e138"
+      ]
+    }
+  }
+}

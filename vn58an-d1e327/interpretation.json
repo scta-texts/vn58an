@@ -1,0 +1,148 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e327.xml"
+  },
+  "vn58an-d1e327": {
+    "summary": "Can human beings know everything by purely natural powers? No: the natural light works through the senses, and neither it nor principles drawn from sensibles can reach the quiddities of incorporeal things, above all God's. But human nature is ordered to receive a higher light, which the philosophers failed to see.",
+    "claims": [
+      "Natural reason extends only to what can be known with the help of the senses.",
+      "Human nature is ordered to a light and a beatitude that exceed its own powers.",
+      "The philosophers erred by confining human perfection to nature."
+    ],
+    "concepts": [
+      "limits of natural reason",
+      "natural light",
+      "supernatural light",
+      "grace",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e327-d1e110",
+        "vn58an-d1e327-d1e136",
+        "vn58an-d1e327-d1e149",
+        "vn58an-d1e327-d1e162",
+        "vn58an-d1e327-d1e204",
+        "vn58an-d1e327-d1e241"
+      ]
+    }
+  },
+  "vn58an-d1e327-d1e110": {
+    "summary": "First argument that everything can be known by purely natural powers: natural reason can bring to actuality whatever is contained potentially in the naturally known first principles. Every simple concept, of created or uncreated being, is contained under the notion of being, and every composite one under the principle that everything is either affirmed or denied.",
+    "claims": [],
+    "concepts": [
+      "natural powers",
+      "first principles",
+      "concept of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e327-d1e136": {
+    "summary": "Second argument: a potency that could never be brought to act would be in vain, but nothing in nature is in vain. The human intellect in its purely natural condition is in potency to all intelligibles, so it can know them all.",
+    "claims": [],
+    "concepts": [
+      "natural powers",
+      "potency of the intellect",
+      "nothing in vain"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e327-d1e149": {
+    "summary": "Argument to the contrary: natural knowledge comes only by way of the senses, but many knowables, such as the quiddities of incorporeal things, neither fall under sense nor can be made known by what does.",
+    "claims": [
+      "The quiddities of incorporeal things cannot be known from sensible things."
+    ],
+    "concepts": [
+      "sense cognition",
+      "incorporeal substances",
+      "quiddity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e327-d1e162": {
+    "summary": "Henry's determination: an agent cannot act beyond the reach of its instrument, as a smith cannot do carpentry with a smith's tools. Natural reason uses the natural light as its instrument, and this light is limited to what can be known by the help of the senses, that is, to the philosophical knowables. Beyond them are many things whose quiddity cannot be reached through sensibles, above all God, whose effects never match his power; and without knowing what a thing is there is no science of its nature. Not only clear knowledge of these exceeds our intellect's natural ability but also the obscure knowledge had by faith.",
+    "claims": [
+      "Natural reason, limited by its natural light, can know only what can be known by the help of the senses.",
+      "The quiddity of God cannot be known by natural powers, because no sensible effect matches his power.",
+      "Even the obscure knowledge of divine things by faith exceeds the natural capacity of the intellect."
+    ],
+    "concepts": [
+      "natural light",
+      "limits of natural reason",
+      "quiddity",
+      "knowledge of God",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e327-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e327-d1e204": {
+    "summary": "Reply to the first objection in two parts. First, principles drawn from the senses keep the nature of their root and cannot go beyond it: the notion of being taken absolutely could make anything known, but as abstracted from sensibles it leads only to what reason can derive with the help of the senses. Second, the natural light of the intellect joined to the body is itself limited unless a higher light is added, as a cat's eye has light enough for large objects but not for small ones without the sun or a candle.",
+    "claims": [
+      "The first principles, as drawn from sensible things, cannot lead beyond what can be known by the help of the senses.",
+      "The natural light of the intellect cannot reach beyond knowledge drawn from the senses unless a higher light is added."
+    ],
+    "concepts": [
+      "first principles",
+      "concept of being",
+      "natural light",
+      "limits of natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e327-d1e110",
+        "vn58an-d1e327-d1e162"
+      ]
+    }
+  },
+  "vn58an-d1e327-d1e241": {
+    "summary": "Reply to the second objection: 'naturally knowable' has two senses. Some things are knowable from principles in us without outside help, and in this life these are only what can be grasped by means of the senses. Others are naturally knowable because human beings are by nature ordered to receive a light with whose help they can understand them. The philosophers erred by not seeing that human beings are ordered to be raised by grace to a good beyond nature, and so confined knowledge and happiness to what nature can attain.",
+    "claims": [
+      "Human beings are by nature ordered to receive a light by which they know what they cannot reach by natural powers.",
+      "The philosophers erred in limiting human knowledge and beatitude to what nature can attain."
+    ],
+    "concepts": [
+      "natural ordination",
+      "supernatural light",
+      "grace",
+      "beatitude",
+      "error of the philosophers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e327-d1e136",
+        "vn58an-d1e327-d1e162"
+      ]
+    }
+  }
+}

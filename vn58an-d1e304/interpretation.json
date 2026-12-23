@@ -1,0 +1,150 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e304.xml"
+  },
+  "vn58an-d1e304": {
+    "summary": "Can human beings know all beings? Yes, absolutely: the intellect is by nature in potency to everything intelligible, and only needs a light proportioned to each object. By supernatural light it can attain even God, though without comprehending him.",
+    "claims": [
+      "The human intellect is able to know all beings if sufficiently illumined.",
+      "God can be attained by knowledge but not comprehended."
+    ],
+    "concepts": [
+      "scope of human knowledge",
+      "intellectual light",
+      "supernatural light",
+      "knowledge of God"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e304-d1e110",
+        "vn58an-d1e304-d1e129",
+        "vn58an-d1e304-d1e146",
+        "vn58an-d1e304-d1e157",
+        "vn58an-d1e304-d1e170",
+        "vn58an-d1e304-d1e209",
+        "vn58an-d1e304-d1e218"
+      ]
+    }
+  },
+  "vn58an-d1e304-d1e110": {
+    "summary": "First argument that human beings can know all beings: the intellect is in a way all intelligibles as sense is all sensibles. Sense is so because it can perceive every sensible, so the intellect can understand every intelligible, and this includes all beings.",
+    "claims": [],
+    "concepts": [
+      "intellect as all things",
+      "intelligible",
+      "scope of human knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e304-d1e129": {
+    "summary": "Second argument: whoever can know the greater intelligible can know the lesser, and human beings can know the highest knowable, since eternal life consists in this (John 17).",
+    "claims": [],
+    "concepts": [
+      "knowledge of God",
+      "eternal life",
+      "highest intelligible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e304-d1e146": {
+    "summary": "First argument to the contrary: Scripture says that many things are above human understanding, and these cannot be known.",
+    "claims": [],
+    "concepts": [
+      "limits of human knowledge",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e304-d1e157": {
+    "summary": "Second argument to the contrary: the wise man said he would become wise and wisdom receded further from him, which would not happen if a human being could know all beings.",
+    "claims": [],
+    "concepts": [
+      "limits of human knowledge",
+      "wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e304-d1e170": {
+    "summary": "Henry's determination: an agent sufficient in itself is said without qualification to be capable of an act even when it lacks the instrument, as the eye can see every visible thing though there be no light. Knowing is the proper activity of a human being, and the intellect by its nature is in potency to understand anything if adequately illumined by a light proportioned to each object. A human being can therefore know all beings. Avicenna confirms this in describing the soul's perfection as having the order of the whole universe inscribed in it.",
+    "claims": [
+      "A human being can, absolutely speaking, know all beings, given an intellectual light proportioned to each.",
+      "Lack of the light needed for the act does not take away the intellect's power to know."
+    ],
+    "concepts": [
+      "scope of human knowledge",
+      "intellectual light",
+      "potency of the intellect",
+      "perfection of the soul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e304-d1e209": {
+    "summary": "Reply to the first contrary argument: many things are above human understanding if they are to be reached by the natural light, but nothing is if the intellect is sufficiently illumined by a supernatural light.",
+    "claims": [
+      "With sufficient supernatural light nothing is beyond the reach of the human intellect."
+    ],
+    "concepts": [
+      "supernatural light",
+      "natural light",
+      "limits of human knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e304-d1e146",
+        "vn58an-d1e304-d1e170"
+      ]
+    }
+  },
+  "vn58an-d1e304-d1e218": {
+    "summary": "Reply to the second contrary argument: wisdom is said to recede because the more one searches by natural reason the deeper it proves. Nothing in creatures is unknowable given enough light, and even the highest intelligible can be attained, though not comprehended. The saying holds also of God, for the more he is known the more is seen to remain to be known.",
+    "claims": [
+      "The human being can attain knowledge of God, the highest intelligible, without comprehending him.",
+      "The more God is known, the more is seen to remain unknown."
+    ],
+    "concepts": [
+      "knowledge of God",
+      "attaining and comprehending",
+      "wisdom",
+      "supernatural light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e304-d1e157",
+        "vn58an-d1e304-d1e170"
+      ]
+    }
+  }
+}

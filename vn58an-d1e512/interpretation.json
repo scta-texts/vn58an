@@ -1,0 +1,203 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e512.xml"
+  },
+  "vn58an-d1e512": {
+    "summary": "Should everything be studied in the same way? No, and to think so is the greatest obstacle to knowledge. Method varies with the matter (rough outline in morals, strict demonstration in mathematics), with the purpose of the science, and with the disposition of the inquirer, who starts from what is better known to them and in divine things must be content with a modest guidance.",
+    "claims": [
+      "The method of study must fit the matter, the science and the inquirer.",
+      "Ignorance of the proper method is the greatest obstacle to truth.",
+      "Exact investigation is not to be sought in divine things."
+    ],
+    "concepts": [
+      "method of inquiry",
+      "mode of knowing",
+      "exactness",
+      "better known to us",
+      "subject matter"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e512-d1e110",
+        "vn58an-d1e512-d1e131",
+        "vn58an-d1e512-d1e141",
+        "vn58an-d1e512-d1e150",
+        "vn58an-d1e512-d1e184",
+        "vn58an-d1e512-d1e251",
+        "vn58an-d1e512-d1e262",
+        "vn58an-d1e512-d1e332",
+        "vn58an-d1e512-d1e356"
+      ]
+    }
+  },
+  "vn58an-d1e512-d1e110": {
+    "summary": "First argument that everything should be studied in the same way: a thing should be investigated in the way it is by nature known, since true sciences are discovered and not instituted by human beings; and everything is known in one way, through its causes.",
+    "claims": [],
+    "concepts": [
+      "method of inquiry",
+      "knowledge through causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e512-d1e131": {
+    "summary": "Second argument: what belongs to human beings by nature is the same towards every object, as sight towards colours. The way of inquiry is innate to us, namely to proceed from what is more certain and better known to us.",
+    "claims": [],
+    "concepts": [
+      "method of inquiry",
+      "better known to us",
+      "innate way of knowing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e512-d1e141": {
+    "summary": "Argument to the contrary: one way of study would mean equal exactness in all, which Aristotle rejects when he says that the exactness of mathematics should not be sought in every science.",
+    "claims": [
+      "The exactness of mathematics is not to be sought in every science."
+    ],
+    "concepts": [
+      "exactness",
+      "method of inquiry",
+      "mathematics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e512-d1e150": {
+    "summary": "First part of the determination: to think that everything should be studied in the same way is the greatest obstacle to knowledge, to which all the others Aristotle lists can be reduced. If the way of inquiry were one, the way of knowing would be one and so would certitude, but certitude has been shown to be unequal. As ignorance of the way of knowing is the greatest hindrance, so knowledge of it is the greatest help.",
+    "claims": [
+      "Everything cannot be studied in the same way, because certitude is not the same in everything.",
+      "Not knowing the way proper to a subject is the greatest impediment to finding the truth about it."
+    ],
+    "concepts": [
+      "method of inquiry",
+      "mode of knowing",
+      "degrees of certitude",
+      "impediments to truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e512-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e512-d1e184": {
+    "summary": "Second part of the determination: the way of studying varies by three things: the matter, the character of the science and the disposition of the knower. This paragraph treats the first. By Boethius, one should proceed rationally in natural things, by discipline in mathematics and by intellect in divine things. Moral matters, being uncertain and variable, allow only a rough outline of the truth and probable arguments, while mathematics, whose objects are abstracted in thought from matter and change, demands the greatest exactness; it is as wrong to have the mathematician persuade as to have the orator demonstrate.",
+    "claims": [
+      "The way of studying varies with the matter, the character of the science and the disposition of the knower.",
+      "Morals allow only an outline of the truth, whereas mathematics requires the most exact demonstration."
+    ],
+    "concepts": [
+      "method of inquiry",
+      "subject matter",
+      "Boethius",
+      "exactness",
+      "moral science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e512-d1e150"
+      ]
+    }
+  },
+  "vn58an-d1e512-d1e251": {
+    "summary": "Second ground of difference, the character of the science: the builder and the geometer both ask whether an angle is right, but the builder only as far as it serves the work, by trial and visible signs, the geometer to know what it is in itself, by cause and demonstration.",
+    "claims": [
+      "Sciences may study the same thing in different ways according to their purpose."
+    ],
+    "concepts": [
+      "method of inquiry",
+      "practical and speculative",
+      "geometry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e512-d1e184"
+      ]
+    }
+  },
+  "vn58an-d1e512-d1e262": {
+    "summary": "Third ground of difference, the disposition of the inquirer, who should begin from what is better known to them. Natural things are obscure chiefly on account of their matter, divine things on account of our weakness, so it is a mistake to look for exact investigation in divine matters, where guidance proportioned to us is enough, as Plato says in the Timaeus. The same variety holds for principles: evident in themselves, they may be hidden from us, and are made known by induction, sense, habit, experience or their effects.",
+    "claims": [
+      "Inquiry should begin from what is better known to the inquirer.",
+      "In divine things we should be content with guidance proportioned to us, since they exceed the power of our minds.",
+      "Principles that are not evident to us become known in different ways: by induction, by sense, by habituation, by experience."
+    ],
+    "concepts": [
+      "better known to us",
+      "divine things",
+      "knowledge of principles",
+      "induction",
+      "weakness of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e512-d1e184"
+      ]
+    }
+  },
+  "vn58an-d1e512-d1e332": {
+    "summary": "Reply to the first argument: only things that have causes are known through causes, not first principles. And because causes are often unknown to us, we must often proceed in the opposite order from nature's; since the way to principles and causes differs in different matters, so does the way of study, both on our account and on account of the matter and the science.",
+    "claims": [
+      "Because causes are often unknown to us, inquiry often runs contrary to the order of nature."
+    ],
+    "concepts": [
+      "knowledge through causes",
+      "order of inquiry",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e512-d1e110",
+        "vn58an-d1e512-d1e262"
+      ]
+    }
+  },
+  "vn58an-d1e512-d1e356": {
+    "summary": "Reply to the second argument: proceeding from what is better known to us must always be the chief way, but it takes different forms: in morals from what people commonly do, in natural science from visible effects. The difference often comes from the matter and the condition of the science.",
+    "claims": [
+      "To proceed from what is better known to us is the general rule of inquiry, but its application varies from one science to another."
+    ],
+    "concepts": [
+      "better known to us",
+      "method of inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e512-d1e131",
+        "vn58an-d1e512-d1e262"
+      ]
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e467.xml"
+  },
+  "vn58an-d1e467": {
+    "summary": "Should one study in order to know? Yes: the goal of human life is perfect knowledge of the highest truth, reached only by way of other truths, and these are learned by study. The depth of what is to be known is no ground for despair, and rightly ordered study is itself meritorious.",
+    "claims": [
+      "Study is necessary because it is the way to the highest truth.",
+      "Study with right intention is meritorious."
+    ],
+    "concepts": [
+      "study",
+      "ultimate end",
+      "highest truth",
+      "virtue and knowledge"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e467-d1e110",
+        "vn58an-d1e467-d1e126",
+        "vn58an-d1e467-d1e134",
+        "vn58an-d1e467-d1e141",
+        "vn58an-d1e467-d1e150",
+        "vn58an-d1e467-d1e157",
+        "vn58an-d1e467-d1e193",
+        "vn58an-d1e467-d1e243",
+        "vn58an-d1e467-d1e260",
+        "vn58an-d1e467-d1e271"
+      ]
+    }
+  },
+  "vn58an-d1e467-d1e110": {
+    "summary": "First objection that one should not study in order to know: study is in vain for what cannot be explained, and Ecclesiastes 1 says that all things are too difficult for human beings to explain.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "difficulty of things",
+      "Ecclesiastes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e467-d1e126": {
+    "summary": "Second objection: one should not study what brings matter for sorrow, and whoever adds knowledge adds sorrow (Ecclesiastes 1).",
+    "claims": [],
+    "concepts": [
+      "study",
+      "sorrow",
+      "Ecclesiastes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e467-d1e134": {
+    "summary": "Third objection: one should not study what one cannot find, and Ecclesiastes 3 says that human beings cannot find out the work of God from beginning to end.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "limits of human knowledge",
+      "works of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e467-d1e141": {
+    "summary": "Fourth objection: one should not pursue a lesser good and neglect a greater. Knowledge is a lesser good than life and its good works, which those who study often neglect.",
+    "claims": [],
+    "concepts": [
+      "study",
+      "active life",
+      "order of goods"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e467-d1e150": {
+    "summary": "Argument to the contrary: one should study what is necessary for salvation, and knowledge is so, since Isaiah says that the people were led captive for lack of knowledge.",
+    "claims": [
+      "Knowledge is necessary for salvation."
+    ],
+    "concepts": [
+      "knowledge and salvation",
+      "study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e467-d1e157": {
+    "summary": "Henry's determination: whoever wants to reach a goal must take the road that leads there. The goal of human life is perfect knowledge of the highest truth, which is reached only by going through other truths; and since human beings acquire knowledge only by study and inquiry, they must study. Augustine adds that without knowledge the virtues by which we live rightly cannot be had, and even the Academics, who denied that truth could be found, held that the wise should not cease to look for it.",
+    "claims": [
+      "Human beings must study in order to know, because only through study can they advance to the highest truth, the goal of human life.",
+      "The virtues that govern this life cannot be had without knowledge."
+    ],
+    "concepts": [
+      "study",
+      "ultimate end",
+      "highest truth",
+      "virtue and knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e467-d1e150"
+      ]
+    }
+  },
+  "vn58an-d1e467-d1e193": {
+    "summary": "Reply to the first objection: things cannot be explained fully in this life, for the further one enters into knowledge the deeper it proves, above all in the wisdom that concerns God, whose object is infinite. Origen compares the words of Scripture to a seed that grows into a tree in the hands of a skilled farmer, and counts it no small skill to know that such things exceed our powers. These sayings are meant not to frighten the studious into despair but to rouse the lukewarm and refute the presumptuous who think they know Scripture without labour.",
+    "claims": [
+      "The further one advances in knowledge, above all of God, the deeper it shows itself.",
+      "Scripture's sayings on the difficulty of knowledge are meant to rouse the lukewarm and check the presumptuous, not to deter study."
+    ],
+    "concepts": [
+      "study",
+      "difficulty of things",
+      "depth of Scripture",
+      "infinite knowable",
+      "Origen"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e467-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e467-d1e243": {
+    "summary": "Reply to the second objection: there are two kinds of sorrow. The sorrow of the world, over lost temporal goods, is harmful and is removed by knowledge, not added; sorrow according to God, over sin, is useful and does grow with it, because the more one knows the more one fears God's judgment.",
+    "claims": [
+      "Knowledge removes worldly sorrow and increases the useful sorrow that is according to God."
+    ],
+    "concepts": [
+      "sorrow",
+      "fear of judgment",
+      "knowledge and salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e467-d1e126"
+      ]
+    }
+  },
+  "vn58an-d1e467-d1e260": {
+    "summary": "Reply to the third objection: God's work cannot be found out fully, but study should not be abandoned for that, since one can learn from it much that is useful.",
+    "claims": [
+      "That God's works cannot be fully known is no reason to give up study."
+    ],
+    "concepts": [
+      "study",
+      "works of God",
+      "usefulness of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e467-d1e134"
+      ]
+    }
+  },
+  "vn58an-d1e467-d1e271": {
+    "summary": "Reply to the fourth objection: only vain study neglects the works of life. Study with a rightly ordered intention is itself a work that merits eternal life, since the works of virtue cannot be directed without knowledge; be prudent as serpents by study and simple as doves by right intention.",
+    "claims": [
+      "Study undertaken with right intention is itself meritorious of eternal life."
+    ],
+    "concepts": [
+      "study",
+      "right intention",
+      "merit",
+      "virtue and knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e467-d1e141"
+      ]
+    }
+  }
+}

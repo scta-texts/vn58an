@@ -1,0 +1,171 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e293.xml"
+  },
+  "vn58an-d1e293": {
+    "summary": "Can human beings know non-beings? Absolute non-being, which has no essence in any category, cannot be known except accidentally through being, since being is the first thing known and only what has a species in the soul is knowable. But what merely lacks actual existence can be known, because its quiddity can be conceived without its existence.",
+    "claims": [
+      "Non-being as such is unknowable, because being is the first notion known.",
+      "A possible essence can be known even when the thing does not exist.",
+      "Understanding what a thing is does not include understanding that it exists."
+    ],
+    "concepts": [
+      "non-being",
+      "first known",
+      "essence and existence",
+      "quiddity",
+      "Avicenna"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e293-d1e110",
+        "vn58an-d1e293-d1e119",
+        "vn58an-d1e293-d1e127",
+        "vn58an-d1e293-d1e134",
+        "vn58an-d1e293-d1e154",
+        "vn58an-d1e293-d1e159",
+        "vn58an-d1e293-d1e164",
+        "vn58an-d1e293-d1e209"
+      ]
+    }
+  },
+  "vn58an-d1e293-d1e110": {
+    "summary": "First argument that non-beings can be known: people guard against things that do not yet exist when they suspect harm from them and hope for them when they expect benefit, which would be impossible without knowing them.",
+    "claims": [],
+    "concepts": [
+      "non-being",
+      "foresight",
+      "hope and fear"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e119": {
+    "summary": "Second argument: the prophets foretold things that did not exist and were not going to come about by the course of nature, hence simply non-beings, and yet they knew them.",
+    "claims": [],
+    "concepts": [
+      "non-being",
+      "prophecy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e127": {
+    "summary": "Third argument: eclipses of the sun and moon are predicted before they exist, which would not happen unless non-beings could be known.",
+    "claims": [],
+    "concepts": [
+      "non-being",
+      "prediction",
+      "eclipse"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e134": {
+    "summary": "Fourth argument: by Aristotle one can truly state that what is not is not, and whatever is true is knowable. But the truth of a composite statement is known only by knowing its terms, and here both subject and predicate are non-being, so non-being is known.",
+    "claims": [],
+    "concepts": [
+      "non-being",
+      "true propositions",
+      "knowledge of terms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e154": {
+    "summary": "First argument to the contrary: only what is true is known, and true and being are convertible, so non-being is not known.",
+    "claims": [
+      "Only what is true can be known, and the true is convertible with being."
+    ],
+    "concepts": [
+      "truth and being",
+      "non-being",
+      "convertibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e159": {
+    "summary": "Second argument to the contrary: human knowledge is caused by things, and non-being can be the cause of nothing.",
+    "claims": [
+      "Human knowledge is caused by things."
+    ],
+    "concepts": [
+      "non-being",
+      "cause of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e164": {
+    "summary": "First part of the determination: the intellect becomes what it knows not by containing the thing but by its species, so only what can be in the soul through a species is knowable. Non-being has no species and so, as non-being, cannot be known at all. The first notion known must be that of being, which by Avicenna is impressed on the soul at once and not acquired through anything better known; what lacks the notion of being is by itself unknown, as the infinite is insofar as it is infinite.",
+    "claims": [
+      "Non-being as such cannot be known, because it cannot have a species in the soul.",
+      "The first notion known is that of being, which is not acquired from anything better known."
+    ],
+    "concepts": [
+      "non-being",
+      "first known",
+      "being",
+      "intelligible species",
+      "Avicenna"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e293-d1e209": {
+    "summary": "Second part of the determination: being and non-being are said in many ways. What has no 'certitude' or essence in any category is wholly unknowable, except accidentally, as a privation is known through its possession. But what does not actually exist outside the soul, though it could through matter or through a creating cause, can be known, for its quiddity can be conceived without grasping whether it exists. Henry supports this with Avicenna's example of the future resurrection and Aristotle's remark that what a thing is and that it is are two things, which he takes to mean only a difference of concepts. The arguments on both sides are thereby answered.",
+    "claims": [
+      "What does not actually exist but has an essence and can exist can be known by conceiving its quiddity.",
+      "One can understand what a thing is without understanding whether it exists.",
+      "What has no essence in any category cannot be known except accidentally, through being."
+    ],
+    "concepts": [
+      "non-being",
+      "essence and existence",
+      "being in potency",
+      "quiddity",
+      "privation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e293-d1e164",
+        "vn58an-d1e293-d1e110",
+        "vn58an-d1e293-d1e134",
+        "vn58an-d1e293-d1e154"
+      ]
+    }
+  }
+}

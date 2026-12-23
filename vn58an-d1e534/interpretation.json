@@ -1,0 +1,155 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e534.xml"
+  },
+  "vn58an-d1e534": {
+    "summary": "Should one set a limit to study? In Sacred Scripture no: its object is infinite, and the search goes on until faith gives way to vision, bounded only by the rule of faith. In the other sciences yes: one should study them only as far as they help towards Scripture, lest they consume the time it needs.",
+    "claims": [
+      "The study of Sacred Scripture should never cease in this life.",
+      "The study of other sciences should be limited by their usefulness for Sacred Scripture."
+    ],
+    "concepts": [
+      "limit of study",
+      "Sacred Scripture",
+      "infinite knowable",
+      "moderation in study",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e534-d1e110",
+        "vn58an-d1e534-d1e121",
+        "vn58an-d1e534-d1e134",
+        "vn58an-d1e534-d1e144",
+        "vn58an-d1e534-d1e155",
+        "vn58an-d1e534-d1e409",
+        "vn58an-d1e534-d1e425"
+      ]
+    }
+  },
+  "vn58an-d1e534-d1e110": {
+    "summary": "First argument that one should set a limit to study: the Apostle says not to know more than one ought but to know with sobriety. If study had no limit, one could never know so much as to know more than one ought.",
+    "claims": [],
+    "concepts": [
+      "limit of study",
+      "sobriety"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e534-d1e121": {
+    "summary": "Second argument: Proverbs 23, glossed as concerning knowledge, bids us set a measure to our prudence, which would be needless if study were not to be limited.",
+    "claims": [],
+    "concepts": [
+      "limit of study",
+      "measure of prudence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e534-d1e134": {
+    "summary": "First argument to the contrary: Ecclesiasticus says to receive teaching from youth and find wisdom until old age, that is, never to stop.",
+    "claims": [
+      "The pursuit of wisdom should last until old age."
+    ],
+    "concepts": [
+      "limit of study",
+      "wisdom",
+      "old age"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e534-d1e144": {
+    "summary": "Second argument to the contrary: Augustine says that no age should complain of being kept from the breasts of philosophy.",
+    "claims": [
+      "No age is excluded from the study of philosophy."
+    ],
+    "concepts": [
+      "study of philosophy",
+      "old age",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e534-d1e155": {
+    "summary": "Henry's determination: study should extend as far as knowledge of the science's subject can be had, and here Sacred Scripture differs from the other sciences. In Scripture one advances by faith towards seeing its object in the life to come, and since what is to be known there is infinite, study should have no limit in this life; the more one finds, the more one sees remains to be found. Augustine, Origen (Abraham's late marriage to Keturah, Isaac at the well of vision) and Hilary support this, and old age excludes no one. In the other sciences a limit must be set, as they are useful only insofar as they help towards Scripture: lingering in them uses up the time needed for it, though God permits the curious to stay there lest they fall into worse.",
+    "claims": [
+      "The study of Sacred Scripture has no limit in this life, because its object is infinite.",
+      "Study of the other sciences must be limited to what helps progress in Sacred Scripture.",
+      "No age is too late to learn what is necessary."
+    ],
+    "concepts": [
+      "limit of study",
+      "Sacred Scripture",
+      "infinite knowable",
+      "seeking and finding",
+      "moderation in study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e534-d1e134",
+        "vn58an-d1e534-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e534-d1e409": {
+    "summary": "Reply to the first argument: one ought always to know more, yet not more than one ought. Setting a measure to our prudence means seeking always piously, according to the rule of faith, and not overstepping the bounds set by our fathers or raising the mind's eye to riches of divinity one cannot have.",
+    "claims": [
+      "The measure to be set on the study of divine things is the rule of faith, not an end to inquiry."
+    ],
+    "concepts": [
+      "rule of faith",
+      "sobriety",
+      "measure of prudence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e534-d1e110",
+        "vn58an-d1e534-d1e121",
+        "vn58an-d1e534-d1e155"
+      ]
+    }
+  },
+  "vn58an-d1e534-d1e425": {
+    "summary": "Reply to the second argument: the answer to the first also settles it.",
+    "claims": [],
+    "concepts": [
+      "measure of prudence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e534-d1e121",
+        "vn58an-d1e534-d1e409"
+      ]
+    }
+  }
+}

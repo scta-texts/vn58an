@@ -1,0 +1,209 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:37Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e892.xml"
+  },
+  "vn58an-d1e892": {
+    "summary": "Asks whether Scripture or natural reason is to be believed more. In itself Scripture always is. For the believer, evident reasoning cannot be overruled, so a letter contrary to it must be reinterpreted; but such evidence is very rare, and against merely probable reasoning Scripture always prevails. Reason persuades us that Scripture is worth believing, but is not the sufficient cause of belief.",
+    "claims": [
+      "In itself Scripture is to be believed more than any natural reason.",
+      "Evident reason shows when the letter of Scripture has been misunderstood.",
+      "Scripture is always to be preferred to reasoning that is only probable.",
+      "Reason leads to belief in Scripture as persuasion, not as proof."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "natural reason",
+      "evidence",
+      "reasonableness of belief",
+      "mystical sense"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e892-d1e110",
+        "vn58an-d1e892-d1e127",
+        "vn58an-d1e892-d1e141",
+        "vn58an-d1e892-d1e153",
+        "vn58an-d1e892-d1e162",
+        "vn58an-d1e892-d1e196",
+        "vn58an-d1e892-d1e238",
+        "vn58an-d1e892-d1e304",
+        "vn58an-d1e892-d1e569"
+      ]
+    }
+  },
+  "vn58an-d1e892-d1e110": {
+    "summary": "First argument for Scripture over reason: Augustine puts the authority of Scripture above all insight of the human mind, on which all our reasoning rests.",
+    "claims": [],
+    "concepts": [
+      "authority of Scripture",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e892-d1e127": {
+    "summary": "Second argument for Scripture: what has the more certain judgment of truth is to be believed more. Scripture's certainty comes from agreement with the divine intellect, which cannot err, reason's from agreement with the human intellect, which can.",
+    "claims": [],
+    "concepts": [
+      "certainty",
+      "authority of Scripture",
+      "divine intellect",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e892-d1e141": {
+    "summary": "First argument to the contrary, for reason: testimony is believed only as far as it makes the truth of a thing clear, and reason does this more than authority, since we know by reason but only believe on authority.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "authority",
+      "knowledge and belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e892-d1e153": {
+    "summary": "Second argument to the contrary: no one believes an authority unless reason persuades him that it is reasonable to do so. Reason is therefore the cause of the belief and is itself to be believed more.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "authority",
+      "reasonableness of belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e892-d1e162": {
+    "summary": "Opens the determination by contrasting the two: authority as such demands only belief, while reason forms understanding. Right reason and faith agree wherever they concern the same thing, and it is reasonable to believe both. The question is therefore which to hold to when, through our ignorance or weakness, they seem to disagree, and to which more assent is due when they agree.",
+    "claims": [
+      "Authority as such demands belief, whereas reason as such produces understanding.",
+      "Right reason and faith wholly agree when they concern the same thing."
+    ],
+    "concepts": [
+      "authority",
+      "natural reason",
+      "faith and reason",
+      "understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e892-d1e110",
+        "vn58an-d1e892-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e892-d1e196": {
+    "summary": "Distinguishes the sides of the question. In itself Scripture is always to be believed more, since divine truth infinitely exceeds human reason. For the believer it depends on what he is persuaded of. If reason shows a truth so evidently that it cannot be doubted, nothing prevails against it; if the letter of Scripture seems contrary, it has been badly understood, and another sense must be sought, without denying that the letter contains truth.",
+    "claims": [
+      "In itself the authority of Scripture is to be believed more than any natural reason.",
+      "Reasoning that shows a truth evidently, beyond doubt, must be founded in truth and cannot be overruled.",
+      "If the letter of Scripture seems contrary to evident reason, it has been misunderstood and another sense must be sought."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "evidence",
+      "natural reason",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e892-d1e110",
+        "vn58an-d1e892-d1e127",
+        "vn58an-d1e892-d1e141"
+      ]
+    }
+  },
+  "vn58an-d1e892-d1e238": {
+    "summary": "Takes the case where the letter agrees with evident reason. One convinced that divine authority is present in Scripture should believe on that authority more than by reason; one not yet convinced should follow reason, which shows the truth more evidently than any authority. Augustine told the Manichaeans just this: truth shown beyond doubt would outweigh everything that held him in the Church, but a mere promise of it would not. Hence some opinions are not judged contrary to faith until certain reason shows them false, and then the error lay in human ignorance, not in Scripture.",
+    "claims": [
+      "Someone convinced of Scripture's divine authority should believe it more than natural reason, even where they agree.",
+      "Someone not yet convinced of that authority should trust evident reason more than any scripture.",
+      "An opinion can be held as not contrary to faith until it is refuted by certain truth."
+    ],
+    "concepts": [
+      "evidence",
+      "authority of Scripture",
+      "natural reason",
+      "Manichaeism",
+      "error in faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e892-d1e196"
+      ]
+    }
+  },
+  "vn58an-d1e892-d1e304": {
+    "summary": "Completes the determination at length. Reasoning of such evidence is extremely hard or impossible to reach, even about beliefs within reason's scope. Where it is had against the letter, as with the earth resting on the waters, a mystical sense must be sought. Where reasoning is only probable, Scripture is always to be preferred, since God cannot err and one's own mind can; arguments about what purely exceeds reason are of this kind, and clear truth about it is reserved for the life to come. Those who profess Christianity but set their philosophical arguments against what the Church holds from Scripture, claiming that Scripture is misunderstood, are rash and rank as heretics.",
+    "claims": [
+      "Against probable reasoning that does not show evident truth, the authority of Scripture is always to be preferred.",
+      "No argument can show in this life the clear truth of beliefs that exceed natural reason.",
+      "A believer must accept Scripture according to the expositions of the Church and its catholic interpreters, and may not oppose it with human reasoning."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "evidence",
+      "probable reasoning",
+      "mystical sense",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e892-d1e196",
+        "vn58an-d1e892-d1e238"
+      ]
+    }
+  },
+  "vn58an-d1e892-d1e569": {
+    "summary": "Answers the last argument, that Scripture is believed only because of reason. Reasons brought to prove what Scripture says are not why it is believed; rather Scripture is the rule of all reason. Reasons for believing Scripture's authority are not a sufficient cause that proves one ought to believe, but persuasions that lead to it, without which no one would believe any article. Since the rule 'if the one, then the other more so' holds only of causes in themselves, it does not follow that reason is believed more; once a believer, one trusts Scripture's authority above whatever persuaded one to believe.",
+    "claims": [
+      "Reason leads to belief in Scripture as a persuasion, not as a sufficient cause that proves it must be believed.",
+      "No one would believe an article of faith unless some reason made it seem reasonable to believe.",
+      "The believer trusts the authority of Scripture more than the persuasion that led him to believe."
+    ],
+    "concepts": [
+      "reasonableness of belief",
+      "persuasion",
+      "authority of Scripture",
+      "faith and reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e892-d1e153"
+      ]
+    }
+  }
+}

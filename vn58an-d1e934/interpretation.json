@@ -1,0 +1,211 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e934.xml"
+  },
+  "vn58an-d1e934": {
+    "summary": "Asks whether a woman can be a teacher of theology. The question concerns right, not ability, since anyone who knows can in fact teach. Henry denies women the office of public teaching, on grounds drawn from Paul and from his view of their sex, but allows them to teach privately as a kindness, and publicly where special grace is given.",
+    "claims": [
+      "A woman cannot teach theology by office.",
+      "A woman of sound doctrine may teach privately, chiefly other women.",
+      "Special grace, which takes no account of sex, can permit a woman to teach publicly."
+    ],
+    "concepts": [
+      "women teachers",
+      "teaching by office",
+      "teaching as a kindness",
+      "special grace",
+      "prophecy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e934-d1e110",
+        "vn58an-d1e934-d1e119",
+        "vn58an-d1e934-d1e131",
+        "vn58an-d1e934-d1e140",
+        "vn58an-d1e934-d1e145",
+        "vn58an-d1e934-d1e178",
+        "vn58an-d1e934-d1e226",
+        "vn58an-d1e934-d1e266",
+        "vn58an-d1e934-d1e280",
+        "vn58an-d1e934-d1e298"
+      ]
+    }
+  },
+  "vn58an-d1e934-d1e110": {
+    "summary": "First argument that a woman can teach theology: in Proverbs Solomon says that he was an only child before his mother and 'taught me', and what was taught belonged to this science.",
+    "claims": [],
+    "concepts": [
+      "women teachers",
+      "teacher of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e934-d1e119": {
+    "summary": "Second argument: prophesying is no lesser grace than teaching and includes teaching publicly what is revealed, and women were granted prophecy, such as Miriam, Deborah, Huldah and Anna.",
+    "claims": [],
+    "concepts": [
+      "women teachers",
+      "prophecy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e934-d1e131": {
+    "summary": "Third argument: each should minister the grace received, and women sometimes receive the grace of this science, which they can minister only by teaching. Mary and Martha received the gift of tongues with the apostles and are said to have taught and preached publicly.",
+    "claims": [],
+    "concepts": [
+      "women teachers",
+      "grace",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e934-d1e140": {
+    "summary": "Argument to the contrary: Paul's 'I do not permit a woman to teach' (1 Timothy 2).",
+    "claims": [],
+    "concepts": [
+      "women teachers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e934-d1e145": {
+    "summary": "Begins the determination, and sets the terms for the following questions. The first question asked who has the power in fact to teach; these ask who has the right. In fact anyone who knows can teach, man or woman, old or young, religious or secular, cleric or lay. By right one may teach by office or as a free kindness; teaching by office requires steadfastness in the truth, effective performance, authority and lively speech, which match Christ's images of light, city, lamp and salt.",
+    "claims": [
+      "Anyone who knows something can in fact teach it, whatever their sex, age or state.",
+      "Teaching by office requires steadfastness, effective performance, authority and lively speech."
+    ],
+    "concepts": [
+      "teaching by office",
+      "teaching as a kindness",
+      "authority to teach",
+      "teacher of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e934-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e934-d1e178": {
+    "summary": "Henry's denial that a woman may teach theology by office. He holds that the opposites of the four requirements are found in women: they are easily led from the truth, too weak for public work, subject to another's authority, and their speech incites to sin rather than mortifying it. He supports each point from Paul, Genesis and the glosses.",
+    "claims": [
+      "A woman cannot be a teacher of theology by office."
+    ],
+    "concepts": [
+      "women teachers",
+      "teaching by office",
+      "authority to teach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e934-d1e140",
+        "vn58an-d1e934-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e934-d1e226": {
+    "summary": "Allows women to teach as a kindness, out of charity, if their doctrine is sound: privately, not publicly before the Church, and other women and girls rather than men. An exception is a woman with special grace, such as the Virgin Mary, who, Augustine says, taught the apostles many things that she knew more deeply than they, by experience as well as knowledge.",
+    "claims": [
+      "A woman of sound doctrine may teach privately as a kindness, chiefly other women and girls.",
+      "A woman endowed with special grace may teach men, as the Virgin Mary taught the apostles."
+    ],
+    "concepts": [
+      "women teachers",
+      "teaching as a kindness",
+      "Virgin Mary",
+      "special grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e934-d1e145",
+        "vn58an-d1e934-d1e178"
+      ]
+    }
+  },
+  "vn58an-d1e934-d1e266": {
+    "summary": "Reply to the first argument: a mother's instruction of her young son was private teaching, which is allowed. A better answer is that the subject of 'taught' is not the mother but the father, as the interlinear gloss says.",
+    "claims": [
+      "A mother may teach her young son privately."
+    ],
+    "concepts": [
+      "women teachers",
+      "private teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e934-d1e110",
+        "vn58an-d1e934-d1e226"
+      ]
+    }
+  },
+  "vn58an-d1e934-d1e280": {
+    "summary": "Reply to the second argument: prophecy was given to women for private, not public, instruction. If a woman teaches men by it, that comes from a special grace that takes no account of the sexes, whereas to men it is given for public instruction.",
+    "claims": [
+      "Prophecy was given to women for private instruction, except by special grace."
+    ],
+    "concepts": [
+      "prophecy",
+      "women teachers",
+      "special grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e934-d1e119"
+      ]
+    }
+  },
+  "vn58an-d1e934-d1e298": {
+    "summary": "Reply to the third argument: each should minister the grace received in the fitting way, women privately and men publicly. When special grace is given a woman to preach publicly she may, since grace takes no account of sex; so women prophesied in the Old Testament, to shame men who had become effeminate, and Martha, Mary and Philip's daughters preached or prophesied in the early Church because the harvest was great and the labourers few.",
+    "claims": [
+      "If special grace is given to a woman to preach publicly, she may do so, because grace takes no account of the difference of the sexes."
+    ],
+    "concepts": [
+      "women teachers",
+      "special grace",
+      "preaching",
+      "prophecy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e934-d1e131",
+        "vn58an-d1e934-d1e226"
+      ]
+    }
+  }
+}

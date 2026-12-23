@@ -1,0 +1,152 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1114.xml"
+  },
+  "vn58an-d1e1114": {
+    "summary": "Asks whether theology can be learned by man. It can, because the articles of faith, assented to in the light of faith, serve as first principles from which study goes on to further beliefs and to understanding. Nature alone would not be enough, but God's gift does not make study useless.",
+    "claims": [
+      "Man can learn theology, starting from the articles of faith known in the light of faith.",
+      "The articles serve in theology as first principles do in other sciences.",
+      "Natural powers alone do not suffice for learning theology."
+    ],
+    "concepts": [
+      "learning theology",
+      "principles of theology",
+      "articles of faith",
+      "light of faith",
+      "study"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1114-d1e110",
+        "vn58an-d1e1114-d1e121",
+        "vn58an-d1e1114-d1e138",
+        "vn58an-d1e1114-d1e145",
+        "vn58an-d1e1114-d1e150",
+        "vn58an-d1e1114-d1e189",
+        "vn58an-d1e1114-d1e200"
+      ]
+    }
+  },
+  "vn58an-d1e1114-d1e110": {
+    "summary": "First objection that man cannot learn theology: a learner must already have some knowledge of what he is to learn, but before learning man has nothing of this science, since it is wholly supernatural.",
+    "claims": [],
+    "concepts": [
+      "learning theology",
+      "prior knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1114-d1e121": {
+    "summary": "Second objection: in every science the principles are more knowable than what follows from them. The first principles of theology, the first things to be believed, cannot be known by any human effort but only by God's gift, so neither can the rest be learned.",
+    "claims": [],
+    "concepts": [
+      "principles of theology",
+      "learning theology",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1114-d1e138": {
+    "summary": "First argument to the contrary: in Deuteronomy God tells Israel to learn his ceremonies and judgments, and to learn these is to learn this science.",
+    "claims": [],
+    "concepts": [
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1114-d1e145": {
+    "summary": "Second argument to the contrary: David says in the Psalms that he learned the judgments of God's justice.",
+    "claims": [],
+    "concepts": [
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1114-d1e150": {
+    "summary": "Henry's determination. To learn is to go on by study from what is already known to further things. In theology the first things known are the articles, which someone with the light of faith knows to be true and assents to as soon as they are proposed, as first principles of the speculative sciences are known in the light of natural reason. From them he can investigate what follows, by himself or with a teacher. The view that one should not study Scripture but only wait for God to give understanding was rejected earlier; if learning were impossible, the desire to study would be in vain.",
+    "claims": [
+      "The articles of faith are the first principles of theology, known to be true in the light of faith as first principles of other sciences are in the light of reason.",
+      "Man can learn theology by proceeding through study from the articles of faith to further knowledge.",
+      "Understanding of Scripture is to be sought by study and not only awaited as God's gift."
+    ],
+    "concepts": [
+      "principles of theology",
+      "articles of faith",
+      "light of faith",
+      "learning theology",
+      "study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1114-d1e110",
+        "vn58an-d1e1114-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e1114-d1e189": {
+    "summary": "Reply to the first objection: man has nothing of this science by natural knowledge, but by the light of faith he assents to the first articles before he learns anything further, and from them he can investigate more or study to understand them.",
+    "claims": [
+      "The learner's prior knowledge in theology is his assent to the first articles by the light of faith."
+    ],
+    "concepts": [
+      "prior knowledge",
+      "light of faith",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1114-d1e110",
+        "vn58an-d1e1114-d1e150"
+      ]
+    }
+  },
+  "vn58an-d1e1114-d1e200": {
+    "summary": "Reply to the second objection: by his natural powers alone man cannot know the first things to be believed or learn this science, but helped by the gift of faith his intellect assents to them, and he can be led on to investigate further beliefs or to understand what he already believes.",
+    "claims": [
+      "Helped by the light of faith, man can go on to further beliefs and to an understanding of what he believes."
+    ],
+    "concepts": [
+      "principles of theology",
+      "light of faith",
+      "understanding of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1114-d1e121",
+        "vn58an-d1e1114-d1e150"
+      ]
+    }
+  }
+}

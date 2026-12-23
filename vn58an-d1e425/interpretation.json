@@ -1,0 +1,140 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:01Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e425.xml"
+  },
+  "vn58an-d1e425": {
+    "summary": "Do human beings desire to know each thing equally? No. Both the one who desires (through the order of the intellect, what they already know, custom and temperament) and the thing desired (through its priority and clarity) make the desire unequal.",
+    "claims": [
+      "The desire to know is unequal toward different knowables.",
+      "Differences of temperament and custom draw people to different sciences.",
+      "What is clearer and prior is by nature desired more."
+    ],
+    "concepts": [
+      "degrees of desire",
+      "aptitude for the sciences",
+      "bodily temperament",
+      "clarity of truth"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e425-d1e110",
+        "vn58an-d1e425-d1e123",
+        "vn58an-d1e425-d1e131",
+        "vn58an-d1e425-d1e140",
+        "vn58an-d1e425-d1e205",
+        "vn58an-d1e425-d1e212"
+      ]
+    }
+  },
+  "vn58an-d1e425-d1e110": {
+    "summary": "First objection, that one desires to know each thing equally: people desire equally what they are indifferent to, and they are indifferent to every knowable because they have natural knowledge of none.",
+    "claims": [],
+    "concepts": [
+      "indifference",
+      "degrees of desire",
+      "innate knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e425-d1e123": {
+    "summary": "Second objection: where the ground of desire is one, the desire is equal, and everything the intellect desires to know it desires under one aspect, that of the true.",
+    "claims": [],
+    "concepts": [
+      "aspect of the true",
+      "degrees of desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e425-d1e131": {
+    "summary": "Argument to the contrary: the desire to know stands to the true as the desire to enjoy stands to the good, and we do not desire to enjoy every good equally.",
+    "claims": [
+      "As not all goods are equally desired, neither are all truths."
+    ],
+    "concepts": [
+      "the true and the good",
+      "enjoyment",
+      "degrees of desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e425-d1e140": {
+    "summary": "Henry's determination: desire follows both the disposition of the one who desires and the quality of the thing desired, and both vary. On the side of the soul, natural appetite inclines first to what is by nature known earlier and more clearly, above all first principles, and cognitive appetite to what one already knows more of or is used to hearing. On the side of the body, different dominant powers fit people for different sciences: strong senses for natural science, imagination for mathematics, estimation for law and morals, the cogitative power for logic, and the intellective, from a well-tempered body, for divine things. On the side of the objects, clearer truths attract more, so that people trained in philosophy make no progress in law, whose truths they find crude.",
+    "claims": [
+      "No one desires to know all things equally, because both the knower's dispositions and the objects differ.",
+      "Natural appetite goes first to what is known earlier and more clearly, such as first principles.",
+      "Bodily temperament makes different people apt for, and desirous of, different sciences."
+    ],
+    "concepts": [
+      "degrees of desire",
+      "bodily temperament",
+      "aptitude for the sciences",
+      "clarity of truth",
+      "custom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e425-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e425-d1e205": {
+    "summary": "Reply to the first objection: people are indifferent to all knowables in that they have no knowledge by nature, but not in the sense that they are equally inclined by appetite to each.",
+    "claims": [
+      "Lack of innate knowledge does not imply equal inclination to every knowable."
+    ],
+    "concepts": [
+      "indifference",
+      "inclination",
+      "innate knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e425-d1e110",
+        "vn58an-d1e425-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e425-d1e212": {
+    "summary": "Reply to the second objection: everything is desired under the aspect of the true, but that aspect is found differently in different knowables, which therefore move the appetite differently.",
+    "claims": [
+      "The aspect of the true is found in different degrees in different knowables, and so moves desire unequally."
+    ],
+    "concepts": [
+      "aspect of the true",
+      "degrees of desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e425-d1e123",
+        "vn58an-d1e425-d1e140"
+      ]
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e489.xml"
+  },
+  "vn58an-d1e489": {
+    "summary": "Should one study what lies above the philosophical sciences? Yes, as regards what is known by faith. Open vision of divine things is merited, not studied; but the articles of faith work like first principles, from which other matters of belief can be investigated, and what is believed must also be brought to understanding. Both are done by natural reason aided by a supernatural light.",
+    "claims": [
+      "Matters of faith are to be studied, both to derive further objects of belief and to understand what is believed.",
+      "The articles of faith serve as first principles in the study of what is above philosophy.",
+      "Natural reason needs a higher light in order to understand what faith holds."
+    ],
+    "concepts": [
+      "study of supernatural things",
+      "light of faith",
+      "articles of faith",
+      "understanding of faith",
+      "theology as a science"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e489-d1e110",
+        "vn58an-d1e489-d1e123",
+        "vn58an-d1e489-d1e133",
+        "vn58an-d1e489-d1e142",
+        "vn58an-d1e489-d1e253",
+        "vn58an-d1e489-d1e415",
+        "vn58an-d1e489-d1e435"
+      ]
+    }
+  },
+  "vn58an-d1e489-d1e110": {
+    "summary": "First objection that one should not study what is above the philosophical sciences: Ecclesiasticus forbids seeking what is higher and stronger than oneself, and such things exceed the powers of natural reason.",
+    "claims": [],
+    "concepts": [
+      "study of supernatural things",
+      "limits of natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e489-d1e123": {
+    "summary": "Second objection: Christ told the disciples not to think about how or what they should speak, and this concerned matters of faith. What is to be awaited as a gift of the Holy Spirit is not to be sought by study.",
+    "claims": [],
+    "concepts": [
+      "gift of the Holy Spirit",
+      "study of supernatural things",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e489-d1e133": {
+    "summary": "Argument to the contrary: Ezra prepared his heart to investigate the law of the Lord, which he could do only by study, and that law concerns what is above the philosophical sciences. The gloss on Wisdom 6 also says that wisdom is to be studied in the present life.",
+    "claims": [
+      "The law of God, which is above the philosophical sciences, is to be investigated by study."
+    ],
+    "concepts": [
+      "law of God",
+      "study of supernatural things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e489-d1e142": {
+    "summary": "First part of the determination. With Augustine, Henry calls it an error and a tempting of God to say that Scripture's meaning is only to be awaited from God and not studied. There are three ways of knowing: natural things in a natural way, by philosophy; supernatural things in a supernatural way, by the open vision of God and angels, which is not to be sought by study but merited; and supernatural things in a natural way, by faith, whose knowledge comes from an infused light but through sensible likenesses. This third kind should be studied. As the first principles are to philosophical conclusions, so are the first articles of faith to later matters of belief: no one can study these before accepting the first by the light of faith, but from them one can go on to investigate others, as Paul proves our resurrection from Christ's.",
+    "claims": [
+      "To hold that what is above philosophy should not be studied is an error and a tempting of God.",
+      "The first objects of belief are related to later ones as the first principles of philosophy are to its conclusions.",
+      "By the light of faith one can investigate what is potentially contained in the first articles of belief."
+    ],
+    "concepts": [
+      "light of faith",
+      "articles of faith",
+      "study of supernatural things",
+      "threefold mode of knowing",
+      "theology as a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e489-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e489-d1e253": {
+    "summary": "Second part of the determination: one must also study so that what is believed may be understood, not by the powers of natural reason alone, which led the philosophers astray, but by reason helped by a supernatural light. Understanding ('reading within') brings out what lies hidden under signs, and is solid food compared with the milk of simple faith; Chrysostom likens it to chewing the word. Truths hidden under the objects of belief have no natural connection with the signs that show them, so that reason alone can see that a corrupted woman can give birth but only a higher light that a virgin can. The believer should first learn what to believe and then how to understand it, purifying affection by good works as well as exercising the intellect.",
+    "claims": [
+      "Believers should study so as to understand what they believe.",
+      "Understanding what is believed requires natural reason aided by a supernatural light, not natural reason alone.",
+      "The study of what is believed requires the purification of affection by good works as well as the exercise of the intellect."
+    ],
+    "concepts": [
+      "understanding of faith",
+      "supernatural light",
+      "faith and understanding",
+      "grace and study",
+      "Chrysostom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e489-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e489-d1e415": {
+    "summary": "Reply to the first objection: what exceeds the light of natural reason is higher than a human being as such, and what exceeds the light of faith is higher than a believer as such. Those who tried to go beyond the bounds of philosophy or of Catholic teaching fell into error; but this does not apply to those who seek knowledge of divine things in pious faith, not presuming on their natural powers.",
+    "claims": [
+      "What exceeds natural reason is above human beings as such, but not above believers insofar as it falls under the light of faith."
+    ],
+    "concepts": [
+      "light of faith",
+      "limits of natural reason",
+      "presumption",
+      "pious inquiry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e489-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e489-d1e435": {
+    "summary": "Reply to the second objection, from Augustine: the Gospel's words apply to the moment of speaking, when there is no time to deliberate. In the time for deliberation one must study hard, doing what is in one's power, so as to be ready. To say that teaching rules are unnecessary because the Spirit teaches would be like saying that prayer is unnecessary because the Father already knows our needs.",
+    "claims": [
+      "Reliance on the Holy Spirit when speaking does not dispense from study beforehand."
+    ],
+    "concepts": [
+      "preparation for preaching",
+      "gift of the Holy Spirit",
+      "study of supernatural things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e489-d1e123"
+      ]
+    }
+  }
+}

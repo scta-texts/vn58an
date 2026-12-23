@@ -1,0 +1,182 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1181.xml"
+  },
+  "vn58an-d1e1181": {
+    "summary": "Asks whether faith remains with the understanding gained by studying theology. Against the common view that nothing is both believed and understood by the same person, Henry distinguishes understanding from vision. Vision removes faith, but understanding in this life, through species and true reasoning, stays partly obscure, so faith persists beneath it as its foundation until glory. Faith differs from opinion because it is certain.",
+    "claims": [
+      "Faith and understanding of the same thing can exist together in the same person in this life.",
+      "Only vision, not understanding, removes faith.",
+      "Faith is as certain as science that its object cannot be otherwise, though it is obscure."
+    ],
+    "concepts": [
+      "faith and understanding",
+      "understanding and vision",
+      "obscurity of faith",
+      "certainty of faith",
+      "opinion and science"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1181-d1e110",
+        "vn58an-d1e1181-d1e127",
+        "vn58an-d1e1181-d1e137",
+        "vn58an-d1e1181-d1e151",
+        "vn58an-d1e1181-d1e197",
+        "vn58an-d1e1181-d1e277",
+        "vn58an-d1e1181-d1e547",
+        "vn58an-d1e1181-d1e560"
+      ]
+    }
+  },
+  "vn58an-d1e1181-d1e110": {
+    "summary": "First objection, that faith and understanding cannot exist together about the same thing in the same person: what we understand we grasp without obscurity, and faith is never without obscurity.",
+    "claims": [],
+    "concepts": [
+      "faith and understanding",
+      "obscurity of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1181-d1e127": {
+    "summary": "Second objection: faith stands to supernatural understanding as opinion to natural understanding, a way to it. Aristotle says that the same person cannot have both science and opinion about the same thing, so neither can he have both faith and understanding.",
+    "claims": [],
+    "concepts": [
+      "faith and understanding",
+      "opinion and science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1181-d1e137": {
+    "summary": "Argument to the contrary: Augustine says that the carnal and the spiritual receive the same thing by faith, but do not grasp it equally with the mind; the spiritual also knew what the carnal only believed.",
+    "claims": [],
+    "concepts": [
+      "faith and understanding",
+      "spiritual and carnal believers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1181-d1e151": {
+    "summary": "Reports a customary view that Henry will reject. Faith is of things absent, accepted on another's testimony; understanding or science is of what is present to the mind, accepted on its own testimony, so nothing can be both believed and understood by the same person. Its defenders distinguish what is believable without qualification, such as the Trinity, which can never be understood in this life, from what is believable only for some people, such as God's unity, which one person can know by reason and another believe, though not the same person at once.",
+    "claims": [],
+    "concepts": [
+      "faith and understanding",
+      "objects of belief",
+      "science",
+      "testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1181-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1181-d1e197": {
+    "summary": "Criticizes that view for taking understanding to be vision. Vision is of a thing present in itself, wholly clear, and cannot exist with faith: it removes faith, as a habit in the blessed and as an act in those in rapture. Understanding proper is of a thing present only through its own or another's species, as a geometer knows figures in their absence, and depends on true reasoning and not on evidence of the thing's presence. Our understanding of divine things, through others' species, is not fully clear, so it admits some of faith's obscurity, and one person can have both about the same thing.",
+    "claims": [
+      "Vision of a thing removes faith about it, but understanding does not.",
+      "Understanding in the proper sense knows a thing through a species and by true reasoning, not by the presence of the thing.",
+      "The same person can both believe and understand the same matter of faith."
+    ],
+    "concepts": [
+      "faith and understanding",
+      "understanding and vision",
+      "intelligible species",
+      "evidence",
+      "rapture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1181-d1e151",
+        "vn58an-d1e1181-d1e137"
+      ]
+    }
+  },
+  "vn58an-d1e1181-d1e277": {
+    "summary": "Works out the answer at length. Complete and clear understanding, which is vision, removes faith, but is not had in this life. Incomplete understanding exists with faith, though not in the same respect: as at dawn the air is both light and dark, faith remains for what is still obscure and understanding is had of what is clear. As understanding grows faith's obscurity lessens, but it is never removed before the vision of glory. Faith is thus to understanding as a foundation to a building, not as milk to solid food, since the foundation stays. Henry finds the view that beliefs must be held by faith alone, with no understanding to be expected in this life, very harmful.",
+    "claims": [
+      "Incomplete understanding of what is believed exists together with faith, understanding of what is clear and faith of what remains obscure.",
+      "As understanding grows in this life faith's obscurity diminishes, but it is removed only in the vision of glory.",
+      "Faith is the lasting foundation of all understanding of divine things in this life."
+    ],
+    "concepts": [
+      "faith and understanding",
+      "understanding and vision",
+      "obscurity of faith",
+      "foundation of understanding",
+      "growth in knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1181-d1e197",
+        "vn58an-d1e1181-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e1181-d1e547": {
+    "summary": "Reply to the first objection: faith and understanding exclude each other when each is pure and at its extreme, but short of that partial obscurity and partial clarity can exist together.",
+    "claims": [
+      "Faith and understanding exclude each other only at their extremes."
+    ],
+    "concepts": [
+      "faith and understanding",
+      "obscurity of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1181-d1e110",
+        "vn58an-d1e1181-d1e277"
+      ]
+    }
+  },
+  "vn58an-d1e1181-d1e560": {
+    "summary": "Reply to the second objection: the comparison with opinion holds for obscurity and clarity, but not for certainty. Opinion holds that a thing could be otherwise and science that it could not, which are contradictory and have no middle; faith, by its certainty, however obscure, also holds that the thing cannot be otherwise. Faith and science are therefore opposed only as obscure and clear, contraries that can meet in a middle, and so can exist together.",
+    "claims": [
+      "Faith, although obscure, holds its object with certainty as incapable of being otherwise.",
+      "Science and opinion are opposed as contradictories, but faith and understanding only as contraries with a middle, so they can exist together."
+    ],
+    "concepts": [
+      "certainty of faith",
+      "opinion and science",
+      "faith and understanding",
+      "contraries and contradictories"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1181-d1e127",
+        "vn58an-d1e1181-d1e277"
+      ]
+    }
+  }
+}

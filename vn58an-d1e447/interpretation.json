@@ -1,0 +1,226 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:01Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e447.xml"
+  },
+  "vn58an-d1e447": {
+    "summary": "Is everything else desired for the sake of what human beings principally desire to know? Yes. Every truth is an impression of the first truth, so it moves desire only by its likeness and serves as a step towards it. Philosophical contemplation is itself ordered to a higher one, and desire rests only in knowing the highest truth and enjoying the highest good.",
+    "claims": [
+      "All other knowledge is desired as a step towards the first truth.",
+      "The first truth calls the intellect to itself in every other truth.",
+      "Philosophical contemplation is not the ultimate end of human knowledge."
+    ],
+    "concepts": [
+      "first truth",
+      "ultimate end",
+      "ascent to God",
+      "participation",
+      "contemplation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e447-d1e110",
+        "vn58an-d1e447-d1e121",
+        "vn58an-d1e447-d1e131",
+        "vn58an-d1e447-d1e142",
+        "vn58an-d1e447-d1e147",
+        "vn58an-d1e447-d1e160",
+        "vn58an-d1e447-d1e206",
+        "vn58an-d1e447-d1e235",
+        "vn58an-d1e447-d1e261",
+        "vn58an-d1e447-d1e270",
+        "vn58an-d1e447-d1e284"
+      ]
+    }
+  },
+  "vn58an-d1e447-d1e110": {
+    "summary": "First objection, that other things are not desired for the sake of the principal knowable: what is first and perfectly knowable needs nothing else to be known, whereas other things need it.",
+    "claims": [],
+    "concepts": [
+      "first truth",
+      "order of knowables"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e447-d1e121": {
+    "summary": "Second objection: people desire to know many things that tend to their damnation, which cannot be desired for the sake of a knowable ordered to everyone's salvation.",
+    "claims": [],
+    "concepts": [
+      "harmful knowledge",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e447-d1e131": {
+    "summary": "Third objection: by Aristotle speculative science is for its own sake, so it is not desired for the sake of this knowable.",
+    "claims": [],
+    "concepts": [
+      "speculative science",
+      "knowledge for its own sake"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e447-d1e142": {
+    "summary": "Fourth objection: people desire to know many things without thinking of the principal knowable.",
+    "claims": [],
+    "concepts": [
+      "implicit desire",
+      "first truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e447-d1e147": {
+    "summary": "Argument to the contrary: by Augustine the end is that for whose sake other things are loved, and hence desired. The first knowable is the end of human knowledge, so all else is desired for it.",
+    "claims": [
+      "The first truth is the end of human knowledge, for whose sake other knowledge is desired."
+    ],
+    "concepts": [
+      "ultimate end",
+      "Augustine",
+      "first truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e447-d1e160": {
+    "summary": "Henry's determination: in an ordered series of desires everything else is desired for the sake of the last, because nothing is desirable except insofar as the nature of the last shines in it. Whatever one desires to know is desired either as the ultimate truth, in which knowledge rests, or as a truth leading to it, a step in the ascent. The ultimate is last in attainment but first as mover, moving through the other desirables as secondary causes; and the nearer they are to it, the more they are desired.",
+    "claims": [
+      "Whatever one desires to know is desired either as the ultimate truth or as a step towards it.",
+      "The ultimate object of desire is the first mover of appetite, and other things move only by its power."
+    ],
+    "concepts": [
+      "ultimate end",
+      "ascent to God",
+      "first and secondary causes",
+      "order of desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e447-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e447-d1e206": {
+    "summary": "Adds that other things are desired for the ultimate in two ways: formally, because every truth and good is an impression of the first truth and good and moves by its likeness; and finally, because through these imperfect ones appetite proceeds to the perfect. The first truth thus calls the intellect to itself in every truth, and the first good calls the affections in every good, and human desire cannot rest until it has both knowledge of the one and enjoyment of the other.",
+    "claims": [
+      "Every truth is an impression of the first truth and moves the intellect by its likeness.",
+      "Human desire rests only in perfect knowledge of the highest truth and enjoyment of the highest good."
+    ],
+    "concepts": [
+      "formal and final cause",
+      "participation",
+      "first truth",
+      "enjoyment of God",
+      "rest of desire"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e447-d1e160"
+      ]
+    }
+  },
+  "vn58an-d1e447-d1e235": {
+    "summary": "Reply to the first objection: in itself the ultimate truth needs nothing else to be known, but we cannot grasp it at once and must ascend to it by steps through other truths. Like someone leaving prison who is shown candlelight, then reflected sunlight, then a ray, before looking at the sun, we must first look at created truths.",
+    "claims": [
+      "Because of our weakness we must ascend to the highest truth through created truths."
+    ],
+    "concepts": [
+      "ascent to God",
+      "created truth",
+      "weakness of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e447-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e447-d1e261": {
+    "summary": "Reply to the second objection: such knowledge harms accidentally, through the knower's abuse, not through the knowing itself. Even knowledge of evils is good and is ordered to the knowledge of the first knowable.",
+    "claims": [
+      "All knowledge is good in itself, and harms only through abuse."
+    ],
+    "concepts": [
+      "harmful knowledge",
+      "abuse of knowledge",
+      "knowledge of evil"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e447-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e447-d1e270": {
+    "summary": "Reply to the third objection: speculative science is for its own sake if taken in general, as including the contemplation of the highest knowable; Aristotle says this chiefly of first philosophy as it concerns knowledge of God. Yet even the contemplation had by philosophy is not the end but is ordered to that other as its end.",
+    "claims": [
+      "Philosophical contemplation is not the ultimate end but is ordered to a higher contemplation of God."
+    ],
+    "concepts": [
+      "speculative science",
+      "first philosophy",
+      "contemplation",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e447-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e447-d1e284": {
+    "summary": "Reply to the fourth objection: everyone who desires to know does think of the ultimate end implicitly, since its character is imprinted in every other desirable. Finding these deficient, one strives further until the ultimate is found in itself.",
+    "claims": [
+      "Everyone who desires to know anything tends implicitly to the ultimate end."
+    ],
+    "concepts": [
+      "implicit desire",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e447-d1e142",
+        "vn58an-d1e447-d1e206"
+      ]
+    }
+  }
+}

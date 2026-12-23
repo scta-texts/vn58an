@@ -1,0 +1,141 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e315.xml"
+  },
+  "vn58an-d1e315": {
+    "summary": "Can everything be known through the philosophical sciences? No. Philosophy reaches divine and spiritual things only through first philosophy, and only in general as causes of being, whereas those things have proper features no less knowable than those of bodies. This leaves room for another science beyond philosophy.",
+    "claims": [
+      "The philosophical sciences do not extend to all that human beings can know.",
+      "First philosophy knows spiritual substances only in general, as causes of being."
+    ],
+    "concepts": [
+      "philosophical sciences",
+      "first philosophy",
+      "limits of philosophy",
+      "spiritual substances"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e315-d1e110",
+        "vn58an-d1e315-d1e126",
+        "vn58an-d1e315-d1e138",
+        "vn58an-d1e315-d1e147",
+        "vn58an-d1e315-d1e215",
+        "vn58an-d1e315-d1e228"
+      ]
+    }
+  },
+  "vn58an-d1e315-d1e110": {
+    "summary": "First argument that everything can be known through the philosophical sciences: all things in the universe are connected in an order of cause and effect, which philosophy knows; and since the connected things are relative to one another, the connection cannot be known without knowing them.",
+    "claims": [],
+    "concepts": [
+      "philosophical sciences",
+      "order of the universe",
+      "causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e315-d1e126": {
+    "summary": "Second argument: the philosophical sciences give knowledge of things above and below, bodily and spiritual, and these make up all that can be known.",
+    "claims": [],
+    "concepts": [
+      "philosophical sciences",
+      "scope of philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e315-d1e138": {
+    "summary": "Argument to the contrary: the philosophical sciences draw all their knowledge from the senses, but there are many knowables that cannot be drawn from there, such as everything Sacred Scripture holds by faith.",
+    "claims": [
+      "Many knowables, such as those held by faith in Sacred Scripture, cannot be learned from sensible things."
+    ],
+    "concepts": [
+      "philosophical sciences",
+      "sense cognition",
+      "faith",
+      "Sacred Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e315-d1e147": {
+    "summary": "Henry's determination: philosophy has one universal science and particular sciences under it. Only first philosophy considers divine and spiritual things, and it does so only in general, as they are principles and causes of being as such; the particular sciences deal with the particulars of bodily things alone. Yet spiritual substances have no fewer particular features to be known than bodies. As no part of philosophy teaches these, not everything knowable can be known through philosophy. Aristotle himself saw this when he left to another inquiry whether happiness is a gift of God.",
+    "claims": [
+      "Not all that human beings can know can be known through the philosophical sciences.",
+      "First philosophy treats divine and spiritual things only in general, as principles and causes of being.",
+      "Spiritual substances have as many particular things to be known about them as bodies do, and no part of philosophy teaches them."
+    ],
+    "concepts": [
+      "philosophical sciences",
+      "first philosophy",
+      "particular sciences",
+      "spiritual substances",
+      "limits of philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e315-d1e138"
+      ]
+    }
+  },
+  "vn58an-d1e315-d1e215": {
+    "summary": "Reply to the first objection: philosophy knows the things connected only as far as the connection can lead from sensible to insensible things. This reaches only general features belonging to the causality of higher over lower things, not their proper features, in which more certain knowledge of them consists.",
+    "claims": [
+      "Philosophy knows higher things only in the general features of their causality, not in what is proper to them."
+    ],
+    "concepts": [
+      "causality",
+      "limits of philosophy",
+      "insensible things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e315-d1e110",
+        "vn58an-d1e315-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e315-d1e228": {
+    "summary": "Reply to the second objection: philosophy covers all things as to their genera, but not as to the particulars within each genus. It treats the particulars of bodily substances but not of incorporeal ones, which are no less knowable in their particulars.",
+    "claims": [
+      "Philosophy considers every genus of being, but not the particulars of incorporeal substances."
+    ],
+    "concepts": [
+      "scope of philosophy",
+      "incorporeal substances",
+      "genus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e315-d1e126",
+        "vn58an-d1e315-d1e147"
+      ]
+    }
+  }
+}

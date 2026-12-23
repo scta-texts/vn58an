@@ -1,0 +1,138 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1083.xml"
+  },
+  "vn58an-d1e1083": {
+    "summary": "Asks whether everyone is to be admitted to hear theology. At first Scripture must be offered to all without distinction, since it was given for the salvation of the world and no one should have the excuse of ignorance. Those who then become obstinate attackers or despisers are to be excluded until they become well disposed.",
+    "claims": [
+      "Scripture must first be proposed to all, good and bad.",
+      "Those who obstinately resist it after hearing are to be excluded.",
+      "Spiritual goods should be dispensed only to the worthy."
+    ],
+    "concepts": [
+      "admission of hearers",
+      "unworthy hearers",
+      "obstinacy",
+      "preaching",
+      "mercy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1083-d1e110",
+        "vn58an-d1e1083-d1e130",
+        "vn58an-d1e1083-d1e140",
+        "vn58an-d1e1083-d1e149",
+        "vn58an-d1e1083-d1e260",
+        "vn58an-d1e1083-d1e284"
+      ]
+    }
+  },
+  "vn58an-d1e1083-d1e110": {
+    "summary": "First argument that everyone should be admitted to hear theology: mercy is to be shown to good and bad alike, as God makes his sun rise on both, and to set Scripture before others is a work of mercy.",
+    "claims": [],
+    "concepts": [
+      "admission of hearers",
+      "mercy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1083-d1e130": {
+    "summary": "Second argument: the kingdom of heaven is like a net that gathers every kind of fish, which the gloss takes to be the preaching that calls all people to pardon.",
+    "claims": [],
+    "concepts": [
+      "admission of hearers",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1083-d1e140": {
+    "summary": "Argument to the contrary: Christ forbids giving what is holy to dogs, who stand for a kind of person, and the gloss says that giving them the preached word is as dangerous as hiding it.",
+    "claims": [],
+    "concepts": [
+      "admission of hearers",
+      "unworthy hearers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1083-d1e149": {
+    "summary": "Henry's determination. Scripture was given for the salvation of the whole world, so at first it must be set before all, good and bad, in preaching and lectures, to leave no one excused by ignorance. After hearing, some become rebels and attackers, the 'dogs' and 'swine'; Scripture must be kept from them, above all its deeper mysteries, until they become well disposed, as Christ turned to parables and the apostles from the obstinate Jews to the gentiles. Hearing it only harms them and troubles the Church. In the time of Antichrist, when nearly all will be obstinate, public teaching of Scripture will be withdrawn altogether.",
+    "claims": [
+      "At first Scripture must be proposed to everyone, good and bad, so that no one can plead ignorance.",
+      "Those who after hearing it obstinately attack or despise Scripture are to be excluded until they become well disposed.",
+      "The deeper mysteries above all are to be kept from the obstinate."
+    ],
+    "concepts": [
+      "admission of hearers",
+      "unworthy hearers",
+      "obstinacy",
+      "preaching",
+      "Antichrist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1083-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e1083-d1e260": {
+    "summary": "Reply to the first argument, distinguishing two kinds of mercy. Bodily mercy, given from what is ours, is due to all as time and place allow; spiritual mercy, which dispenses what is God's, only to the worthy, as God himself gives material benefits to all but spiritual ones only to the good.",
+    "claims": [
+      "Bodily mercy is owed to all, but spiritual goods should be dispensed only to the worthy."
+    ],
+    "concepts": [
+      "mercy",
+      "unworthy hearers",
+      "spiritual goods"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1083-d1e110",
+        "vn58an-d1e1083-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e1083-d1e284": {
+    "summary": "Reply to the second argument: as a net takes good and bad fish alike, hearing is to be granted to all at first, as long as the bad remain hidden and do not rebel. Once they are openly obstinate it is to be denied, for the Church judges what is open, not what is hidden.",
+    "claims": [
+      "The Church excludes open rebels from hearing Scripture, but does not judge hidden sinners."
+    ],
+    "concepts": [
+      "admission of hearers",
+      "obstinacy",
+      "Church's judgment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1083-d1e130",
+        "vn58an-d1e1083-d1e149"
+      ]
+    }
+  }
+}

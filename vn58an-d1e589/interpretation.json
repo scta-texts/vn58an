@@ -1,0 +1,143 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:28Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e589.xml"
+  },
+  "vn58an-d1e589": {
+    "summary": "Is theology a perfect science? Yes, in its end, its power and its content: it leads most directly to God, lacks nothing needed for the goodness of human life, and contains neither more nor less than faith and morals require. It is imperfect only in comparison with the knowledge of glory, and needs other sciences as handmaids for its explanation, not for its completeness.",
+    "claims": [
+      "Theology is the most perfect science available in this life.",
+      "Scripture is sufficient for salvation and allows no addition or diminution.",
+      "Theology uses other sciences as handmaids, not to complete itself."
+    ],
+    "concepts": [
+      "perfection of theology",
+      "sufficiency of Scripture",
+      "canon of Scripture",
+      "knowledge of glory",
+      "handmaid of theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e589-d1e110",
+        "vn58an-d1e589-d1e123",
+        "vn58an-d1e589-d1e135",
+        "vn58an-d1e589-d1e148",
+        "vn58an-d1e589-d1e336",
+        "vn58an-d1e589-d1e371"
+      ]
+    }
+  },
+  "vn58an-d1e589-d1e110": {
+    "summary": "First objection that theology is not a perfect science: a science is imperfect if one can know by it only imperfectly, since the perfection of an act follows that of the habit. By 1 Corinthians 13 we know only in part, and Paul speaks of knowledge from this science.",
+    "claims": [],
+    "concepts": [
+      "perfection of theology",
+      "imperfect knowledge",
+      "habit and act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e589-d1e123": {
+    "summary": "Second objection: what needs many things is imperfect, since the perfect suffices for itself, as God does. Theology needs the help of every other science.",
+    "claims": [],
+    "concepts": [
+      "perfection of theology",
+      "need of the other sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e589-d1e135": {
+    "summary": "Argument to the contrary: what admits neither addition nor diminution is perfect, like the circle, and theology is such, since Chrysostom says that every teacher is a servant of the law and can neither add to it nor take anything away.",
+    "claims": [
+      "Theology admits neither addition nor diminution."
+    ],
+    "concepts": [
+      "perfection of theology",
+      "sufficiency of Scripture",
+      "Chrysostom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e589-d1e148": {
+    "summary": "Henry's determination: a thing is perfect when nothing is lacking to it of what it is by nature fit to have, in quantity, in form or power, and in relation to its end. Theology is perfect in each way. It leads directly to the noblest end, knowledge of God, both the highest had in this life and, beyond itself, the open vision. It lacks nothing of the goodness of a science fitted to this life. In quantity it contains neither more nor less than is needed in faith and morals for glory: Scripture was written with just what suffices, and no one may add to it or take from it. Other sciences contain too much that is useless and too little that is necessary. Like the world, theology has three perfect parts (prophets, gospels, apostolic writings), is contained under no other science, and is unique.",
+    "claims": [
+      "Theology is the most perfect science of this life in its end, its power and its content.",
+      "Sacred Scripture contains neither more nor less than what is necessary in faith and morals for salvation, and no one may add to it or take from it.",
+      "No other science can lead to the vision of God except by means of theology."
+    ],
+    "concepts": [
+      "perfection of theology",
+      "sufficiency of Scripture",
+      "vision of God",
+      "modes of perfection",
+      "canon of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e589-d1e135"
+      ]
+    }
+  },
+  "vn58an-d1e589-d1e336": {
+    "summary": "Reply to the first objection: this science does not make divine things known perfectly without qualification, since the knowledge of glory far exceeds it, and in comparison with that it is very imperfect, mixed with the darkness of ignorance. But within the kind of knowledge proper to the present life, divine things are known most perfectly by it, and nothing it knows obscurely can be known here in any other way.",
+    "claims": [
+      "Theology is imperfect compared with the knowledge of glory but the most perfect knowledge of divine things possible in this life."
+    ],
+    "concepts": [
+      "perfection of theology",
+      "knowledge of glory",
+      "knowledge in a mirror"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e589-d1e110",
+        "vn58an-d1e589-d1e148"
+      ]
+    }
+  },
+  "vn58an-d1e589-d1e371": {
+    "summary": "Reply to the second objection: theology needs many things for its explanation and for easier understanding, but not to complete its integrity, since the canon is sealed and can be neither increased nor diminished. It needs any other science as a mistress needs a handmaid, and not the reverse.",
+    "claims": [
+      "Theology needs other sciences for its explanation, not for its completeness.",
+      "The other sciences serve theology as handmaids serve their mistress."
+    ],
+    "concepts": [
+      "need of the other sciences",
+      "handmaid of theology",
+      "canon of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e589-d1e123",
+        "vn58an-d1e589-d1e148"
+      ]
+    }
+  }
+}

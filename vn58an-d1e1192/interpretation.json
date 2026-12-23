@@ -1,0 +1,220 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1192.xml"
+  },
+  "vn58an-d1e1192": {
+    "summary": "Asks whether one can learn theology by oneself without a teacher. The articles to be believed and the meaning of Scripture's letter need a teacher, because faith's habit does not specify its content and Scripture signifies obscurely by things. Once instructed in these, one can by the light of faith deduce what follows and, with divine help, come to understand what one believes.",
+    "claims": [
+      "Without special revelation the articles and the letter of Scripture cannot be known without a teacher.",
+      "A person so instructed can deduce further truths and come to understand what he believes without a teacher.",
+      "Prayer and a good life help more towards this understanding than listening."
+    ],
+    "concepts": [
+      "learning without a teacher",
+      "signification of things",
+      "light of faith",
+      "study",
+      "interpretation of Scripture"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1192-d1e110",
+        "vn58an-d1e1192-d1e132",
+        "vn58an-d1e1192-d1e142",
+        "vn58an-d1e1192-d1e151",
+        "vn58an-d1e1192-d1e189",
+        "vn58an-d1e1192-d1e259",
+        "vn58an-d1e1192-d1e355",
+        "vn58an-d1e1192-d1e386",
+        "vn58an-d1e1192-d1e423",
+        "vn58an-d1e1192-d1e439"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e110": {
+    "summary": "First objection, that one can learn theology alone without a teacher: supernatural light is no less effective for supernatural things than natural light for natural things, and by natural light one can investigate natural things without a teacher.",
+    "claims": [],
+    "concepts": [
+      "learning without a teacher",
+      "supernatural light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1192-d1e132": {
+    "summary": "Second objection: Augustine says that Antony, without any knowledge of letters, held the Scriptures in memory and understood them wisely, which could only be by learning this science by himself.",
+    "claims": [],
+    "concepts": [
+      "learning without a teacher",
+      "Antony the Great"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1192-d1e142": {
+    "summary": "Argument to the contrary: the eunuch reading Isaiah asked how he could understand unless someone showed him, and the gloss says that this rebukes the boldness of those who think they understand Scripture without a teacher.",
+    "claims": [],
+    "concepts": [
+      "learning without a teacher",
+      "interpretation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1192-d1e151": {
+    "summary": "Opens the determination by distinguishing two kinds of knowledge: to discern what is to be believed and done, and to have the science of these, that is, to know how faith and charity are begotten, nourished, strengthened and defended. Many who are strong in faith and love lack the second, which belongs to few. The question can concern both, but principally the second.",
+    "claims": [
+      "The science of what is to be believed and done is more than discerning it, and belongs to few."
+    ],
+    "concepts": [
+      "theology as science",
+      "belief and understanding",
+      "defence of the faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e189": {
+    "summary": "Compares knowledge with being: some things come from nature, some from art and some from both. So natural things are known by reason's inquiry, Scripture was known to the apostles by revelation alone, and believers have the science of faith by both, since it is begun by the infused light of faith and completed by study with divine illumination. To discern what is to be believed always needs someone who teaches the articles, whether God, an angel or man, for the habit of faith does not specify them. Complete science of Scripture needs three further things: knowledge of the letter's meaning, ability to draw out what is implied in its first principles, and understanding by reason of what was first believed.",
+    "claims": [
+      "The articles to be believed cannot be known without someone who teaches them, whether God, an angel or a human being.",
+      "The habit of faith does not by itself determine what is to be believed.",
+      "The science of faith is begun by infused light and completed by human study with divine illumination."
+    ],
+    "concepts": [
+      "learning without a teacher",
+      "habit of faith",
+      "articles of faith",
+      "revelation",
+      "study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e259": {
+    "summary": "Treats the first requirement. In the common human state, without special revelation, the letter of Scripture cannot be known without a teacher, because Scripture signifies by things as other sciences do by words, and one thing has many properties by which it can signify different and even contrary things. Its reader is thus like someone who hears Greek without knowing what the words mean. Henry blames those, above all the learned in secular sciences, who presume to interpret Scripture by themselves.",
+    "claims": [
+      "Without special revelation no one can know the meaning of Scripture's letter without a teacher.",
+      "Scripture signifies by things, whose many properties can signify different and even contrary things."
+    ],
+    "concepts": [
+      "learning without a teacher",
+      "signification of things",
+      "interpretation of Scripture",
+      "figurative meaning"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e142",
+        "vn58an-d1e1192-d1e189"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e355": {
+    "summary": "Treats the second requirement: as by natural light one can draw a natural science's conclusions from its principles, so by the light of faith one can, by natural reason and without a further teacher, draw from the first beliefs everything that follows from them, stated or not, once well enough instructed in those first beliefs.",
+    "claims": [
+      "By the light of faith a person instructed in the first articles can deduce what follows from them without a teacher."
+    ],
+    "concepts": [
+      "learning without a teacher",
+      "deduction from articles of faith",
+      "light of faith",
+      "principles of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e189"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e386": {
+    "summary": "Treats the third requirement: with God's common help and no privileged revelation, someone well instructed in what is to be believed and in Scripture can, by the inquiry of his own mind and without a teacher, come to understand what he held by faith, as far as this life allows. Since this depends on grace that illumines, above all sanctifying grace, prayer and a good life help more than listening, though the teacher still plants and waters.",
+    "claims": [
+      "One well instructed in the faith can come to understand it without a teacher, with God's common help.",
+      "Prayer and a good life help more towards understanding Scripture than listening to teaching."
+    ],
+    "concepts": [
+      "learning without a teacher",
+      "understanding of faith",
+      "prayer",
+      "divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e189"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e423": {
+    "summary": "Reply to the first objection: it holds for drawing later truths from earlier ones. For knowledge of the letter there is a difference, for in other sciences the signs are proper words leading definitely to things, while in Scripture the things themselves lead obscurely, through their properties, to other things.",
+    "claims": [
+      "Scripture's letter needs a teacher as the words of other sciences do not, because its signs are things that signify obscurely."
+    ],
+    "concepts": [
+      "signification of things",
+      "learning without a teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e110",
+        "vn58an-d1e1192-d1e259",
+        "vn58an-d1e1192-d1e355"
+      ]
+    }
+  },
+  "vn58an-d1e1192-d1e439": {
+    "summary": "Reply to the second objection: Antony's case was a privilege of grace, but the question concerns the common human state. One should not wait for such a way of receiving knowledge of Scripture but work at it by one's own study with God's help.",
+    "claims": [
+      "Understanding of Scripture by special grace is not to be expected; one must study."
+    ],
+    "concepts": [
+      "Antony the Great",
+      "study",
+      "special grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1192-d1e132",
+        "vn58an-d1e1192-d1e386"
+      ]
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:37Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e881.xml"
+  },
+  "vn58an-d1e881": {
+    "summary": "Asks whether Scripture or the Church is to be believed more. The true Church and Scripture cannot disagree, but Scripture outranks a merely reputed Church. For the believer the order depends on the stage: the Church has priority in bringing someone to faith and teaching what to believe, Scripture understood has priority in confirming faith, so that a believer would hold to it even against the Church.",
+    "claims": [
+      "Scripture and the true Church cannot disagree in matters of faith.",
+      "The Church is to be believed first and more by one who is coming to faith.",
+      "The believer already formed trusts Scripture more than any preacher and more than the Church's testimony."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "infused faith",
+      "confirmation of faith",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e881-d1e110",
+        "vn58an-d1e881-d1e126",
+        "vn58an-d1e881-d1e139",
+        "vn58an-d1e881-d1e150",
+        "vn58an-d1e881-d1e221",
+        "vn58an-d1e881-d1e266",
+        "vn58an-d1e881-d1e358"
+      ]
+    }
+  },
+  "vn58an-d1e881-d1e110": {
+    "summary": "First objection, for the Church: a witness is to be believed more than what it bears witness to, and the Church bears witness to Scripture.",
+    "claims": [],
+    "concepts": [
+      "authority of the Church",
+      "authority of Scripture",
+      "testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e881-d1e126": {
+    "summary": "Second objection, for the Church: Augustine says that he would not believe the Gospel unless the authority of the Catholic Church moved him, and that without which another would not be believed is itself to be believed more.",
+    "claims": [],
+    "concepts": [
+      "authority of the Church",
+      "authority of Scripture",
+      "belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e881-d1e139": {
+    "summary": "Argument to the contrary: God's testimony is greater than man's (1 John 5), and Scripture is God's testimony, in which he himself speaks.",
+    "claims": [],
+    "concepts": [
+      "authority of Scripture",
+      "divine testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e881-d1e150": {
+    "summary": "Begins the determination. In matters of faith Church and Scripture agree, and the question is which to hold to if a community reputed to be the Church should ever disagree with Scripture. On the side of what is believed, the true Church and Scripture are believed equally, since they cannot differ; but Scripture is believed more than a Church that is such only in reputation, because its truth is fixed, while persons in the Church can fall away, even a multitude of them, though the Church will always stand in some just people. On the side of the believer, one should believe more whichever right reason shows to be more credible.",
+    "claims": [
+      "Scripture and the true Church are to be believed equally, because they cannot disagree.",
+      "Scripture is to be believed more than what is only reputed to be the Church, because Scripture's truth is immutable while members of the Church can err.",
+      "The Church will always endure in some just people, even if many depart from the faith."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "indefectibility of the Church",
+      "reasonableness of belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e881-d1e110",
+        "vn58an-d1e881-d1e126",
+        "vn58an-d1e881-d1e139"
+      ]
+    }
+  },
+  "vn58an-d1e881-d1e221": {
+    "summary": "Continues on the side of the believer, distinguishing the habit of faith from the things to be believed, and each in its beginning and its completion. The habit is infused by God alone, but a person can be fittingly disposed to it by reasonable persuasion. Here the deeds of the just in the Church persuade more than written words not yet understood, so one coming to faith should believe the Church more. That is what Augustine meant about the Gospel, and how he was himself converted.",
+    "claims": [
+      "The habit of faith is infused immediately by God, but persuasion can dispose a person to receive it.",
+      "One who is coming to faith should believe the Church more than Scripture, because deeds persuade more than words not yet understood."
+    ],
+    "concepts": [
+      "infused faith",
+      "authority of the Church",
+      "disposition to faith",
+      "conversion of Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e881-d1e126",
+        "vn58an-d1e881-d1e150"
+      ]
+    }
+  },
+  "vn58an-d1e881-d1e266": {
+    "summary": "Completes the determination. For first knowledge of what is to be believed, the Church's preaching also counts for more than reading Scripture, because it sets out the articles more distinctly; Peter, not a text, was sent to Cornelius. For strengthening a faith already begun, Scripture understood counts for most: the believer holds to it even if those who brought him to faith fell away and, supposing the impossible, the whole Church did. As the Samaritans came to believe Christ rather than the woman, so the believer trusts Christ's words in Scripture more than any preacher or the Church's testimony, and growing understanding of Scripture makes faith firmer.",
+    "claims": [
+      "The Church's authority has priority in the first generation of faith and in making known the particular things to be believed.",
+      "For confirming faith already acquired, the authority of Scripture understood counts for most.",
+      "A believer would not believe the Church if it said what is contrary to Scripture."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "preaching",
+      "confirmation of faith",
+      "understanding of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e881-d1e150",
+        "vn58an-d1e881-d1e221"
+      ]
+    }
+  },
+  "vn58an-d1e881-d1e358": {
+    "summary": "Settles the arguments by the distinction made: the first two hold for the first member, the beginning of faith, where the Church has priority; the argument to the contrary holds for the second, faith already established, where Scripture does.",
+    "claims": [],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e881-d1e110",
+        "vn58an-d1e881-d1e126",
+        "vn58an-d1e881-d1e139",
+        "vn58an-d1e881-d1e266"
+      ]
+    }
+  }
+}

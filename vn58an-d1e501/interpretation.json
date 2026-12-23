@@ -1,0 +1,179 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e501.xml"
+  },
+  "vn58an-d1e501": {
+    "summary": "Should one study all that the philosophical sciences contain? Superstitious arts are to be shunned; true philosophy may be studied with moderation for its usefulness, above all for reading Scripture; only Sacred Scripture is necessary, and other studies are for its sake. Books with errors may be read if their authors have not been condemned, since any truth belongs to Christ.",
+    "claims": [
+      "Philosophy is useful and may be studied for the sake of Sacred Scripture.",
+      "Superstitious sciences must be shunned entirely.",
+      "Truth is to be accepted wherever it is found."
+    ],
+    "concepts": [
+      "study of philosophy",
+      "Sacred Scripture",
+      "superstition",
+      "spoils of the Egyptians",
+      "condemned writings"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e501-d1e110",
+        "vn58an-d1e501-d1e126",
+        "vn58an-d1e501-d1e138",
+        "vn58an-d1e501-d1e145",
+        "vn58an-d1e501-d1e157",
+        "vn58an-d1e501-d1e303",
+        "vn58an-d1e501-d1e321",
+        "vn58an-d1e501-d1e335"
+      ]
+    }
+  },
+  "vn58an-d1e501-d1e110": {
+    "summary": "First objection that one should not study the philosophical sciences: by Jerome, those who torment themselves day and night with dialectic and natural speculation walk in vanity.",
+    "claims": [],
+    "concepts": [
+      "study of philosophy",
+      "vanity",
+      "Jerome"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e501-d1e126": {
+    "summary": "Second objection: one should not study what one deserves rebuke for, and Jerome was rebuked by an angel for reading Cicero, attending as a Christian to the inventions of pagans.",
+    "claims": [],
+    "concepts": [
+      "study of philosophy",
+      "pagan literature",
+      "Jerome"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e501-d1e138": {
+    "summary": "Third objection: all a Christian's study should be ordered to the teaching that leads to beatitude, but the philosophical sciences, by Ambrose, do not serve salvation and lead into error.",
+    "claims": [],
+    "concepts": [
+      "study of philosophy",
+      "salvation",
+      "error"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e501-d1e145": {
+    "summary": "Argument to the contrary: Bede says that to forbid secular reading altogether dulls readers' minds, and that otherwise Moses and Daniel would not have let themselves be taught the learning of the Egyptians and Chaldeans.",
+    "claims": [
+      "Secular learning is not to be forbidden altogether, as the examples of Moses and Daniel show."
+    ],
+    "concepts": [
+      "study of philosophy",
+      "secular learning",
+      "Bede"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e501-d1e157": {
+    "summary": "Henry's determination divides knowledge into three. Superstitious knowledge, instituted by pacts with demons (magic, augury, casting of nativities, superstitious remedies), must be shunned altogether, even when it foretells truly or serves some need. Useful knowledge is true philosophy, found for the perfection of human nature: one may study it, not for pleasure, quarrelling, display or as the source of a happy life, but for its usefulness, sorting its truths soberly as Augustine teaches, since Paul condemns only a philosophy according to the elements of this world. Like the gold and silver taken from the Egyptians, the poets and philosophers help us read Scripture more wisely. Necessary knowledge is Sacred Scripture, to which one should chiefly apply oneself, and to all else for its sake.",
+    "claims": [
+      "Superstitious sciences founded on pacts with demons are to be shunned altogether.",
+      "Philosophy was found for the perfection of human nature and may be studied for its usefulness, but not for pleasure or as the source of happiness.",
+      "Sacred Scripture alone is necessary knowledge, and all other knowledge is to be studied for its sake."
+    ],
+    "concepts": [
+      "study of philosophy",
+      "superstition",
+      "spoils of the Egyptians",
+      "Sacred Scripture",
+      "usefulness of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e501-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e501-d1e303": {
+    "summary": "Reply to the first objection: studying the philosophical sciences is walking in vanity if done for their own sake, to linger and delight in them, but not if they are turned to the better use of Sacred Scripture.",
+    "claims": [
+      "Study of philosophy is vain for its own sake but not when turned to the use of Sacred Scripture."
+    ],
+    "concepts": [
+      "study of philosophy",
+      "vanity",
+      "Sacred Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e501-d1e110",
+        "vn58an-d1e501-d1e157"
+      ]
+    }
+  },
+  "vn58an-d1e501-d1e321": {
+    "summary": "Reply to the second objection: Jerome was rebuked for lingering too much in such reading and delighting in it. Whoever studies them to turn the truths found there to a better use is not to be blamed, provided there is nothing in excess.",
+    "claims": [
+      "Only excessive attachment to secular studies deserves rebuke."
+    ],
+    "concepts": [
+      "moderation in study",
+      "pagan literature",
+      "Jerome"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e501-d1e126"
+      ]
+    }
+  },
+  "vn58an-d1e501-d1e335": {
+    "summary": "Reply to the third objection, with a rule for reading writings that contain errors, supported by canon law. If the author was condemned by the Church before death, the writings are not to be admitted, though they contain something useful; if condemned only after death, they may be kept for the good knowledge in them, as with Origen. If never condemned, as with most errors of philosophy, their sound statements should be held and studied and the falsehoods guarded against, since truth belongs to Christ whoever utters it.",
+    "claims": [
+      "Writings by authors never condemned by the Church may be studied for the truth in them despite their errors.",
+      "Truth is to be accepted from whoever holds it, because it belongs to Christ and not to that person."
+    ],
+    "concepts": [
+      "condemned writings",
+      "study of philosophy",
+      "errors of the philosophers",
+      "Origen",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e501-d1e138"
+      ]
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:28Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e577.xml"
+  },
+  "vn58an-d1e577": {
+    "summary": "Is theology one science? Yes, and more so than any other. It has the common unity of attribution to one subject, God; a special unity because it considers everything under one aspect, as bearing the likeness of divine being, and can receive no addition; and it is the only science of its kind, needing no partial sciences, because God, known by an infused light, contains the reasons of all things.",
+    "claims": [
+      "Theology is one through the attribution of everything to God as its subject.",
+      "It considers everything under a single formal aspect, not in the natures proper to each thing.",
+      "It exceeds every other science in unity and is the only one possible of its kind."
+    ],
+    "concepts": [
+      "unity of science",
+      "subject of theology",
+      "attribution to God",
+      "formal aspect",
+      "analogy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e577-d1e110",
+        "vn58an-d1e577-d1e123",
+        "vn58an-d1e577-d1e133",
+        "vn58an-d1e577-d1e142",
+        "vn58an-d1e577-d1e443",
+        "vn58an-d1e577-d1e467"
+      ]
+    }
+  },
+  "vn58an-d1e577-d1e110": {
+    "summary": "First objection that theology is not one science: one science has one genus as subject, but theology is about things of different genera, temporal and eternal, things and signs, natural and moral, for which there are different sciences in philosophy.",
+    "claims": [],
+    "concepts": [
+      "unity of science",
+      "subject of theology",
+      "subject genus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e577-d1e123": {
+    "summary": "Second objection: one science is of what is one insofar as it is one, but theology is about creator and creature, which have no unity with each other since nothing is common to them, neither substance nor accident.",
+    "claims": [],
+    "concepts": [
+      "unity of science",
+      "creator and creature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e577-d1e133": {
+    "summary": "Argument to the contrary: that to which all others in a genus are reduced is one, and all human sciences are to be reduced to theology.",
+    "claims": [
+      "All human sciences are reduced to theology."
+    ],
+    "concepts": [
+      "unity of science",
+      "reduction of the sciences to theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e577-d1e142": {
+    "summary": "Henry's determination: theology is one science in three senses. It has the general unity every science has, that of attribution to one subject, since it considers everything as related to God, as medicine considers everything called healthy in relation to the human body. As first science and measure of the others it also has a special unity greater than theirs, like that of a heavenly body: unity of form, because it considers everything under one simplest formal aspect, as bearing a trace of divine being, and not under the natures proper to each; and unity of matter, because nothing can be added to or taken from it. Lastly, it is not only one but the only one possible of its kind. Philosophy, relying on the natural light, knows by universals that do not make particulars known, and so needs particular sciences; theology, relying on an infused light, knows other things through God, in whom are the reasons of all things, in a way that imitates God's own knowledge.",
+    "claims": [
+      "Theology is one science by the attribution of everything it considers to God as its subject.",
+      "Theology has greater unity than any other science, because it considers everything under one simplest aspect, as bearing the likeness of divine being.",
+      "There can be only one theology, and it needs no partial sciences under it, because in God are the reasons of all things.",
+      "The unity of a science does not come from a real unity among the things it considers."
+    ],
+    "concepts": [
+      "unity of science",
+      "subject of theology",
+      "attribution to God",
+      "formal aspect",
+      "trace of God in creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e577-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e577-d1e443": {
+    "summary": "Reply to the first objection: the things theology considers belong to different genera as natures but not as objects of the science, since they are all considered under one aspect and by attribution to one thing, as first philosophy considers all beings under the aspect of being. The attribution differs: in theology everything is referred to the subject of the science itself, in metaphysics to a part of its subject, substance, to which the nine categories of accident are referred.",
+    "claims": [
+      "Things of different natures belong to one science insofar as they are considered under one aspect.",
+      "In theology all is attributed to the subject itself, while in metaphysics it is attributed to substance, a part of the subject."
+    ],
+    "concepts": [
+      "unity of science",
+      "formal aspect",
+      "attribution to God",
+      "metaphysics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e577-d1e110",
+        "vn58an-d1e577-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e577-d1e467": {
+    "summary": "Reply to the second objection: creator and creature have no real unity, but they have a unity of likeness, imitation or analogy, by which the creature as a trace imitates the creator. On this rests the one formal aspect under which theology considers everything, as all the objects of sight, however different in substance, are one object insofar as they are coloured.",
+    "claims": [
+      "Creator and creature have no real unity, but a unity of imitation or analogy.",
+      "The unity of theology's formal object rests on the creature's imitation of the creator."
+    ],
+    "concepts": [
+      "creator and creature",
+      "analogy",
+      "trace of God in creatures",
+      "formal aspect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e577-d1e123",
+        "vn58an-d1e577-d1e142"
+      ]
+    }
+  }
+}

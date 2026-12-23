@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea3.xml"
+  },
+  "vn58an-qwwea3": {
+    "summary": "Introduces Article 3 on what human beings can know and lists its five questions, which move from non-being and being to the limits of philosophy and nature and to knowledge by grace.",
+    "claims": [],
+    "concepts": [
+      "objects of knowledge",
+      "scope of human knowledge"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea3-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwea3-d1e107": {
+    "summary": "Opens Article 3, on the quiddity of the knowable, that is, on what can be known by a human being. Since an educated person seeks only as much certitude as the subject allows, Henry passes from the certitude of knowledge to its objects and lists five questions: whether one can know non-beings, all beings, everything through the philosophical disciplines, everything by purely natural powers, and by grace what exceeds nature.",
+    "claims": [],
+    "concepts": [
+      "objects of knowledge",
+      "scope of human knowledge",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

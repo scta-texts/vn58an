@@ -1,0 +1,120 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1050.xml"
+  },
+  "vn58an-d1e1050": {
+    "summary": "Asks whether one who wants to hold to natural reason can be a hearer of theology. One who accepts nothing beyond what reason can reach cannot be, and is unworthy because he attacks the truth. One who assents to what faith teaches and puts reason at its service is a very fit hearer, whom reason leads to understand what he believes.",
+    "claims": [
+      "One who limits knowledge to natural reason cannot be a hearer of theology.",
+      "Natural reason in the service of faith helps the believer to understand."
+    ],
+    "concepts": [
+      "natural reason",
+      "faith and reason",
+      "hearer of theology",
+      "animal man",
+      "unworthy hearers"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1050-d1e110",
+        "vn58an-d1e1050-d1e130",
+        "vn58an-d1e1050-d1e149",
+        "vn58an-d1e1050-d1e167",
+        "vn58an-d1e1050-d1e268"
+      ]
+    }
+  },
+  "vn58an-d1e1050-d1e110": {
+    "summary": "First argument that one who wants to hold to the judgment of natural reason cannot be a hearer of theology: Paul's 'animal man', whom the gloss explains as judging God by bodily images or philosophical reason, finds the things of the Spirit foolish, whereas a hearer of any science must believe.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "hearer of theology",
+      "animal man"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1050-d1e130": {
+    "summary": "Second argument: a hearer must be able to judge what he hears, and one who holds to natural reason cannot judge the things of this science, which only the spiritual man discerns.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "hearer of theology",
+      "spiritual man"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1050-d1e149": {
+    "summary": "Argument to the contrary: a fit hearer is one disposed to have what he believes become intelligible to him. One who holds to natural reason is so disposed, since we believe by authority but understand by reason.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "belief and understanding",
+      "hearer of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1050-d1e167": {
+    "summary": "Henry's determination distinguishes two ways of holding to natural reason. One who assents to nothing beyond what natural reason can reach cannot be a hearer at all; he is the animal man, who rejects what he hears and grows blinder. Henry takes Christ's dogs to be such attackers of truth and the swine to be the carnal despisers of the previous question; these alone are unworthy, while women and the young are only insufficient. One who assents to faith above reason and brings what he knows into its service is a very fit hearer, since knowledge of natural things is a step to knowledge of the supernatural.",
+    "claims": [
+      "One who limits what can be known to natural reason cannot be a hearer of theology.",
+      "One who uses natural reason in the service of faith is a very suitable hearer, since reason leads him to understand sooner what he believes.",
+      "Knowledge of natural things is a step to knowledge of supernatural things."
+    ],
+    "concepts": [
+      "natural reason",
+      "faith and reason",
+      "hearer of theology",
+      "animal man",
+      "unworthy hearers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1050-d1e110",
+        "vn58an-d1e1050-d1e149"
+      ]
+    }
+  },
+  "vn58an-d1e1050-d1e268": {
+    "summary": "Settles the arguments by the distinction: the first two concern one who confines himself to natural reason, the third one who uses it in the service of faith.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "hearer of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1050-d1e110",
+        "vn58an-d1e1050-d1e130",
+        "vn58an-d1e1050-d1e149",
+        "vn58an-d1e1050-d1e167"
+      ]
+    }
+  }
+}

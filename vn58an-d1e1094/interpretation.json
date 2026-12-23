@@ -1,0 +1,161 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1094.xml"
+  },
+  "vn58an-d1e1094": {
+    "summary": "Asks whether every believer should be admitted to hear all that belongs to theology. To its plain statement and simple explanation, yes: nothing there is to be hidden from anyone. Deep exposition, which aims at understanding, may be kept from those unable to grasp it. There is no secret doctrine, however: carnal and spiritual believers hear the same teaching and understand it according to their capacity.",
+    "claims": [
+      "Nothing in Scripture's plain statement is to be hidden from any believer.",
+      "Deep exposition may be kept from those unable to grasp it.",
+      "There is no secret doctrine for spiritual believers."
+    ],
+    "concepts": [
+      "admission of believers",
+      "spiritual and carnal believers",
+      "exposition of Scripture",
+      "hidden doctrine",
+      "belief and understanding"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1094-d1e110",
+        "vn58an-d1e1094-d1e128",
+        "vn58an-d1e1094-d1e142",
+        "vn58an-d1e1094-d1e151",
+        "vn58an-d1e1094-d1e224",
+        "vn58an-d1e1094-d1e240",
+        "vn58an-d1e1094-d1e258"
+      ]
+    }
+  },
+  "vn58an-d1e1094-d1e110": {
+    "summary": "First argument that every believer should be admitted to hear everything in theology: the lamp of sacred teaching is set on a stand to give light to all in the house, that is, in the faith of the Church.",
+    "claims": [],
+    "concepts": [
+      "admission of believers",
+      "sacred doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1094-d1e128": {
+    "summary": "Second argument: everyone must know what he is bound to keep, and every believer must keep all that Scripture says about belief and action, which can be known only by hearing.",
+    "claims": [],
+    "concepts": [
+      "admission of believers",
+      "duty to hear theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1094-d1e142": {
+    "summary": "Argument to the contrary: Paul speaks wisdom among the perfect but could not speak to the Corinthians as spiritual, which seems to be because some things are fit to be taught to some and not to others.",
+    "claims": [],
+    "concepts": [
+      "spiritual and carnal believers",
+      "hidden doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1094-d1e151": {
+    "summary": "Henry's determination. He identifies the question with Augustine's, whether the spiritual have some teaching that they keep from the carnal, notes that Augustine seems to speak on both sides, and reconciles him by a distinction. In Scripture's plain statement, which teaches what to believe, nothing is to be hidden from any believer: like a river, it is shallow enough for a lamb to walk and deep enough for an elephant to swim. In deep exposition, which gives understanding of what is believed, some things can be told to the spiritual and kept from the carnal.",
+    "claims": [
+      "Nothing in the plain statement of Scripture is to be hidden from any believer.",
+      "Some deeper expositions of Scripture may be told to spiritual hearers and kept from the carnal."
+    ],
+    "concepts": [
+      "admission of believers",
+      "spiritual and carnal believers",
+      "literal sense",
+      "exposition of Scripture",
+      "hidden doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1094-d1e110",
+        "vn58an-d1e1094-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e1094-d1e224": {
+    "summary": "Reply to the first argument: the lamp of Scripture must shine for all believers in its plain words and in their simple explanation, but its subtle and deep exposition, which the simple cannot grasp, may and should be kept from them in many places.",
+    "claims": [
+      "Scripture in its plain words and simple explanation is for all believers, but its deep exposition should be kept from those who cannot grasp it."
+    ],
+    "concepts": [
+      "admission of believers",
+      "exposition of Scripture",
+      "simple believers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1094-d1e110",
+        "vn58an-d1e1094-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e1094-d1e240": {
+    "summary": "Reply to the second argument: every believer must keep what Scripture says in general, enough to do nothing against a divine command, but need not discern and understand each saying in particular. He need not therefore hear the deep expositions; but no plain statement need be hidden from even the simplest, since all can learn enough from the letter's surface.",
+    "claims": [
+      "A believer is bound to keep what Scripture teaches in general, not to understand each saying explicitly.",
+      "Even the simplest believer can learn enough from the surface of Scripture's letter."
+    ],
+    "concepts": [
+      "simple believers",
+      "knowledge necessary for salvation",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1094-d1e128",
+        "vn58an-d1e1094-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e1094-d1e258": {
+    "summary": "Reply to the argument to the contrary, following Augustine: Paul did not say to the spiritual what he withheld from the carnal, but the same teaching, given openly to both, was received by each in his own way. Christ crucified was milk to those who only believed and solid food to those who also understood. There is thus no need for secret doctrines kept from ordinary believers; the spiritual should not be silent before them, but nor should they labour to bring them to an understanding they cannot reach.",
+    "claims": [
+      "Paul taught the same doctrine to carnal and spiritual alike, and each understood it according to his capacity.",
+      "There is no need for secret doctrines hidden from ordinary believers."
+    ],
+    "concepts": [
+      "spiritual and carnal believers",
+      "hidden doctrine",
+      "belief and understanding",
+      "Christ crucified"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1094-d1e142",
+        "vn58an-d1e1094-d1e151"
+      ]
+    }
+  }
+}

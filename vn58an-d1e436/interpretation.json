@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:01Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e436.xml"
+  },
+  "vn58an-d1e436": {
+    "summary": "Is there one thing that human beings principally desire to know? Yes, the first and highest truth, God. Desire must end in something desired for itself, and no caused intelligible can satisfy it, since its cause would still be sought. All who desire any truth desire this one implicitly.",
+    "claims": [
+      "Human beings principally desire to know the first truth.",
+      "No created intelligible can bring the desire to know to rest.",
+      "Every desire for a truth is implicitly a desire for the first truth."
+    ],
+    "concepts": [
+      "first truth",
+      "ultimate end",
+      "desire to know",
+      "beatitude",
+      "essential and accidental order"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e436-d1e110",
+        "vn58an-d1e436-d1e123",
+        "vn58an-d1e436-d1e133",
+        "vn58an-d1e436-d1e144",
+        "vn58an-d1e436-d1e251",
+        "vn58an-d1e436-d1e273"
+      ]
+    }
+  },
+  "vn58an-d1e436-d1e110": {
+    "summary": "First objection, that there is no one thing people principally desire to know: if there were, all would direct their studies to it, but studies differ.",
+    "claims": [],
+    "concepts": [
+      "principal object of desire",
+      "diversity of studies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e436-d1e123": {
+    "summary": "Second objection: where desire can go on to infinity nothing is first, and the desire to know can, for instance through the endless species of number.",
+    "claims": [],
+    "concepts": [
+      "infinite regress",
+      "numbers",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e436-d1e133": {
+    "summary": "Argument to the contrary: the true is to the intellect as the good is to affection. As there is one good principally desired, the ultimate end of action, so there is one truth principally desired, the first knowable, since a principle in speculation corresponds to an end in action.",
+    "claims": [
+      "As affection has one ultimate good, so the intellect has one principal truth."
+    ],
+    "concepts": [
+      "ultimate end",
+      "first truth",
+      "the true and the good"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e436-d1e144": {
+    "summary": "Henry's determination: in every genus of desirables there is one first, desired for itself and for whose sake the rest are desired, or desire would run to infinity and nothing would be desired. In knowing, the desire grows as one advances, a sign that a definite end is being approached, and this can only be the highest knowable, the first truth. Henry rejects the suggestion that for the human being, a lower intellectual creature, some lesser intelligible is the perfect one: human beings attain their ultimate end more perfectly than creatures without reason, and by their most perfect activity, understanding, or one to which it immediately disposes; and on seeing that any other intelligible is caused, the intellect would desire to know its cause. Only God, the uncaused truth, can fill human desire.",
+    "claims": [
+      "There is one thing that human beings principally desire to know, the first and highest truth, which is God.",
+      "The growth of the desire to know as knowledge advances shows that it approaches a definite end.",
+      "No caused intelligible can be the final object of the human desire to know, because its cause would still be desired."
+    ],
+    "concepts": [
+      "first truth",
+      "ultimate end",
+      "desire to know",
+      "infinite regress",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e436-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e436-d1e251": {
+    "summary": "Reply to the first objection: all desire the ultimate good in wanting their imperfection filled, though they place it in different things such as honours or riches. In the same way all desire the ultimate truth insofar as they place their sufficiency in whatever they know, because it contains every aspect of truth and nothing else is desired as true except as containing something of it.",
+    "claims": [
+      "Whoever desires to know any truth desires the first truth in it."
+    ],
+    "concepts": [
+      "first truth",
+      "implicit desire",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e436-d1e110",
+        "vn58an-d1e436-d1e144"
+      ]
+    }
+  },
+  "vn58an-d1e436-d1e273": {
+    "summary": "Reply to the second objection: knowables ordered essentially, as principles and what follows from them, allow no infinite regress, and all knowables are so ordered to the first. Those ordered accidentally, such as the intellect's reflections on its own acts or the species of numbers, can go on without end, and have no first in their own genus through which the others are known. But all of them can be known through one thing outside their genus, the first knowable, which contains the good of every number.",
+    "claims": [
+      "There is no infinite regress among knowables that are essentially ordered, and all knowables are so ordered to the first truth.",
+      "Accidentally ordered series, such as numbers and acts of reflection, can be infinite, yet all can be known through the first truth."
+    ],
+    "concepts": [
+      "essential and accidental order",
+      "infinite regress",
+      "numbers",
+      "reflexivity",
+      "first truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e436-d1e123",
+        "vn58an-d1e436-d1e144"
+      ]
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:16Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e239.xml"
+  },
+  "vn58an-d1e239": {
+    "summary": "Does one person know everything they know with equal certitude? No. (The printed heading belongs to the next question.) Certitude varies with clarity and with security from error: the believer is more secure in faith than in any demonstration, while by clear natural knowledge mathematics is more certain than physics and physics than divine science, and principles are always more certain than conclusions.",
+    "claims": [
+      "No one in this life knows all they know with equal certitude.",
+      "Faith is more secure from error than demonstrated knowledge, though not clearer.",
+      "Certitude declines with distance from the first principles."
+    ],
+    "concepts": [
+      "degrees of certitude",
+      "certitude of faith",
+      "division of the sciences",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e239-d1e110",
+        "vn58an-d1e239-d1e123",
+        "vn58an-d1e239-d1e138",
+        "vn58an-d1e239-d1e145",
+        "vn58an-d1e239-d1e158",
+        "vn58an-d1e239-d1e228",
+        "vn58an-d1e239-d1e241"
+      ]
+    }
+  },
+  "vn58an-d1e239-d1e110": {
+    "summary": "First objection, that a person knows all they know with equal certitude: certitude comes from the middle through which a thing is known, and everything a person knows is known through one and the same middle, the first principles.",
+    "claims": [],
+    "concepts": [
+      "middle term",
+      "first principles",
+      "degrees of certitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e239-d1e123": {
+    "summary": "Second objection: certitude comes from truth presenting itself purely to the intellect, and every truth presents itself equally purely, because by Augustine truth admits no falsehood and could be made impure only by mixture with it.",
+    "claims": [],
+    "concepts": [
+      "purity of truth",
+      "falsehood",
+      "degrees of certitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e239-d1e138": {
+    "summary": "Argument to the contrary: Aristotle says at the start of the Ethics that certitude should not be sought alike in all matters, which can only be because it cannot be found alike in all.",
+    "claims": [
+      "Equal certitude cannot be found in all subject matters."
+    ],
+    "concepts": [
+      "degrees of certitude",
+      "subject matter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e239-d1e145": {
+    "summary": "Henry's determination in brief: the certitude of knowledge consists in clear cognition of truth and security from error, and these two do not meet equally in all that a person knows. In this life, then, whatever is known, from the first knowables to the last, is known by degrees of certitude that match the degrees of order among them.",
+    "claims": [
+      "In this life no one knows everything they know with equal certitude.",
+      "Degrees of certitude follow the degrees of order among knowables."
+    ],
+    "concepts": [
+      "degrees of certitude",
+      "order of knowables",
+      "clarity",
+      "freedom from error"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e239-d1e158": {
+    "summary": "Develops the answer from the side of the knower. Comparing the two kinds of certitude, the believer is more secure from error about the things of faith, held on the authority of the first truth, than about anything demonstrated, and could be brought to doubt a demonstrated conclusion more easily than an article of faith. Within certitude of clear knowledge, mathematics ranks highest for us, natural science lower because its objects are changeable, and divine science lowest because it is furthest from the senses. Within a single science principles are always more certain than what follows from them, because the light of the first principle shines more clearly in what is near it, as the eye sees near things better than remote ones.",
+    "claims": [
+      "The believer knows the things of faith, by adhering to the authority of the first truth, with greater security from error than anything known by natural reason, even by demonstration.",
+      "For human beings mathematics is the most certain science, natural philosophy less certain, and divine science the least.",
+      "Within any science principles are more certain than conclusions, and what is nearer the first principle more certain than what is further off."
+    ],
+    "concepts": [
+      "certitude of faith",
+      "degrees of certitude",
+      "division of the sciences",
+      "mathematics",
+      "first principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e239-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e239-d1e228": {
+    "summary": "Reply to the first objection: although all is known through the first principle, not everything stands in the same immediacy to it, so what is near is known more certainly than what is remote. Henry adds that not everything can be known by human beings from naturally known principles, but only what falls under natural reason.",
+    "claims": [
+      "Things known through one first principle differ in certitude according to their nearness to it.",
+      "Naturally known first principles extend only to what falls under natural reason."
+    ],
+    "concepts": [
+      "first principles",
+      "immediacy",
+      "limits of natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e239-d1e110",
+        "vn58an-d1e239-d1e158"
+      ]
+    }
+  },
+  "vn58an-d1e239-d1e241": {
+    "summary": "Reply to the second objection: truth is always pure in the thing but not in the knower, who receives it under a sensible species where the likeness of the true is mixed with that of the false, as brass is taken for gold. Where such deception is easiest, as in natural things known through the senses, certitude is least. Augustine's claim that truth does not suffer falsehood concerns the thing understood, and above all what is truth by essence; he uses it to show that the soul is truth only by participation.",
+    "claims": [
+      "Truth is always pure in the thing but can be mixed with falsehood on the side of the knower.",
+      "Things are less certainly known the more their knowledge is open to deception through sensible likenesses."
+    ],
+    "concepts": [
+      "purity of truth",
+      "deception",
+      "sensible species",
+      "truth by participation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e239-d1e123"
+      ]
+    }
+  }
+}

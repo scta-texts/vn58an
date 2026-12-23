@@ -1,0 +1,181 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:15Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e228.xml"
+  },
+  "vn58an-d1e228": {
+    "summary": "Does everyone know with certitude whatever they know? Yes: to know is to have certain cognition of truth, so uncertain cognition is opinion, not knowledge. Changeable things are known certainly through abstracted universals, morals through unchanging first principles of action, and supernatural things by a certitude that is free from error though not clear.",
+    "claims": [
+      "Whatever is known is known with some kind of certitude.",
+      "The first principles of morals are invariable, though the rules derived from them change.",
+      "Certitude about supernatural things is possible without clarity."
+    ],
+    "concepts": [
+      "certitude of knowledge",
+      "knowledge and opinion",
+      "moral principles",
+      "universals",
+      "certitude without clarity"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e228-d1e110",
+        "vn58an-d1e228-d1e132",
+        "vn58an-d1e228-d1e142",
+        "vn58an-d1e228-d1e155",
+        "vn58an-d1e228-d1e164",
+        "vn58an-d1e228-d1e193",
+        "vn58an-d1e228-d1e206",
+        "vn58an-d1e228-d1e271"
+      ]
+    }
+  },
+  "vn58an-d1e228-d1e110": {
+    "summary": "First objection that not everything known is known with certitude: what changes without ceasing cannot be grasped, since it is no longer the same before reason completes its judgment. Natural things are like this, so they may be known but not with certitude.",
+    "claims": [],
+    "concepts": [
+      "change",
+      "natural things",
+      "certitude of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e228-d1e132": {
+    "summary": "Second objection: matters so varied that error can hardly be avoided are not known with certitude. According to Aristotle all moral and legal matters are like this, yet we do know them.",
+    "claims": [],
+    "concepts": [
+      "moral knowledge",
+      "law",
+      "variability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e228-d1e142": {
+    "summary": "Third objection: our intellect stands to what is most evident in nature, namely divine and supernatural things, as a bat's eye to sunlight. As the bat has no certain cognition of the sun, so we may know such things but not with certitude.",
+    "claims": [],
+    "concepts": [
+      "bat's eye",
+      "divine things",
+      "weakness of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e228-d1e155": {
+    "summary": "Argument to the contrary: one knows only insofar as one grasps the truth, and in grasping the truth one cannot err. Where error is impossible there is certitude, so whatever is known is known with certitude.",
+    "claims": [
+      "Knowing a thing is grasping its truth, and this excludes error."
+    ],
+    "concepts": [
+      "truth",
+      "freedom from error",
+      "certitude of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e228-d1e164": {
+    "summary": "Henry's determination: for Aristotle to know is to have certain cognition of truth, so knowledge that is in no way certain is not knowledge; hence the Academics, holding everything uncertain, consistently denied knowledge. Since knowledge is possible, whatever a person knows they know with certitude, because when truth appears the mind certifies itself by its natural power of judgment. Mistakes come from judging by appearances before reason has done its work, so that opinion is taken for knowledge.",
+    "claims": [
+      "Whatever a human being knows, they know with some kind of certitude.",
+      "When truth appears to the mind, the mind certifies itself by its natural power of judgment.",
+      "People would never err in certifying if they waited for the judgment of reason."
+    ],
+    "concepts": [
+      "certitude of knowledge",
+      "knowledge and opinion",
+      "natural power of judgment",
+      "scepticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e228-d1e155"
+      ]
+    }
+  },
+  "vn58an-d1e228-d1e193": {
+    "summary": "Reply to the first objection: flux belongs to natural particulars, not to the universals abstracted from them, which remain in the mind and are objects of certain science. Science concerns things not as they exist outside in actuality but as their nature and quiddity is grasped by the mind, whether they exist or not.",
+    "claims": [
+      "There is certain science of changeable things through universals abstracted from them.",
+      "Science is of a thing's nature as grasped by the mind, whether or not the thing exists outside."
+    ],
+    "concepts": [
+      "universals",
+      "quiddity",
+      "change",
+      "object of science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e228-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e228-d1e206": {
+    "summary": "Reply to the second objection: in moral and legal matters only the proximate rules vary with place, time and person; the first principles of action (give each their due, wrong no one) are always and everywhere the same, and from them secondary rules can be set up that are certain for their circumstances. Using Aristotle's distinction of the justice that lays down law from the higher justice that directs law, Henry explains how the latter corrects a universal statute in cases the legislator did not foresee: a deposit is not to be returned to a thief or to a madman seeking his sword. There is therefore as much certitude in morals as there is knowledge.",
+    "claims": [
+      "The first principles of action are certain, infallible and unchanging, while the proximate rules drawn from them vary with times, places and persons.",
+      "A higher, directive justice corrects positive law where its universal wording fails in particular cases.",
+      "In moral matters there is as much certitude as there is knowledge."
+    ],
+    "concepts": [
+      "moral principles",
+      "positive law",
+      "equity",
+      "moral knowledge",
+      "legal exception"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e228-d1e132"
+      ]
+    }
+  },
+  "vn58an-d1e228-d1e271": {
+    "summary": "Reply to the third objection: we have little clear cognition of supernatural things, as the bat has of the sun, yet the little we have can be certain and free from any scruple of error. Certitude comes not only from clarity but also from freedom from error: the bat can be certain that the sun shines though it cannot see it clearly.",
+    "claims": [
+      "Knowledge of supernatural things can be certain without being clear."
+    ],
+    "concepts": [
+      "certitude without clarity",
+      "supernatural things",
+      "bat's eye",
+      "freedom from error"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e228-d1e142"
+      ]
+    }
+  }
+}

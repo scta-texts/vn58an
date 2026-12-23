@@ -1,0 +1,164 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1061.xml"
+  },
+  "vn58an-d1e1061": {
+    "summary": "Asks whether one untrained in the secular sciences can be a hearer of theology. For what is necessary for salvation no such training is needed, but for mastery it is, unless God gives special light, because theology's deeper questions are reached through creatures. The learned must come humbly, since pride in learning closes off what God reveals to little ones.",
+    "claims": [
+      "Secular learning is needed for mastery of theology, but not for salvation.",
+      "Knowledge of creatures sharpens the mind, guards against error and leads to God.",
+      "The learned must approach theology with humility."
+    ],
+    "concepts": [
+      "secular sciences",
+      "knowledge of creatures",
+      "mastery of theology",
+      "humility",
+      "philosophers"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1061-d1e110",
+        "vn58an-d1e1061-d1e129",
+        "vn58an-d1e1061-d1e141",
+        "vn58an-d1e1061-d1e154",
+        "vn58an-d1e1061-d1e340",
+        "vn58an-d1e1061-d1e351",
+        "vn58an-d1e1061-d1e364"
+      ]
+    }
+  },
+  "vn58an-d1e1061-d1e110": {
+    "summary": "First argument that a hearer of theology must be trained in the secular sciences: knowledge of creatures is the step by which one rises to divine things, and these sciences teach it.",
+    "claims": [],
+    "concepts": [
+      "secular sciences",
+      "knowledge of creatures",
+      "hearer of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1061-d1e129": {
+    "summary": "Second argument: hearers should have the knowledge without which their acuteness is blunted, and Bede says that to forbid readers secular books dims their light and makes them fail.",
+    "claims": [],
+    "concepts": [
+      "secular sciences",
+      "hearer of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1061-d1e141": {
+    "summary": "Argument to the contrary: a hearer to whom God does not please to reveal this science is unfit, and Christ says that it is hidden from the wise and revealed to little ones.",
+    "claims": [],
+    "concepts": [
+      "revelation",
+      "worldly wisdom",
+      "hearer of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1061-d1e154": {
+    "summary": "Henry's determination. One who seeks only what he must believe and do needs no secular sciences, for Scripture's surface teaches this to anyone. One who seeks mastery, especially in Henry's own time, must have them unless specially enlightened by God, since theology's deepest questions need guidance from the properties of creatures. Such knowledge is useful to every hearer with faith and charity for four reasons: it sharpens the mind, exposes the errors of secular teachers, prevents errors about creatures that become errors about God, like those of idolaters and Manichaeans, and leads from creatures to God, whose power shows in their magnitude, wisdom in their beauty, and goodness in their goodness.",
+    "claims": [
+      "One who seeks only what is necessary for salvation does not need the secular sciences.",
+      "One who seeks mastery of theology must be trained in the secular sciences, unless he is specially enlightened by God.",
+      "Error about creatures leads to false belief about God."
+    ],
+    "concepts": [
+      "secular sciences",
+      "knowledge of creatures",
+      "mastery of theology",
+      "knowledge necessary for salvation",
+      "knowledge of God through creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1061-d1e110",
+        "vn58an-d1e1061-d1e129"
+      ]
+    }
+  },
+  "vn58an-d1e1061-d1e340": {
+    "summary": "Reply to the first argument: knowledge of creatures is a needed step for those who are to rise to the perfection of divine knowledge, not for those content with what is necessary for salvation, for whom a modest knowledge of nature is enough.",
+    "claims": [
+      "Extensive knowledge of creatures is needed for the perfection of theology, but not for salvation."
+    ],
+    "concepts": [
+      "knowledge of creatures",
+      "mastery of theology",
+      "knowledge necessary for salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1061-d1e110",
+        "vn58an-d1e1061-d1e154"
+      ]
+    }
+  },
+  "vn58an-d1e1061-d1e351": {
+    "summary": "Reply to the second argument: lack of these sciences does blunt the mind for perfect knowledge of divine things, but not so much that hearers cannot grasp what is necessary for salvation.",
+    "claims": [
+      "Lack of secular learning does not prevent anyone from grasping what is necessary for salvation."
+    ],
+    "concepts": [
+      "secular sciences",
+      "knowledge necessary for salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1061-d1e129",
+        "vn58an-d1e1061-d1e154"
+      ]
+    }
+  },
+  "vn58an-d1e1061-d1e364": {
+    "summary": "Reply to the argument to the contrary: God hides this science from those proud of their wisdom, not from the acute as such; pride harms a hearer more than secular learning helps him, so the learned must come to it humbly. Had the philosophers stayed with what reason showed and thanked God for it, they would have been supremely disposed to be cleansed by faith and to receive this science. In pride they credited themselves, rashly searched into what lies beyond reason, and fell into error.",
+    "claims": [
+      "God hides theology from those proud of their wisdom, not from the intelligent as such.",
+      "Pride in secular learning harms a hearer of theology more than the learning helps.",
+      "Philosophers who had thanked God for what reason showed them would have been best disposed to receive theology."
+    ],
+    "concepts": [
+      "humility",
+      "pride",
+      "worldly wisdom",
+      "philosophers",
+      "secular sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1061-d1e141",
+        "vn58an-d1e1061-d1e154"
+      ]
+    }
+  }
+}

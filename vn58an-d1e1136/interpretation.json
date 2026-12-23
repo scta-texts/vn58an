@@ -1,0 +1,223 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1136.xml"
+  },
+  "vn58an-d1e1136": {
+    "summary": "Asks whether theology can be learned without the light of faith, and denies it. As its truths are not evident to us, we must first believe God, who alone knows them, by an infused faith that trusts in him; only then can we come to understand. An unbeliever may understand the terms of the articles, but lacks assent and so has only an imaginary notion of their truth.",
+    "claims": [
+      "Theology cannot be learned without infused faith.",
+      "Faith precedes and prepares understanding of supernatural truths, and it is reasonable that it should.",
+      "An unbeliever can understand the terms of the articles but has only an imaginary notion of their truth."
+    ],
+    "concepts": [
+      "light of faith",
+      "infused faith",
+      "belief and understanding",
+      "terms and propositions",
+      "assent"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1136-d1e110",
+        "vn58an-d1e1136-d1e128",
+        "vn58an-d1e1136-d1e149",
+        "vn58an-d1e1136-d1e156",
+        "vn58an-d1e1136-d1e163",
+        "vn58an-d1e1136-d1e247",
+        "vn58an-d1e1136-d1e278",
+        "vn58an-d1e1136-d1e341",
+        "vn58an-d1e1136-d1e355",
+        "vn58an-d1e1136-d1e403"
+      ]
+    }
+  },
+  "vn58an-d1e1136-d1e110": {
+    "summary": "First objection, that theology can be learned without the light of faith: prophetic knowledge by revelation needs no less light than learning this science from teaching, and prophecy does not require the light of faith.",
+    "claims": [],
+    "concepts": [
+      "prophecy",
+      "light of faith",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1136-d1e128": {
+    "summary": "Second objection: we know principles insofar as we know their terms, and without faith one can know the terms of this science, such as God, world, suffer, virgin and mother. He can therefore know the principles made of them, and everything that follows.",
+    "claims": [],
+    "concepts": [
+      "terms and propositions",
+      "principles of theology",
+      "light of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1136-d1e149": {
+    "summary": "Third objection: unbelievers and heretics who feigned faith could study this science under catholic masters and become masters who teach others, as Arius did.",
+    "claims": [],
+    "concepts": [
+      "unbelievers",
+      "heresy",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1136-d1e156": {
+    "summary": "Argument to the contrary: a gloss says that the wisdom Paul speaks among the perfect cannot be comprehended by human reason but is believed by the Spirit's power, and so cannot be learned without faith.",
+    "claims": [],
+    "concepts": [
+      "light of faith",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1136-d1e163": {
+    "summary": "Begins the determination. A learner who cannot at once see the evident truth must first believe the one who knows it. Theology's truths are beyond us, and only God knows himself perfectly, so the learner must first believe God as witness of what the science says, through other witnesses to whom he revealed it. The human witnesses give the words; God alone gives understanding, and in the common course he gives it only after faith, by which a person becomes fit to see by evidence of the thing or of reason what he held by faith.",
+    "claims": [
+      "A learner who cannot see the truth evidently must first believe a teacher who knows it.",
+      "To learn theology one must first believe God as witness of its truths.",
+      "Understanding of theology comes from God alone, and commonly only after faith."
+    ],
+    "concepts": [
+      "belief and understanding",
+      "light of faith",
+      "divine testimony",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1136-d1e156"
+      ]
+    }
+  },
+  "vn58an-d1e1136-d1e247": {
+    "summary": "Adds that this faith is not one produced by plausible reasons but infused by God, since no reason taken from lower things is enough and the human mind could not grasp one from above. It persuades reason that Scripture is God's word and inclines the will to hold the intellect captive and make it assent to what it does not see. With Augustine: we believe in order to know, and understanding is the reward of faith.",
+    "claims": [
+      "The faith by which we believe Scripture is infused by God, not produced by plausible arguments.",
+      "Infused faith inclines the will to make the intellect assent to what it does not see."
+    ],
+    "concepts": [
+      "infused faith",
+      "assent",
+      "will and intellect",
+      "belief and understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1136-d1e163"
+      ]
+    }
+  },
+  "vn58an-d1e1136-d1e278": {
+    "summary": "Adds that the faith that leads to understanding is not just believing God as a true witness, which demons do, but believing in him, trusting in him as author and rewarder. That faith should precede understanding is not a mere rule but itself reasonable, as Augustine shows, so some reason, the one that persuades us of this, comes before faith. Henry concludes that without faith theology cannot be learned, since without it one could not assent to what it says, much less understand it.",
+    "claims": [
+      "The faith that leads to understanding is believing in God, not merely believing God as a truthful witness.",
+      "It is reasonable that faith should precede understanding of what exceeds our reason.",
+      "Theology cannot be learned without faith."
+    ],
+    "concepts": [
+      "believing in God",
+      "faith and reason",
+      "belief and understanding",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1136-d1e163",
+        "vn58an-d1e1136-d1e247"
+      ]
+    }
+  },
+  "vn58an-d1e1136-d1e341": {
+    "summary": "Reply to the first objection: a prophet either does not understand at all what he prophesies, as with Caiaphas, or necessarily has faith in it, at least unformed faith from a gift freely given.",
+    "claims": [
+      "A prophet who understands his prophecy has at least unformed faith in it."
+    ],
+    "concepts": [
+      "prophecy",
+      "unformed faith",
+      "grace freely given"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1136-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e1136-d1e355": {
+    "summary": "Reply to the second objection, on terms and propositions. Sometimes a proposition's truth is caused by the nature of its terms, and sometimes the terms only admit a truth caused by something else. In the first case, where natural light knows the terms completely, it knows the proposition too; but terms such as God and Trinity, insofar as they cause the truth that God is three and one, are knowable completely only by supernatural light. In the second case, as with a mule speaking or a virgin giving birth, the terms are fully known naturally but the truth only by supernatural light, because a supernatural agent causes it.",
+    "claims": [
+      "Natural light knows terms such as God and Trinity incompletely, not insofar as they cause the truth that God is three and one.",
+      "Where a supernatural agent causes a proposition's truth, the terms may be known naturally but the truth only by supernatural light."
+    ],
+    "concepts": [
+      "terms and propositions",
+      "supernatural light",
+      "articles of faith",
+      "natural light",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1136-d1e128"
+      ]
+    }
+  },
+  "vn58an-d1e1136-d1e403": {
+    "summary": "Reply to the third objection. Complete knowledge needs both assent to a truth and judgment from evidence; assent can exist without evidence, on authority, as the blind believe the sighted about colours. The believer's knowledge is not merely verbal like the blind man's, though, for he understands what the terms signify but not the evident truth of the propositions. The unbeliever grasps the terms but denies the proposition, so he has only an imaginary notion, like that of a golden mountain, and no understanding. So one must understand the terms to believe, and believe the propositions to understand them.",
+    "claims": [
+      "Without faith an unbeliever can have only an imaginary notion of supernatural truths, not intellectual knowledge.",
+      "Assent to truth on authority can exist without any evident perception of it.",
+      "One must understand the terms in order to believe the propositions, and believe the propositions in order to understand them."
+    ],
+    "concepts": [
+      "unbelievers",
+      "assent",
+      "evidence",
+      "terms and propositions",
+      "belief and understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1136-d1e149",
+        "vn58an-d1e1136-d1e355"
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e979.xml"
+  },
+  "vn58an-d1e979": {
+    "summary": "Asks whether the first teachers of theology had to be simple and uneducated. Henry answers yes, for three reasons: so that the authority of the first truth would appear without suspicion of human invention, so that no one would credit the choice to his own standing, and so that the wise would be confounded. The conversion of the world by such men is itself the greatest argument for the faith.",
+    "claims": [
+      "The first teachers of theology were rightly simple and uneducated.",
+      "Their success shows that faith rests on divine power and not on human wisdom.",
+      "The learned were called afterwards, not rejected."
+    ],
+    "concepts": [
+      "first teachers of the faith",
+      "worldly wisdom",
+      "divine authority",
+      "conversion of the world",
+      "miracles"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e979-d1e110",
+        "vn58an-d1e979-d1e134",
+        "vn58an-d1e979-d1e142",
+        "vn58an-d1e979-d1e151",
+        "vn58an-d1e979-d1e234",
+        "vn58an-d1e979-d1e243",
+        "vn58an-d1e979-d1e372",
+        "vn58an-d1e979-d1e406"
+      ]
+    }
+  },
+  "vn58an-d1e979-d1e110": {
+    "summary": "First argument that the first teachers should not have been simple and uneducated: they should have been those by whom the world could most easily be converted. The wise could do this more easily, since people then believed only what natural reason could investigate.",
+    "claims": [],
+    "concepts": [
+      "first teachers of the faith",
+      "worldly wisdom",
+      "conversion of the world"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e979-d1e134": {
+    "summary": "Second argument: a science resting on authority alone and taught to be believed should first be taught by those most readily believed, and these are the wise, not the uneducated.",
+    "claims": [],
+    "concepts": [
+      "first teachers of the faith",
+      "authority",
+      "belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e979-d1e142": {
+    "summary": "Argument to the contrary from a gloss: Nathanael was not chosen as an apostle because he was learned, for all the apostles were first taken from the uneducated, to confound the wise.",
+    "claims": [],
+    "concepts": [
+      "first teachers of the faith",
+      "apostles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e979-d1e151": {
+    "summary": "Henry's determination, with its first reason. The first teachers were indeed simple and uneducated, fishermen untrained in the liberal arts. Theology rests not on human reason or testimony but on the first truth, so it had to be taught at the start by those in whom the authority of that truth would show most, and who could not be suspected of having invented it or argued people into it. The effect of such teachers in converting the world confounded the wise.",
+    "claims": [
+      "The first teachers of theology were rightly simple and uneducated people.",
+      "Their simplicity showed that the faith rested on the authority of the first truth and not on human invention or argument."
+    ],
+    "concepts": [
+      "first teachers of the faith",
+      "first truth",
+      "worldly wisdom",
+      "divine authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e979-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e979-d1e234": {
+    "summary": "Second reason: had the wise, powerful and noble been chosen, the power of the preaching would have been credited to their standing, and they would have thought themselves chosen for it and grown proud.",
+    "claims": [
+      "The simple were chosen first so that neither the preaching's power nor the choice itself would be credited to human standing."
+    ],
+    "concepts": [
+      "first teachers of the faith",
+      "pride",
+      "humility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e979-d1e151"
+      ]
+    }
+  },
+  "vn58an-d1e979-d1e243": {
+    "summary": "Third reason: to confound the wise of the world, who could not convert even one people to their schools, when they saw the world converted by the apostles. With Paul and Augustine Henry adds that the wise and noble were not rejected but put later: the fisherman first, then through him the orator and the emperor. Paul, the learned exception, gave up his learning and preached in the power of the Spirit, so that faith should rest on God's power and not on human wisdom.",
+    "claims": [
+      "The conversion of the world by the uneducated confounds the wise, who could not convert a single people.",
+      "The learned were not rejected but were called after the simple.",
+      "Paul set aside his learning in preaching, so that faith might rest on the power of God."
+    ],
+    "concepts": [
+      "first teachers of the faith",
+      "worldly wisdom",
+      "Paul",
+      "conversion of the world",
+      "miracles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e979-d1e151",
+        "vn58an-d1e979-d1e234"
+      ]
+    }
+  },
+  "vn58an-d1e979-d1e372": {
+    "summary": "Reply to the first argument: the world could not have been converted more easily by the wise, for by its own wisdom it could not know God or receive the word of faith, but only by the Spirit working inwardly by grace and outwardly by miracles. Even Plato, as Augustine imagines, would have said that no man could persuade people of such things without divine enlightenment.",
+    "claims": [
+      "The world could receive the faith only by the Spirit's inward grace and outward miracles, not by worldly wisdom."
+    ],
+    "concepts": [
+      "conversion of the world",
+      "worldly wisdom",
+      "grace",
+      "miracles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e979-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e979-d1e406": {
+    "summary": "Reply to the second argument: the wise would have been believed more if the apostles had taught on their own authority. Since they taught by divine power, working within and shining out in miracles, the uneducated were believed more, there being no suspicion of human cleverness. The world's conversion in this way is the greatest argument for the truth of the faith, and Christ himself confirmed his teaching by his works of power.",
+    "claims": [
+      "The uneducated were believed more than the wise would have been, because no human cleverness could be suspected in them.",
+      "The conversion of the world by the apostles is the greatest argument for the truth of the faith."
+    ],
+    "concepts": [
+      "motives of credibility",
+      "miracles",
+      "conversion of the world",
+      "first teachers of the faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e979-d1e134",
+        "vn58an-d1e979-d1e151"
+      ]
+    }
+  }
+}

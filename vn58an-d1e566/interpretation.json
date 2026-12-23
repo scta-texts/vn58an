@@ -1,0 +1,275 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:28Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e566.xml"
+  },
+  "vn58an-d1e566": {
+    "summary": "Is theology properly called wisdom? Yes, above all human sciences. Wisdom excels other science by the certitude that comes from considering the first and highest causes, a certitude belonging to the thing known and not to its evidence for us. Theology treats God as its principal subject, in a divine way and by revelation; it therefore outranks metaphysics though it has less evidence of its object. Only the contemplation of heaven is wisdom absolutely.",
+    "claims": [
+      "Theology alone is wisdom without qualification among the sciences of this life.",
+      "What makes a science wisdom is the certitude of its object, not its evidence to the knower.",
+      "Theology takes its principles from God's testimony, which does not lessen its dignity."
+    ],
+    "concepts": [
+      "theology as wisdom",
+      "science and wisdom",
+      "evidence",
+      "first causes",
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e566-d1e110",
+        "vn58an-d1e566-d1e127",
+        "vn58an-d1e566-d1e135",
+        "vn58an-d1e566-d1e145",
+        "vn58an-d1e566-d1e152",
+        "vn58an-d1e566-d1e159",
+        "vn58an-d1e566-d1e207",
+        "vn58an-d1e566-d1e286",
+        "vn58an-d1e566-d1e370",
+        "vn58an-d1e566-d1e405",
+        "vn58an-d1e566-d1e418",
+        "vn58an-d1e566-d1e425",
+        "vn58an-d1e566-d1e463"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e110": {
+    "summary": "First objection that theology should not be called wisdom: the science that is wisdom does not take its principles from another, while others take theirs from it, by Aristotle. Theology takes its principles from another, on whose testimony it believes them.",
+    "claims": [],
+    "concepts": [
+      "theology as wisdom",
+      "principles of theology",
+      "testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e566-d1e127": {
+    "summary": "Second objection: wisdom should prove the principles of the other sciences against those who deny them, but theology has nothing better known to the intellect than those principles and so cannot.",
+    "claims": [],
+    "concepts": [
+      "theology as wisdom",
+      "principles of the sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e566-d1e135": {
+    "summary": "Third objection: by Augustine faith belongs to science (scientia) and not to wisdom, so theology, which is the science of faith, is properly science.",
+    "claims": [],
+    "concepts": [
+      "theology as wisdom",
+      "faith",
+      "science and wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e566-d1e145": {
+    "summary": "Fourth objection: the science that is wisdom is for its own sake, but theology is not, since by John 20 Scripture was written that people might believe and, believing, have life.",
+    "claims": [],
+    "concepts": [
+      "theology as wisdom",
+      "knowledge for its own sake"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e566-d1e152": {
+    "summary": "Argument to the contrary: Paul says that we speak wisdom among the perfect, which the gloss explains as concerning the secrets of God, and theology is above all about these.",
+    "claims": [
+      "Theology is wisdom because it concerns the secrets of God."
+    ],
+    "concepts": [
+      "theology as wisdom",
+      "secrets of God",
+      "Paul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e566-d1e159": {
+    "summary": "First part of the determination: in a broad sense science may be called wisdom and wisdom science, but properly, by Augustine, science concerns human and temporal things and wisdom divine and eternal ones. Only theology has God as its principal subject and considers him in a divine and more than human way, while philosophy treats of God only in a human way, from sensible creatures; so theology alone is wisdom simply. To see how, one must look for the prerogative that wisdom adds to science.",
+    "claims": [
+      "Only theology, which has God as its principal subject and considers him in a divine way, is wisdom without qualification.",
+      "Philosophy considers God only in a human way, drawing its knowledge from creatures."
+    ],
+    "concepts": [
+      "theology as wisdom",
+      "science and wisdom",
+      "subject of theology",
+      "philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e207": {
+    "summary": "Second part of the determination: the prerogative of wisdom must lie in what is formal to science, namely certitude. Certitude comes from causes and principles, which are the more certain the higher they are, so wisdom is the science that considers the first and highest causes, above all the first cause, the ultimate good for whose sake everything is done and the first truth by which everything is known. This agrees with the marks by which Aristotle describes the wise person simply: knowing all things in a universal way, knowing difficult things, being more certain in causes, seeking knowledge for its own sake, and ordering and not being ordered.",
+    "claims": [
+      "Wisdom is distinguished from other science by its certitude, which comes from considering the first and highest causes.",
+      "Wisdom considers above all the ultimate good and the first truth."
+    ],
+    "concepts": [
+      "science and wisdom",
+      "certitude of knowledge",
+      "first causes",
+      "ultimate end",
+      "marks of the wise"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e159"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e286": {
+    "summary": "Third part of the determination, from those who are wise in a particular field: the wiser is always whoever knows prior causes. The certitude that makes a science wisdom is taken from the thing known, not from the evidence it has for the knower; otherwise mathematics and not metaphysics would be wisdom among the philosophical sciences, since our intellect is to the most evident things as a bat's eye to the sun. Theology considers the highest causes more deeply than any human science could, above all God as first truth and ultimate end, including what is naturally known to God alone and beyond even the highest angel, revealed to us through the Holy Spirit.",
+    "claims": [
+      "The certitude that makes a science wisdom is that of the thing known, not the evidence it has for the knower.",
+      "Theology considers God more deeply than philosophy can, including what God alone knows naturally of himself and has revealed."
+    ],
+    "concepts": [
+      "theology as wisdom",
+      "certitude of the thing known",
+      "evidence",
+      "metaphysics and mathematics",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e207"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e370": {
+    "summary": "Conclusion: theology is truly and properly wisdom above all human sciences, although it has less evidence of its object than the philosophical sciences have of theirs. In comparison with it all other cognition is to be called simply science, as a common name is left to what lacks a special prerogative. Whatever Aristotle says in praise of his wisdom, that it alone is free, divine and most honourable, applies more truly to theology, and he himself pointed to this by speaking of a science of divine things that God alone or chiefly has.",
+    "claims": [
+      "Theology is wisdom above all human sciences, even though it has less evidence of its object than they have of theirs.",
+      "Aristotle's praise of wisdom belongs more truly to theology than to metaphysics."
+    ],
+    "concepts": [
+      "theology as wisdom",
+      "evidence",
+      "metaphysics",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e207",
+        "vn58an-d1e566-d1e286"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e405": {
+    "summary": "Reply to the first objection: theology does not take its principles from another science, which would detract from its wisdom, but from God alone, its author. As first philosophy accepts its principles on the testimony of natural reason, which investigates that science, so theology accepts its own on the testimony of God, who reveals it.",
+    "claims": [
+      "Theology receives its principles from God, not from another science, and this does not lessen its dignity as wisdom."
+    ],
+    "concepts": [
+      "principles of theology",
+      "testimony of God",
+      "revelation",
+      "first philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e418": {
+    "summary": "Reply to the second objection: whether theology can prove the principles of the other sciences is deferred to the later question on its pre-eminence over them, where the argument fits better.",
+    "claims": [],
+    "concepts": [
+      "principles of the sciences",
+      "pre-eminence of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e127"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e425": {
+    "summary": "Reply to the third objection: in faith one can consider the habit, the way of knowing and the object. The first two belong to science, being temporal or destined to pass away; the object belongs partly to science, insofar as it includes temporal things, and partly to wisdom, insofar as it includes eternal ones. Some therefore said that theology is partly wisdom, partly science. But theology considers temporal things only as ordered to eternal ones, so it is wholly wisdom, as Christ is both our science and our wisdom, through whom we go to him.",
+    "claims": [
+      "Theology considers temporal things only as ordered to eternal ones, and so is wholly wisdom.",
+      "The habit and manner of faith belong to science, but its object, insofar as it is eternal, belongs to wisdom."
+    ],
+    "concepts": [
+      "faith",
+      "science and wisdom",
+      "temporal and eternal things",
+      "Christ as wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e135"
+      ]
+    }
+  },
+  "vn58an-d1e566-d1e463": {
+    "summary": "Reply to the fourth objection: strictly no science is for its own sake as science, since even the highest knowledge in heaven is ordered to enjoyment of the good by love. Aristotle was right only about what nature can attain, and wrong if he placed ultimate perfection there; philosophy is ordered to theology and theology to the clear knowledge of heaven. Yet as no further science is to be expected in this life, theology is most truly for its own sake and most properly wisdom here. Only the contemplation of heaven is wisdom absolutely, and beside it theology hardly deserves the name of science, though it is a kind of beginning of it.",
+    "claims": [
+      "No science is ultimately for its own sake, since even the vision of heaven is ordered to enjoyment by love.",
+      "Philosophy is ordered to theology and theology to the clear knowledge of heaven.",
+      "Theology is wisdom in the fullest sense available in this life, though only heavenly contemplation is wisdom absolutely."
+    ],
+    "concepts": [
+      "theology as wisdom",
+      "knowledge for its own sake",
+      "enjoyment of God",
+      "contemplation of heaven",
+      "love and knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e566-d1e145"
+      ]
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:45Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1125.xml"
+  },
+  "vn58an-d1e1125": {
+    "summary": "Asks whether theology can be learned without special divine illumination, and denies it: its matters exceed natural power, so the mind needs an infused light to strengthen and sharpen it. This light need not be sanctifying grace, so the wicked too can know theology; and philosophers knew at most what is appropriated to the divine persons.",
+    "claims": [
+      "Theology cannot be learned without special divine illumination.",
+      "The light required need not be sanctifying grace.",
+      "Philosophers did not reach the distinction of divine persons by natural reason."
+    ],
+    "concepts": [
+      "divine illumination",
+      "supernatural knowledge",
+      "grace freely given",
+      "Trinity",
+      "philosophers"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1125-d1e110",
+        "vn58an-d1e1125-d1e133",
+        "vn58an-d1e1125-d1e145",
+        "vn58an-d1e1125-d1e152",
+        "vn58an-d1e1125-d1e159",
+        "vn58an-d1e1125-d1e197",
+        "vn58an-d1e1125-d1e215",
+        "vn58an-d1e1125-d1e224",
+        "vn58an-d1e1125-d1e244"
+      ]
+    }
+  },
+  "vn58an-d1e1125-d1e110": {
+    "summary": "First objection, that theology can be learned without special divine illumination: a gloss says that the wicked know the hidden things of both Testaments, though they do not receive that illumination and shut it out by the darkness of sin.",
+    "claims": [],
+    "concepts": [
+      "divine illumination",
+      "sinful hearers",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1125-d1e133": {
+    "summary": "Second objection: the highest matter of this science is the distinction of the divine persons and the unity of their substance, and philosophers could learn this by natural reason, since Augustine read in Plato's books that the Word was in the beginning with God.",
+    "claims": [],
+    "concepts": [
+      "Trinity",
+      "philosophers",
+      "natural reason",
+      "Platonism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1125-d1e145": {
+    "summary": "First argument to the contrary: Augustine says that canonical Scripture concerns things that we ought to know but cannot know by ourselves, so a supernatural light is required.",
+    "claims": [],
+    "concepts": [
+      "divine illumination",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1125-d1e152": {
+    "summary": "Second argument to the contrary, from the same chapter: this science is about things remote from our inner senses, which cannot be learned without the illumination of a special light.",
+    "claims": [],
+    "concepts": [
+      "divine illumination",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1125-d1e159": {
+    "summary": "Begins the determination. Man is ordered to know some things with only natural light and general illumination, and others beyond all his natural power, for which he is both too weak and too dull. To know these he needs a special light infused to strengthen and raise his mind and sharpen its sight, a kind of health of the mind's eyes. Since theology concerns such things, it cannot be learned at all without special divine illumination.",
+    "claims": [
+      "Theology cannot be learned by man without special divine illumination.",
+      "Knowledge of supernatural things requires an infused light that strengthens and sharpens the mind."
+    ],
+    "concepts": [
+      "divine illumination",
+      "supernatural knowledge",
+      "natural light",
+      "learning theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1125-d1e145",
+        "vn58an-d1e1125-d1e152"
+      ]
+    }
+  },
+  "vn58an-d1e1125-d1e197": {
+    "summary": "Contrasts two ways in which reason moves in acquiring science. In natural sciences it goes by its own motion from the known to the unknown; in supernatural matters it follows the motion of a higher intellectual nature that reveals them, as elementary bodies and the lower spheres have one motion of their own and another in which they follow the higher bodies.",
+    "claims": [
+      "In learning supernatural things human reason follows the motion of a higher intellect that reveals them."
+    ],
+    "concepts": [
+      "supernatural knowledge",
+      "natural reason",
+      "revelation",
+      "motion of the heavens"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1125-d1e159"
+      ]
+    }
+  },
+  "vn58an-d1e1125-d1e215": {
+    "summary": "Reply to the first objection: the wicked can know the mysteries of this science, but not without some special light. It is not the light of sanctifying grace, which they lack, but of grace given freely, often to the wicked, for the use of believers.",
+    "claims": [
+      "The wicked can know theology by a freely given light that is not sanctifying grace."
+    ],
+    "concepts": [
+      "grace freely given",
+      "sanctifying grace",
+      "divine illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1125-d1e110",
+        "vn58an-d1e1125-d1e159"
+      ]
+    }
+  },
+  "vn58an-d1e1125-d1e224": {
+    "summary": "Reply to the second objection: philosophers did not know the distinction of persons by natural reason. What Augustine found in Plato's books Plato took from others, the prophets, since Augustine thinks it probable that he met Jeremiah's teaching in Egypt.",
+    "claims": [
+      "Philosophers did not discover the distinction of the divine persons by natural reason."
+    ],
+    "concepts": [
+      "Trinity",
+      "philosophers",
+      "Platonism",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1125-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e1125-d1e244": {
+    "summary": "Answers a further objection, that Augustine says some philosophers saw that God had an only-begotten Son through whom all was made. They saw the divine mind, not as the distinct person that the believer holds, but as an essential art and concept of the divine mind that is appropriated to the Son. They thus grasped what is appropriated to the persons, not what is proper to them.",
+    "claims": [
+      "Philosophers knew what is appropriated to the divine persons, not what is proper to them."
+    ],
+    "concepts": [
+      "Trinity",
+      "appropriation to divine persons",
+      "philosophers",
+      "divine mind"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1125-d1e224"
+      ]
+    }
+  }
+}

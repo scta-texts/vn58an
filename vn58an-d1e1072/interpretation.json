@@ -1,0 +1,160 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1072.xml"
+  },
+  "vn58an-d1e1072": {
+    "summary": "Asks whether everyone ought to hear theology. The obligation follows from the end of human life. Ordinary people need only the preaching that instructs them in faith and morals, but those who will care for souls must study it, and so must the talented and educated unless legitimate business prevents them.",
+    "claims": [
+      "For ordinary people preaching that teaches what is necessary for salvation is enough.",
+      "Those who will care for souls must study theology.",
+      "Talented people without legitimate hindrance are answerable if they neglect it."
+    ],
+    "concepts": [
+      "duty to hear theology",
+      "care of souls",
+      "preaching",
+      "knowledge necessary for salvation",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1072-d1e110",
+        "vn58an-d1e1072-d1e123",
+        "vn58an-d1e1072-d1e135",
+        "vn58an-d1e1072-d1e147",
+        "vn58an-d1e1072-d1e413",
+        "vn58an-d1e1072-d1e431",
+        "vn58an-d1e1072-d1e438"
+      ]
+    }
+  },
+  "vn58an-d1e1072-d1e110": {
+    "summary": "First argument that everyone is bound to hear theology: Paul says that whoever is ignorant of the Lord's commands will be ignored, that is, rejected in the life to come, and these are not known without hearing this science.",
+    "claims": [],
+    "concepts": [
+      "duty to hear theology",
+      "ignorance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1072-d1e123": {
+    "summary": "Second argument: everyone should use what God has granted him for its purpose. Scripture was given to all for their instruction, and is used only by being heard.",
+    "claims": [],
+    "concepts": [
+      "duty to hear theology",
+      "instruction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1072-d1e135": {
+    "summary": "Argument to the contrary: no one is bound to what he can reach his end without, and Augustine says that simple faith keeps the multitude perfectly safe.",
+    "claims": [],
+    "concepts": [
+      "duty to hear theology",
+      "simple faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1072-d1e147": {
+    "summary": "Henry's determination takes the obligation from the end, the vision of God: those are bound to hear theology whom its neglect would exclude from that end. Ordinary people without the talent for it need hear only preaching, enough for faith, hope and charity, for whoever has charity holds what is clear in Scripture and what is hidden. Those who mean to accept the care of souls must study it, by lectures if preaching is not enough, or they act presumptuously. Talented and educated people who seek no office are excused by legitimate business but otherwise must study, since they will answer for their talent; to omit it from contempt, or because other sciences are preferred, is worse.",
+    "claims": [
+      "Only those whom neglecting theology would exclude from beatitude are bound to hear it.",
+      "For ordinary people preaching is enough, and one who has faith, hope and charity needs the Scriptures only to teach others.",
+      "Those who will have the care of souls, and talented people without legitimate hindrance, are bound to study theology."
+    ],
+    "concepts": [
+      "duty to hear theology",
+      "care of souls",
+      "charity",
+      "preaching",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1072-d1e110",
+        "vn58an-d1e1072-d1e123",
+        "vn58an-d1e1072-d1e135"
+      ]
+    }
+  },
+  "vn58an-d1e1072-d1e413": {
+    "summary": "Reply to the first argument: Paul speaks of what builds up faith and conduct and is necessary for salvation, which anyone can learn from preaching, not of hidden mysteries that few understand and that are learned only in lectures.",
+    "claims": [
+      "What is necessary for salvation can be learned by anyone from preaching."
+    ],
+    "concepts": [
+      "ignorance",
+      "preaching",
+      "knowledge necessary for salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1072-d1e110",
+        "vn58an-d1e1072-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e1072-d1e431": {
+    "summary": "Reply to the second argument: Scripture is given for the use of all, and all should use it for their instruction, by hearing either lectures or preaching.",
+    "claims": [
+      "All should use Scripture for their instruction, through lectures or preaching."
+    ],
+    "concepts": [
+      "instruction",
+      "preaching",
+      "public lectures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1072-d1e123",
+        "vn58an-d1e1072-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e1072-d1e438": {
+    "summary": "Comment on the argument to the contrary: it is true of ordinary people that they can reach their end without hearing this science, but not of those who prepare to govern others or are able to profit greatly themselves and others by it.",
+    "claims": [
+      "Those who prepare to govern others, or who could benefit themselves and others greatly, may not neglect theology."
+    ],
+    "concepts": [
+      "duty to hear theology",
+      "care of souls",
+      "simple faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1072-d1e135",
+        "vn58an-d1e1072-d1e147"
+      ]
+    }
+  }
+}

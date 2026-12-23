@@ -1,0 +1,141 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e478.xml"
+  },
+  "vn58an-d1e478": {
+    "summary": "Should one study in order to know everything? No. The project of ascending to God through knowledge of all creatures is impossible in a short life and distracts from what is useful for salvation. One should study what is necessary for the life to come, and leave fullness of knowledge to the vision of God.",
+    "claims": [
+      "It is vain to study in order to know everything.",
+      "Study should serve faith and the life to come."
+    ],
+    "concepts": [
+      "study of everything",
+      "curiosity",
+      "useful knowledge",
+      "knowledge of God through creatures"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e478-d1e110",
+        "vn58an-d1e478-d1e119",
+        "vn58an-d1e478-d1e131",
+        "vn58an-d1e478-d1e140",
+        "vn58an-d1e478-d1e238",
+        "vn58an-d1e478-d1e251"
+      ]
+    }
+  },
+  "vn58an-d1e478-d1e110": {
+    "summary": "First argument that one should study to know everything: study should perfect the knowledge in which one is imperfect, and human beings are imperfect in all knowledge.",
+    "claims": [],
+    "concepts": [
+      "study of everything",
+      "imperfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e478-d1e119": {
+    "summary": "Second argument: other knowledge is to be sought for the sake of knowing God, and all knowledge serves this, since by Hugh of St Victor the highest good can be contemplated in every good that shares in it.",
+    "claims": [],
+    "concepts": [
+      "study of everything",
+      "knowledge of God through creatures",
+      "Hugh of St Victor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e478-d1e131": {
+    "summary": "Argument to the contrary: one should not study what one cannot come to know, and by Aristotle and Averroes no one can grasp the whole of truth or even a great part of it.",
+    "claims": [
+      "No human being can come to know everything."
+    ],
+    "concepts": [
+      "limits of human knowledge",
+      "study of everything"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e478-d1e140": {
+    "summary": "Henry's determination: some held that one must investigate all creatures to ascend to perfect knowledge of God, since a cause shines fully only in its whole effect, and placed the goal of life in this. As regards purely natural knowledge of God the reasoning was sound, but the project was vain, since life is short, experience fallible and knowledge deep, as Hippocrates says. One should not study to know everything: it is impossible, and it would mean neglecting what is more useful. One should study what serves the life to come, and among that the more necessary. Excessive inquiry leads to pride and to heresy about creator or creature, though God allows it as an occupation against idleness.",
+    "claims": [
+      "One should not study in order to know everything in this life, since that is impossible and leads to neglect of what is more useful.",
+      "Study should be directed to what is useful for the life to come, and first to what is most necessary.",
+      "Curiosity beyond measure about God or creatures leads into error and heresy."
+    ],
+    "concepts": [
+      "study of everything",
+      "curiosity",
+      "knowledge of God through creatures",
+      "useful knowledge",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e478-d1e131"
+      ]
+    }
+  },
+  "vn58an-d1e478-d1e238": {
+    "summary": "Reply to the first argument: human imperfection cannot be filled in this life by knowledge of creatures, but will be in the next, when, as Gregory says, whoever sees the one who sees all things will not fail to see anything. This is for those who here seek soberly only what they need, investigating everything for the service of the doctrine of faith, whose knowledge is more necessary for perfection than any philosophical discipline.",
+    "claims": [
+      "Human imperfection in knowledge will be filled only by the vision of God.",
+      "The knowledge of faith is more necessary for human perfection than any philosophical discipline."
+    ],
+    "concepts": [
+      "vision of God",
+      "imperfection",
+      "doctrine of the faith",
+      "Gregory the Great"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e478-d1e110",
+        "vn58an-d1e478-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e478-d1e251": {
+    "summary": "Reply to the second argument: the highest good can indeed be contemplated in every creature, but one cannot examine them all, nor need one inquire further than suffices for the knowledge of faith and piety.",
+    "claims": [
+      "There is no need to investigate creatures beyond what suffices for the knowledge of faith and piety."
+    ],
+    "concepts": [
+      "knowledge of God through creatures",
+      "knowledge of faith",
+      "moderation in study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e478-d1e119",
+        "vn58an-d1e478-d1e140"
+      ]
+    }
+  }
+}

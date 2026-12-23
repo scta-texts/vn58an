@@ -1,0 +1,184 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:41:26Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e523.xml"
+  },
+  "vn58an-d1e523": {
+    "summary": "Should knowledge be sought for its own sake? Formally yes, since it is good and delightful in itself; finally no. In this life practical knowledge is ordered to action and speculative knowledge to love, and all knowledge to charity, which unites more closely to God. But Henry rejects the view that knowledge is simply for action, since moral action itself serves the vision of God.",
+    "claims": [
+      "No knowledge is to be studied in this life as an ultimate end.",
+      "Speculative knowledge is ordered to love, practical knowledge to action.",
+      "Charity is the end of all knowledge, because it unites more closely to God than knowing does.",
+      "Moral action is ordered to knowledge of God and not the reverse."
+    ],
+    "concepts": [
+      "knowledge for its own sake",
+      "charity",
+      "practical and speculative",
+      "love and knowledge",
+      "formal and final cause"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e523-d1e110",
+        "vn58an-d1e523-d1e119",
+        "vn58an-d1e523-d1e129",
+        "vn58an-d1e523-d1e142",
+        "vn58an-d1e523-d1e167",
+        "vn58an-d1e523-d1e337",
+        "vn58an-d1e523-d1e363",
+        "vn58an-d1e523-d1e385"
+      ]
+    }
+  },
+  "vn58an-d1e523-d1e110": {
+    "summary": "First argument that knowledge should be sought for its own sake: one should study for the perfection of the intellect and the removal of ignorance, and knowing itself accomplishes both.",
+    "claims": [],
+    "concepts": [
+      "knowledge for its own sake",
+      "perfection of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e523-d1e119": {
+    "summary": "Second argument: what is ordered to an ultimate end is for that end's own sake. The ultimate end of study, an act proper to reason, is knowing, the furthest reason as reason can reach.",
+    "claims": [],
+    "concepts": [
+      "knowledge for its own sake",
+      "ultimate end",
+      "study"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e523-d1e129": {
+    "summary": "Third argument, from Aristotle and Averroes: the student desires knowledge for its own sake, and the philosophers philosophized for the sake of knowing and not for any advantage, which is why philosophical wisdom is called free.",
+    "claims": [],
+    "concepts": [
+      "knowledge for its own sake",
+      "freedom of philosophy",
+      "Aristotle",
+      "Averroes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e523-d1e142": {
+    "summary": "Argument to the contrary: Paul says that with all prophecy, mysteries and knowledge but without charity one is nothing. What profits nothing for life is not to be studied for its own sake.",
+    "claims": [
+      "Knowledge without charity profits nothing."
+    ],
+    "concepts": [
+      "charity",
+      "knowledge for its own sake",
+      "Paul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e523-d1e167": {
+    "summary": "Henry's determination. If 'for its own sake' names a formal cause, knowledge is to be sought for itself, being good and delightful in itself, while also being ordered to something else as end. If it names the final cause, some say that in this life one must study to act, since merit lies in the will and in action, not in knowing. Henry denies that this ranking of action over knowledge can stand: moral virtue clears the mind's eye to see God, so action is rather for knowledge, and the contemplative work is of itself of greater merit, though only with charity. Still, in this life no knowledge should be studied as an ultimate end: practical knowledge is for action and speculative knowledge for love of what is known, most of all Sacred Scripture, whose proper end is charity. He quotes Bernard on the motives of study: curiosity, vanity, gain, charity.",
+    "claims": [
+      "Knowledge is to be sought for itself as formally good, but not as the ultimate end of study.",
+      "Practical knowledge is ordered to action, and speculative knowledge to the love of what is known.",
+      "Moral action is for the sake of knowledge of God, and the contemplative work is of itself of greater merit than the active.",
+      "The proper end of Sacred Scripture is charity."
+    ],
+    "concepts": [
+      "knowledge for its own sake",
+      "formal and final cause",
+      "charity",
+      "practical and speculative",
+      "contemplative and active life"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e523-d1e142"
+      ]
+    }
+  },
+  "vn58an-d1e523-d1e337": {
+    "summary": "Reply to the first argument: it commits the fallacy of figure of speech by shifting from the concrete to the abstract sense of 'perfection'. It is true that one should study so that the intellect may become perfect, but it does not follow that one should study for the sake of the knowledge itself, which is the perfection. Knowledge perfects the intellect, beyond which it has no further perfection, but is not an end unto itself, since it is ordered to a further perfection in the human being.",
+    "claims": [
+      "Knowledge is the perfection of the intellect but is ordered to a further perfection of the human being."
+    ],
+    "concepts": [
+      "perfection of the intellect",
+      "fallacy of figure of speech",
+      "ultimate end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e523-d1e110",
+        "vn58an-d1e523-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e523-d1e363": {
+    "summary": "Reply to the second argument: the act of study in itself has knowing as its ultimate end, because the student as such seeks nothing more. But as commanded by a well-ordered will, study and its end are directed to a further end, that of another act, the act of love. The question concerns study in this second sense.",
+    "claims": [
+      "The act of study in itself ends in knowing, but a well-ordered will directs it further to love."
+    ],
+    "concepts": [
+      "study",
+      "command of the will",
+      "love",
+      "order of ends"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e523-d1e119",
+        "vn58an-d1e523-d1e167"
+      ]
+    }
+  },
+  "vn58an-d1e523-d1e385": {
+    "summary": "Reply to the third argument: Aristotle considered only the perfection attainable by purely natural powers, and within that he was right to make speculative knowledge the highest. He erred in denying any further perfection. There is one that consists in gifts of grace, which human beings can receive though not reach by nature, and all knowledge, natural or supernatural, is ordered to its act, love, since love unites more closely to the ultimate end. As Hugh says, God is loved more than understood; love enters where knowledge stands outside.",
+    "claims": [
+      "Aristotle was right that speculative knowledge is the highest natural perfection but wrong to deny a perfection of grace beyond it.",
+      "All knowledge, natural and supernatural, is ordered to charity, which unites one more closely to the ultimate end."
+    ],
+    "concepts": [
+      "error of the philosophers",
+      "perfection of grace",
+      "love and knowledge",
+      "charity",
+      "Hugh of St Victor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e523-d1e129",
+        "vn58an-d1e523-d1e167"
+      ]
+    }
+  }
+}

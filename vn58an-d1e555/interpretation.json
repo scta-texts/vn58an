@@ -1,0 +1,216 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:28Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e555.xml"
+  },
+  "vn58an-d1e555": {
+    "summary": "Is theology a science? Yes, in two ways. As any certain cognition is broadly called science, theology is one even about what is only believed. In the strict sense, which requires evidence of the thing, it is one insofar as what is believed becomes intelligible by a special supernatural light, though imperfectly and only for a few in this life. Its principles are the first objects of belief, from which reason under that light draws others.",
+    "claims": [
+      "Theology is a science in the broad sense because faith is a certain cognition.",
+      "It is a science in the strict sense insofar as what is believed is understood by a special supernatural light.",
+      "The first objects of belief are the principles of theology."
+    ],
+    "concepts": [
+      "theology as a science",
+      "certitude of faith",
+      "evidence",
+      "supernatural light",
+      "principles of theology"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e555-d1e110",
+        "vn58an-d1e555-d1e128",
+        "vn58an-d1e555-d1e138",
+        "vn58an-d1e555-d1e147",
+        "vn58an-d1e555-d1e158",
+        "vn58an-d1e555-d1e165",
+        "vn58an-d1e555-d1e268",
+        "vn58an-d1e555-d1e286",
+        "vn58an-d1e555-d1e340",
+        "vn58an-d1e555-d1e347"
+      ]
+    }
+  },
+  "vn58an-d1e555-d1e110": {
+    "summary": "First objection that theology is not a science: science is only of what has causes and principles, by Aristotle and Avicenna, but theology is about divine things, which have none and are themselves the causes and principles of other things.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "causes and principles",
+      "divine things"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e555-d1e128": {
+    "summary": "Second objection: science is of universals and intelligibles, but theology is mostly about particulars and sensible things, histories and human deeds, which by Augustine are believed and not understood.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "universals",
+      "sacred history"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e555-d1e138": {
+    "summary": "Third objection: theology is only cognition of what is held by faith and serves to produce faith (John 20). Science is not of what is held by faith, because it does away with faith, being of what is seen by the intellect, whereas faith is of what is not seen.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "faith and science",
+      "vision of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e555-d1e147": {
+    "summary": "Fourth objection: every science proceeds from self-evident principles, but theology proceeds only from things believed, which are not self-evident, since many contradict them.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "self-evident principles",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e555-d1e158": {
+    "summary": "Argument to the contrary: Augustine calls theology a science of those things which it is not good for us to be ignorant of and which we are not able to know by ourselves.",
+    "claims": [
+      "Theology is a science of what we ought not to be ignorant of but cannot know by ourselves."
+    ],
+    "concepts": [
+      "theology as a science",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e555-d1e165": {
+    "summary": "Henry's determination: theology concerns objects of belief, considered either simply as believed or as made intelligible. In a broad sense science is any certain cognition of truth, as opposed to opinion, doubt and suspicion; faith is included in it, so theology is a science even about what is only believed. In the strict sense science is only of what appears true to the intellect from the evidence of the thing, so that the intellect is its own witness and does not rely on another's testimony. This too is twofold: by the natural light, as in philosophy, or by a special supernatural light, as in theology, insofar as what is believed can be or has been understood. Such understanding is imperfect in this life and given to few, and some things believed may not be intelligible here at all.",
+    "claims": [
+      "In the broad sense, as any certain cognition of truth, theology is a science even of what is only believed.",
+      "In the strict sense science requires evidence of the thing to the intellect and is distinct from faith, which rests on another's testimony.",
+      "Theology is a science in the strict sense insofar as what is believed is made intelligible by a special supernatural light.",
+      "Such understanding is imperfect in this life and is given only to a few."
+    ],
+    "concepts": [
+      "theology as a science",
+      "certitude of faith",
+      "evidence",
+      "testimony",
+      "supernatural light"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e555-d1e158"
+      ]
+    }
+  },
+  "vn58an-d1e555-d1e268": {
+    "summary": "Reply to the first objection: theology does have principles, the first objects of belief, from which natural reason illumined by a supernatural light can draw later ones, as other sciences draw conclusions from first principles by the natural light. Even in divine things some are prior and principles of others: the Father is principle of the Son, and Father and Son of the Holy Spirit.",
+    "claims": [
+      "The principles of theology are the first objects of belief, from which others are drawn by reason under a supernatural light.",
+      "There is order and principle even within God, as the Father is principle of the Son."
+    ],
+    "concepts": [
+      "principles of theology",
+      "articles of faith",
+      "supernatural light",
+      "order in the Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e555-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e555-d1e286": {
+    "summary": "Reply to the second objection: what a science treats primarily must be universal and intelligible, and so it is in theology. Particular and sensible things come in secondarily, to make the principal matters clear, out of necessity, since we grasp divine things only through material guidance, and for convenience, since examples are easier to grasp than general statements. Yet the histories of Scripture are not mere examples, for then they would not belong to the integrity of faith; they are deeds that explain the law and themselves have the force of precepts.",
+    "claims": [
+      "Theology is primarily about universal and intelligible things and only secondarily about particular histories.",
+      "The histories of Scripture are not mere examples but deeds that explain the law and have the force of precept."
+    ],
+    "concepts": [
+      "sacred history",
+      "examples",
+      "universals",
+      "material guidance",
+      "integrity of the faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e555-d1e128"
+      ]
+    }
+  },
+  "vn58an-d1e555-d1e340": {
+    "summary": "Reply to the third objection: there is no science of what is held by faith if science is taken strictly, except insofar as what is believed is also intelligible; but in the broad sense there is science of it even as believed.",
+    "claims": [
+      "There is strict science of what is believed only insofar as it is intelligible."
+    ],
+    "concepts": [
+      "faith and science",
+      "theology as a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e555-d1e138",
+        "vn58an-d1e555-d1e165"
+      ]
+    }
+  },
+  "vn58an-d1e555-d1e347": {
+    "summary": "Reply to the fourth objection: theology does proceed from principles that are most evident and certain in their own truth, and certain to the believer by the certitude of faith, though they are not evident from the thing before what is believed is understood, and are not even held by faith without the light of faith.",
+    "claims": [
+      "The principles of theology are most certain in themselves and certain to believers by faith, though not evident to them."
+    ],
+    "concepts": [
+      "principles of theology",
+      "self-evident principles",
+      "certitude of faith",
+      "light of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e555-d1e147",
+        "vn58an-d1e555-d1e165"
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:15Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea2.xml"
+  },
+  "vn58an-qwwea2": {
+    "summary": "Introduces Article 2 on the mode of knowing and lists its six questions on the certitude of knowledge, moving from whether certitude is possible to its differences among objects, persons and natures.",
+    "claims": [],
+    "concepts": [
+      "certitude of knowledge",
+      "mode of knowing"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea2-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwea2-d1e107": {
+    "summary": "Opens Article 2, on the mode of knowing. Since a thing cannot be known without knowing how it is known, Henry turns from the possibility and acquisition of knowledge to its certitude, and lists six questions: whether a human being can know anything with certitude, whether each person knows with certitude whatever they know, whether one person knows all they know with equal certitude, whether different people know the same things with equal certitude, whether all are equally fit for certain knowledge, and whether all knowables are equally certain by nature.",
+    "claims": [],
+    "concepts": [
+      "certitude of knowledge",
+      "mode of knowing",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1016.xml"
+  },
+  "vn58an-d1e1016": {
+    "summary": "Asks whether a woman can be a hearer of theology. Every Christian must hear it for what is necessary for salvation, so women may and should hear it in preaching. Henry excludes them from the lectures in which its deeper matters are explained and from learning to teach and defend it, and disapproves of vernacular translations of Scripture for them.",
+    "claims": [
+      "Women, like all Christians, must hear theology for what is necessary for salvation.",
+      "Women may hear theology in preaching but not in lectures."
+    ],
+    "concepts": [
+      "women hearers",
+      "preaching",
+      "public lectures",
+      "knowledge necessary for salvation",
+      "vernacular Scripture"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1016-d1e110",
+        "vn58an-d1e1016-d1e128",
+        "vn58an-d1e1016-d1e140",
+        "vn58an-d1e1016-d1e147",
+        "vn58an-d1e1016-d1e251",
+        "vn58an-d1e1016-d1e264"
+      ]
+    }
+  },
+  "vn58an-d1e1016-d1e110": {
+    "summary": "First argument that a woman can and should be a hearer of theology: whoever is bound to know certain things may hear the science by which they are known, and women are bound to know what is necessary for salvation, which is known only from this science.",
+    "claims": [],
+    "concepts": [
+      "women hearers",
+      "knowledge necessary for salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1016-d1e128": {
+    "summary": "Second argument: nothing imperfect should be kept from pursuing its perfection. Women, like men, are imperfect in knowledge and virtue, which come from hearing this science.",
+    "claims": [],
+    "concepts": [
+      "women hearers",
+      "perfection of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1016-d1e140": {
+    "summary": "Argument to the contrary: this science is taught only in public lectures, and women may not learn there, since Paul tells them to ask their husbands at home.",
+    "claims": [],
+    "concepts": [
+      "women hearers",
+      "public lectures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1016-d1e147": {
+    "summary": "Henry's determination by successive distinctions. Since theology contains all that is necessary for salvation in faith and conduct, every Christian, women included, must hear it in some way. But one may learn just what to believe and do, or learn also to explain and defend it; the second is not for women, who may not teach publicly and whom he thinks intellectually too weak for it. Even in the first way a woman should learn only what suits her state, so he blames those who disclose Scripture's hidden matters to women or translate the sacred books for them into the vernacular. She may hear theology in preaching, public or private, but not in lectures.",
+    "claims": [
+      "Every Christian, women included, must hear theology in some way, since it contains what is necessary for salvation.",
+      "A woman may hear theology in preaching but not in public lectures.",
+      "A woman should be taught only what is necessary for her salvation and fitting to her state."
+    ],
+    "concepts": [
+      "women hearers",
+      "knowledge necessary for salvation",
+      "preaching",
+      "public lectures",
+      "vernacular Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1016-d1e110",
+        "vn58an-d1e1016-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e1016-d1e251": {
+    "summary": "Reply to the first argument: a woman may hear this science to learn what is necessary to her and nothing else, and through preaching, public or private, not through public lectures.",
+    "claims": [
+      "A woman may hear theology only for what is necessary to her, and through preaching."
+    ],
+    "concepts": [
+      "women hearers",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1016-d1e110",
+        "vn58an-d1e1016-d1e147"
+      ]
+    }
+  },
+  "vn58an-d1e1016-d1e264": {
+    "summary": "Reply to the second argument: women are imperfect as men are, but in Henry's view are not so disposed as to be perfected by this science as men are. They are therefore allowed to study it in this life only as far as suffices to reach the glory in which every imperfection will be made perfect.",
+    "claims": [
+      "A woman's study of theology in this life should extend only as far as suffices for reaching eternal glory."
+    ],
+    "concepts": [
+      "women hearers",
+      "perfection of knowledge",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1016-d1e128",
+        "vn58an-d1e1016-d1e147"
+      ]
+    }
+  }
+}

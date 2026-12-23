@@ -1,0 +1,140 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1027.xml"
+  },
+  "vn58an-d1e1027": {
+    "summary": "Asks whether a young man can be a hearer of theology. He should hear preaching and a plain reading of Scripture, to know what to believe, but as a rule is unfit for lectures on its deeper meaning, because his reason is unstable and his knowledge of the faith not yet fixed. Simple belief comes first and understanding follows with maturity.",
+    "claims": [
+      "No age is excluded from hearing theology through preaching.",
+      "The young are as a rule unsuited to advanced theological lectures."
+    ],
+    "concepts": [
+      "young hearers",
+      "preaching",
+      "public lectures",
+      "belief and understanding",
+      "simple doctrine"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1027-d1e110",
+        "vn58an-d1e1027-d1e121",
+        "vn58an-d1e1027-d1e131",
+        "vn58an-d1e1027-d1e140",
+        "vn58an-d1e1027-d1e252",
+        "vn58an-d1e1027-d1e272"
+      ]
+    }
+  },
+  "vn58an-d1e1027-d1e110": {
+    "summary": "First argument that a young man should not be a hearer of theology: it calls for more maturity than any secular science, and Aristotle says that the young are not suitable hearers even of political science.",
+    "claims": [],
+    "concepts": [
+      "young hearers",
+      "maturity of mind",
+      "political science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1027-d1e121": {
+    "summary": "Second argument: solid food, which the gloss takes as sacred Scripture, is for the perfect, and the young are not perfect.",
+    "claims": [],
+    "concepts": [
+      "young hearers",
+      "solid food"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1027-d1e131": {
+    "summary": "Argument to the contrary: Ecclesiasticus tells a son to receive teaching from his youth, and the gloss explains this as the study of sound doctrine, which bears the fruit of wisdom in old age.",
+    "claims": [],
+    "concepts": [
+      "young hearers",
+      "wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1027-d1e140": {
+    "summary": "Henry's determination. For preaching about what to believe and do, the young should be hearers, for no age or sex is excluded. For lectures that investigate Scripture's hidden mysteries they are unsuited by age: unsuitable because unstable in reason and without the fixed knowledge needed to judge what they hear, and unprofitable because prone to vice. As infants need milk, they should first have the simple doctrine of the articles and the plain letter of Scripture, and it would be useful for Christian boys to have this before any other science.",
+    "claims": [
+      "No age or sex is excluded from hearing theology through preaching.",
+      "The young are unsuited to theological lectures, because they are unstable in reason and lack the fixed knowledge needed to judge what is said.",
+      "The young should first be nourished on the simple articles of faith and the plain letter of Scripture."
+    ],
+    "concepts": [
+      "young hearers",
+      "preaching",
+      "public lectures",
+      "simple doctrine",
+      "solid food"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1027-d1e110",
+        "vn58an-d1e1027-d1e121"
+      ]
+    }
+  },
+  "vn58an-d1e1027-d1e252": {
+    "summary": "Grants the first two arguments: the young should not hear lectures aimed at understanding what is believed, unless virtue makes up for age. They should still hear preaching or a simple literal reading, to discern what to believe, not to understand it.",
+    "claims": [
+      "A young man may hear the more advanced lectures only if virtue makes up for his age."
+    ],
+    "concepts": [
+      "young hearers",
+      "literal sense",
+      "belief and understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1027-d1e110",
+        "vn58an-d1e1027-d1e121",
+        "vn58an-d1e1027-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e1027-d1e272": {
+    "summary": "Reply to the argument to the contrary: the teaching received from youth is simple knowledge of what is to be believed. From it one rises in later age to understand through study what one believes, and in old age gathers the fruit of wisdom.",
+    "claims": [
+      "Study of theology rises from simple belief in youth to understanding in mature age."
+    ],
+    "concepts": [
+      "young hearers",
+      "belief and understanding",
+      "wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1027-d1e131",
+        "vn58an-d1e1027-d1e140"
+      ]
+    }
+  }
+}

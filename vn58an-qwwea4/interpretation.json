@@ -1,0 +1,41 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea4.xml"
+  },
+  "vn58an-qwwea4": {
+    "summary": "Introduces Article 4 on the desire to know and lists its nine questions, from the existence and universality of the desire to its principal object, for whose sake everything else is desired.",
+    "claims": [],
+    "concepts": [
+      "desire to know",
+      "knowable"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea4-d1e107"
+      ]
+    }
+  },
+  "vn58an-qwwea4-d1e107": {
+    "summary": "Opens Article 4, on the appetite and desire to know. Knowables are made to be known at some time, and no one would reach out to know them without wanting to, so after what can be known comes the desire to know. Nine questions follow: whether a human being desires to know, whether every one does, whether naturally, whether equally, whether what exceeds natural reason, whether everything, whether all things equally, whether some one thing principally, and whether all else for its sake.",
+    "claims": [],
+    "concepts": [
+      "desire to know",
+      "knowable",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  }
+}

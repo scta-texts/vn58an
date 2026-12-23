@@ -1,0 +1,132 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:37Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e850.xml"
+  },
+  "vn58an-d1e850": {
+    "summary": "Asks whether God or man is the author of Scripture. God alone is its principal author, because only he knows its rules of himself and he inspired both its thoughts and its words. The human writers understood what was infused in them and are true secondary authors, whereas philosophers are principal authors of sciences they worked out from creatures. Authorship is common to the Trinity and attributed to each person in a different respect.",
+    "claims": [
+      "God is the principal author of sacred Scripture.",
+      "The human writers are true but secondary and ministerial authors.",
+      "Theology is infallible because it is had from divine authority alone, whereas philosophical sciences depend on fallible human inquiry."
+    ],
+    "concepts": [
+      "author of Scripture",
+      "inspiration",
+      "secondary author",
+      "infallibility of Scripture",
+      "divine illumination"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e850-d1e110",
+        "vn58an-d1e850-d1e128",
+        "vn58an-d1e850-d1e164",
+        "vn58an-d1e850-d1e291",
+        "vn58an-d1e850-d1e302"
+      ]
+    }
+  },
+  "vn58an-d1e850-d1e110": {
+    "summary": "First objection that man, not God, is the author of this science: its author is the one on whose testimony it is believed, and it is believed on the testimony of human beings, the prophets, apostles and their successors.",
+    "claims": [],
+    "concepts": [
+      "author of Scripture",
+      "human testimony",
+      "belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e850-d1e128": {
+    "summary": "Second objection: the author of a work is the one who carries it out, not the one who shows the model; the philosophers are called authors although God revealed things to them, so the prophets and apostles are the authors of Scripture. The paragraph then runs on into arguments that authorship belongs to one divine person in particular: to the Son, who spoke through prophets and apostles and founded the canonical Scripture; to the Holy Spirit, by whose inspiration it was written; or to the Father, whose teaching Christ says his own is.",
+    "claims": [],
+    "concepts": [
+      "author of Scripture",
+      "inspiration",
+      "exemplar",
+      "appropriation to divine persons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e850-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e850-d1e164": {
+    "summary": "Henry's determination. As the master craftsman who knows the reasons and rules, not the workman who follows them, is author of the work, so God alone, who knows the rules of this science of himself, is properly its author; no creature could reach them by natural powers. The human writers were not mere channels, however: they understood the art infused in them and are true, though secondary and ministerial, authors. Because it was had by divine inspiration alone, down to the form of the words, theology is infallible, while philosophical sciences, found with human effort, can err. Authorship belongs to the whole Trinity, and in different respects is attributed to Father, Son and Holy Spirit.",
+    "claims": [
+      "God alone is properly and principally the author of sacred Scripture, because he alone knows its reasons and rules of himself.",
+      "The prophets and apostles are true but secondary and ministerial authors, not mere instruments through which the words passed.",
+      "Divine inspiration extended to the wording of Scripture as well as to its meaning."
+    ],
+    "concepts": [
+      "author of Scripture",
+      "inspiration",
+      "secondary author",
+      "infallibility of Scripture",
+      "appropriation to divine persons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e850-d1e110",
+        "vn58an-d1e850-d1e128"
+      ]
+    }
+  },
+  "vn58an-d1e850-d1e291": {
+    "summary": "Reply to the first objection: human testimony is believed in this science, not on its own account but because of the divine authority shown in the witnesses by signs and miracles. Authority is therefore not to be ascribed to them.",
+    "claims": [
+      "The human witnesses of Scripture are believed because of the divine authority shown in them by miracles."
+    ],
+    "concepts": [
+      "human testimony",
+      "divine authority",
+      "miracles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e850-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e850-d1e302": {
+    "summary": "Reply to the second objection: the one who shows the model is not the author when he shows only a model and the maker has the rules himself. God showed philosophers creatures, from which they drew the rules of the arts by their own inquiry, perhaps aided by the ray of uncreated light without which truth cannot be seen; so they are properly authors of their sciences. To the prophets and apostles he revealed the very reasons of the science, so they cannot be its principal authors. The remaining arguments are answered by the determination.",
+    "claims": [
+      "Philosophers are properly authors of their sciences because God did not reveal the reasons of those sciences to them explicitly, without their own inquiry.",
+      "The prophets and apostles are not principal authors of Scripture, because God revealed its reasons to them."
+    ],
+    "concepts": [
+      "author of Scripture",
+      "philosophical sciences",
+      "divine illumination",
+      "revelation",
+      "exemplar"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e850-d1e128",
+        "vn58an-d1e850-d1e164"
+      ]
+    }
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:37Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e903.xml"
+  },
+  "vn58an-d1e903": {
+    "summary": "Asks whether Scripture's authority can be contrary to natural reason, and answers that it cannot, because both rest on truth and truth is not contrary to truth; apparent conflicts come from false reasoning. Henry explains miracles accordingly: God acts beyond nature's active powers, but never against its capacity to receive.",
+    "claims": [
+      "Scripture and right reason cannot be contrary.",
+      "Apparent contrary arguments are sophisms.",
+      "God acts against nature's active powers but not against its passive capacity."
+    ],
+    "concepts": [
+      "faith and reason",
+      "authority of Scripture",
+      "unity of truth",
+      "passive potency",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e903-d1e110",
+        "vn58an-d1e903-d1e128",
+        "vn58an-d1e903-d1e146",
+        "vn58an-d1e903-d1e158",
+        "vn58an-d1e903-d1e206",
+        "vn58an-d1e903-d1e322"
+      ]
+    }
+  },
+  "vn58an-d1e903-d1e110": {
+    "summary": "First objection that Scripture can be contrary to reason: reason holds that nothing can happen except according to nature, whereas Scripture's authority teaches that God can act against nature.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "authority of Scripture",
+      "action against nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e903-d1e128": {
+    "summary": "Second objection: Consentius says that heretics would not err if they trusted Scripture more than their own reasonings. Reason thus leads them into error against Scripture and is contrary to it.",
+    "claims": [],
+    "concepts": [
+      "heresy",
+      "natural reason",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e903-d1e146": {
+    "summary": "Argument to the contrary: Augustine says that an argument against Scripture, however sharp, deceives by its likeness to truth. An argument that is not true is not reason but a sophism.",
+    "claims": [],
+    "concepts": [
+      "natural reason",
+      "sophism",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e903-d1e158": {
+    "summary": "Henry's determination: Scripture contains only truth, and what is true by its judgment cannot be false by right natural reason. Both rest on truth, and truth is not contrary to truth, so reason can in no way be contrary to Scripture. An argument that seems so is false and sophistical, and should be shown to be false or, failing that, believed without doubt to be so.",
+    "claims": [
+      "The authority of Scripture cannot be contrary to right reason, because truth is not contrary to truth.",
+      "Any argument contrary to Scripture is false and sophistical."
+    ],
+    "concepts": [
+      "faith and reason",
+      "authority of Scripture",
+      "unity of truth",
+      "sophism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e903-d1e146"
+      ]
+    }
+  },
+  "vn58an-d1e903-d1e206": {
+    "summary": "Reply to the first objection: only erroneous reason disagrees with Scripture here. God can act against nature understood as active form, as when he healed Hezekiah against the natural causes of death, but never against nature understood as receptive matter, since nature can receive whatever God does in it: woman was not made from the rib by a natural active power, but the rib had the passive potency for it. Nature thus has wider passive than active potency, and God's active power extends beyond nature's passive potency, for he could create new species. The view ascribed to Aristotle, that all forms actual in the first mover are potentially in prime matter, is false and was never said by him.",
+    "claims": [
+      "God can act against nature as an active principle, but not against nature as a receptive principle.",
+      "Nature is in passive potency to more than its own active powers can produce.",
+      "God can do more than nature can receive, and could create new species of animals and plants."
+    ],
+    "concepts": [
+      "action against nature",
+      "passive potency",
+      "divine power",
+      "miracles",
+      "seminal reasons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e903-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e903-d1e322": {
+    "summary": "Reply to the second objection: Consentius speaks of heretics' 'own' reasonings, meaning defective ones, since true reasons belong to no one privately but to truth itself, which is God. Or, if he meant that no reasons should be used about Scripture, Augustine corrected him: it is false reason, not reason, that must be avoided, just as one does not avoid all speech because some is false.",
+    "claims": [
+      "True reasons belong not to individuals but to God, who is truth.",
+      "False reasoning, not reason itself, is to be avoided in matters of faith."
+    ],
+    "concepts": [
+      "heresy",
+      "faith and reason",
+      "sophism",
+      "unchangeable truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e903-d1e128"
+      ]
+    }
+  }
+}

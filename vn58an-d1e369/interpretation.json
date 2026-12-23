@@ -1,0 +1,172 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:00Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e369.xml"
+  },
+  "vn58an-d1e369": {
+    "summary": "Does every human being desire to know? Yes, because the perfection of the species, which is contained in each individual, lies in knowing. Individuals may fail to want a particular knowledge, refuse it or hate it, but only accidentally, through bad dispositions, fear of consequences or dislike of labour.",
+    "claims": [
+      "Every human being desires to know, as knowing is the perfection of the human species.",
+      "Aversion to knowledge is always accidental."
+    ],
+    "concepts": [
+      "desire to know",
+      "species and individual",
+      "intellectual delight",
+      "refusal of knowledge"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e369-d1e110",
+        "vn58an-d1e369-d1e117",
+        "vn58an-d1e369-d1e127",
+        "vn58an-d1e369-d1e132",
+        "vn58an-d1e369-d1e145",
+        "vn58an-d1e369-d1e222",
+        "vn58an-d1e369-d1e235",
+        "vn58an-d1e369-d1e272"
+      ]
+    }
+  },
+  "vn58an-d1e369-d1e110": {
+    "summary": "First objection that not everyone desires to know: people seek what they desire, but not all seek and labour to know.",
+    "claims": [],
+    "concepts": [
+      "desire to know",
+      "labour"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e369-d1e117": {
+    "summary": "Second objection: no one desires what they refuse to have, but Scripture speaks of many who refuse knowledge (Job 21, Hosea 4).",
+    "claims": [],
+    "concepts": [
+      "refusal of knowledge",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e369-d1e127": {
+    "summary": "Third objection: no one desires what they hate, and Proverbs 1 says that the foolish will hate knowledge.",
+    "claims": [],
+    "concepts": [
+      "hatred of knowledge",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e369-d1e132": {
+    "summary": "Argument to the contrary: by Augustine all desire to be happy, and happiness either is a kind of knowledge, as Aristotle holds, or is not without it, as Augustine says.",
+    "claims": [
+      "Happiness either consists in knowledge or is not had without it, and everyone desires happiness."
+    ],
+    "concepts": [
+      "beatitude",
+      "desire to know"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e369-d1e145": {
+    "summary": "Henry's determination: the previous question concerned appetite belonging to the species, this one appetite belonging to individuals, a difference drawn from Damascene's distinction of natural and hypostatic properties. The species desires its simple good, the individual what seems good, pleasant or useful to it here and now, yet the nature of the species is contained in every individual. By reason of the species, everyone desires to know, because knowing is the perfection of the species in its intellect. By reason of the individual, everyone still desires to know simply, but not necessarily this or that knowable; knowing is delightful of itself, and if someone does not want or enjoy a particular knowledge, this is due to something accidental, as when taste does not enjoy the sweet.",
+    "claims": [
+      "Every human being desires to know, because knowing is the perfection of the species that each contains.",
+      "As individuals people need not desire to know this or that particular thing, though failing to desire it is always accidental.",
+      "Knowing is delightful by its own nature."
+    ],
+    "concepts": [
+      "desire to know",
+      "species and individual",
+      "nature and hypostasis",
+      "delight in knowing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e369-d1e132"
+      ]
+    }
+  },
+  "vn58an-d1e369-d1e222": {
+    "summary": "Reply to the first objection: not every appetite leads to pursuit, but only one strong enough not to be held back by a contrary one. In those with a weak desire to know, the stronger desire for rest from labour holds them back; the desire is still there, since many unwilling to labour would gladly know without it.",
+    "claims": [
+      "Failure to seek knowledge shows that a contrary desire is stronger, not that the desire to know is absent."
+    ],
+    "concepts": [
+      "desire to know",
+      "contrary appetites",
+      "labour"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e369-d1e110"
+      ]
+    }
+  },
+  "vn58an-d1e369-d1e235": {
+    "summary": "Reply to the second objection: refusing knowledge is accidental. It may come from a contrary disposition, as an unbeliever does not desire the knowledge of faith, or a sick person loathes sweet things; Avicenna traces the failure to feel intellectual delights, which infinitely exceed those of sense, to immersion in the body and its passions. It may come from a consequence of knowing, as a sinner avoids knowing the law for fear of remorse, or be a refusal only by interpretation, in unwillingness to work. As far as knowing itself goes, all would wish to know.",
+    "claims": [
+      "Refusal of knowledge is always accidental, arising from a contrary disposition, a feared consequence or unwillingness to labour.",
+      "Intellectual delights surpass those of sense beyond comparison, but immersion in bodily pleasures keeps many from feeling them."
+    ],
+    "concepts": [
+      "refusal of knowledge",
+      "intellectual delight",
+      "contrary habit",
+      "unbelief",
+      "Avicenna"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e369-d1e117",
+        "vn58an-d1e369-d1e145"
+      ]
+    }
+  },
+  "vn58an-d1e369-d1e272": {
+    "summary": "Reply to the third objection: the same answer applies, since no one hates knowing except accidentally.",
+    "claims": [
+      "No one hates knowing except accidentally."
+    ],
+    "concepts": [
+      "hatred of knowledge",
+      "accidental cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e369-d1e127",
+        "vn58an-d1e369-d1e235"
+      ]
+    }
+  }
+}

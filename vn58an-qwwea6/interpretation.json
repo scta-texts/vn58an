@@ -1,0 +1,58 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:42:28Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-qwwea6.xml"
+  },
+  "vn58an-qwwea6": {
+    "summary": "Marks the passage from knowledge in general to theology, sets out the plan (theology in itself, absolutely and compared with other sciences, then in its causes), and lists the four questions of Article 6.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "preamble",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-qwwea6-d1e107",
+        "vn58an-qwwea6-d1e125"
+      ]
+    }
+  },
+  "vn58an-qwwea6-d1e107": {
+    "summary": "Opens Article 6, on theology in itself as a science. After knowledge and the knowable in general, Henry turns to those of theology in particular, first theology in itself and then in its causes; and theology in itself he considers first absolutely and then in comparison with other sciences.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "division of the text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-qwwea6-d1e125": {
+    "summary": "Lists the four questions on theology considered in itself and absolutely: whether it is a science, whether it should properly be called wisdom, whether it is one science, and whether it is a perfect science.",
+    "claims": [],
+    "concepts": [
+      "theology as a science",
+      "wisdom",
+      "unity of science",
+      "division of the article"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-qwwea6-d1e107"
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:40:27Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e1038.xml"
+  },
+  "vn58an-d1e1038": {
+    "summary": "Asks whether a sinner can be a hearer of theology. Theology aims at both knowledge and conduct, and malice hinders both, so as a guide to a good life it profits only the just. As a medicine for sin, however, it suits sinners above all, except those hardened beyond hope of conversion.",
+    "claims": [
+      "Theology is principally speculative, but also teaches what is to be done.",
+      "As a cure for sin, theology is most fitting for sinners.",
+      "Those hardened in malice should not hear it."
+    ],
+    "concepts": [
+      "sinful hearers",
+      "theology as medicine",
+      "malice",
+      "theology as speculative science"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e1038-d1e110",
+        "vn58an-d1e1038-d1e123",
+        "vn58an-d1e1038-d1e133",
+        "vn58an-d1e1038-d1e140",
+        "vn58an-d1e1038-d1e323",
+        "vn58an-d1e1038-d1e332"
+      ]
+    }
+  },
+  "vn58an-d1e1038-d1e110": {
+    "summary": "First argument that a sinner should be a hearer of theology: medicine is above all for the sick, and hearing this science is medicine for sin.",
+    "claims": [],
+    "concepts": [
+      "sinful hearers",
+      "theology as medicine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1038-d1e123": {
+    "summary": "Second argument: it should above all be heard by those for whom it was given, and the law was laid down not for the just but for sinners.",
+    "claims": [],
+    "concepts": [
+      "sinful hearers",
+      "divine law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1038-d1e133": {
+    "summary": "Argument to the contrary: a hearer of theology should be better fitted than one of any secular science, and Aristotle says that one who follows his passions is no fit hearer of political science.",
+    "claims": [],
+    "concepts": [
+      "sinful hearers",
+      "passions",
+      "political science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e1038-d1e140": {
+    "summary": "Henry's determination. Theology, though principally speculative, also teaches what is to be done, so its hearer must reach its end in both knowing and acting; the sinner fails in both, for malice blinds him to the truths that direct action, and he hears in vain. But theology is like medicine, which both preserves health and cures disease. As directing a healthy life it serves only the just, who already have faith and good habits; as a cure it is most fitting for sinners, whom repeated hearing brings to know and regret their sin and gradually to amend. Only those hardened in malice, with no hope of conversion, should not hear it, since it makes them worse.",
+    "claims": [
+      "Theology is principally speculative, but it also teaches what is to be done.",
+      "As directing a good life, theology is heard profitably only by the just; as curing sin, it is most fitting for sinners.",
+      "Those hardened in malice beyond hope of conversion should not be hearers of theology."
+    ],
+    "concepts": [
+      "sinful hearers",
+      "theology as medicine",
+      "theology as speculative science",
+      "malice",
+      "passions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1038-d1e110",
+        "vn58an-d1e1038-d1e133"
+      ]
+    }
+  },
+  "vn58an-d1e1038-d1e323": {
+    "summary": "Reply to the first argument: theology suits the sinner most as a cure for sickness; as directing the healthy it is principally for the just.",
+    "claims": [
+      "Theology as a cure is for sinners; as a guide of the healthy it is principally for the just."
+    ],
+    "concepts": [
+      "sinful hearers",
+      "theology as medicine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1038-d1e110",
+        "vn58an-d1e1038-d1e140"
+      ]
+    }
+  },
+  "vn58an-d1e1038-d1e332": {
+    "summary": "Says that the second argument is answered in the same way, and leaves the sense in which the law was laid down for sinners and not the just to questions of its own.",
+    "claims": [],
+    "concepts": [
+      "sinful hearers",
+      "divine law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e1038-d1e123",
+        "vn58an-d1e1038-d1e323"
+      ]
+    }
+  }
+}

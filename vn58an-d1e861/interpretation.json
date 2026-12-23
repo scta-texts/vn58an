@@ -1,0 +1,182 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:37:37Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e861.xml"
+  },
+  "vn58an-d1e861": {
+    "summary": "Asks whether Scripture is to be believed principally because of God's authority, which Henry turns into the question whether it is reasonable to believe that God is its author. Miracles, the unworldly teaching, believers' lives and the conversion of the world make it so. Human witnesses give certainty only as instruments in which divine power appears.",
+    "claims": [
+      "Scripture is to be believed principally because of God's authority.",
+      "It is reasonable, though not demonstrated, to believe that God is the author of Scripture.",
+      "Human testimony makes Scripture certain only in virtue of the divine power shown in the witnesses."
+    ],
+    "concepts": [
+      "divine authority",
+      "reasonableness of belief",
+      "motives of credibility",
+      "human testimony",
+      "miracles"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e861-d1e110",
+        "vn58an-d1e861-d1e128",
+        "vn58an-d1e861-d1e138",
+        "vn58an-d1e861-d1e147",
+        "vn58an-d1e861-d1e157",
+        "vn58an-d1e861-d1e355",
+        "vn58an-d1e861-d1e383",
+        "vn58an-d1e861-d1e399"
+      ]
+    }
+  },
+  "vn58an-d1e861-d1e110": {
+    "summary": "First objection: belief produced through an intermediary has only the strength of the intermediary, as a contingent minor premise yields a contingent conclusion. Divine authority reaches us only through human witnesses, who can deceive and be deceived.",
+    "claims": [],
+    "concepts": [
+      "human testimony",
+      "belief",
+      "divine authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e861-d1e128": {
+    "summary": "Second objection: God is believed to be the author of this science only because men, the prophets and apostles, testify to it. Human testimony is therefore believed more than God's authority, and since human testimony alone does not suffice, neither does God's authority.",
+    "claims": [],
+    "concepts": [
+      "human testimony",
+      "divine authority",
+      "belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e861-d1e138": {
+    "summary": "Third objection: it is rash to believe a science whose author is uncertain, and no certain argument or sign establishes that God is the author of this one.",
+    "claims": [],
+    "concepts": [
+      "certainty",
+      "author of Scripture",
+      "rash belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e861-d1e147": {
+    "summary": "Argument to the contrary: Augustine says that Scripture's authority is greater than all the insight of the human mind, and only God is above the human mind.",
+    "claims": [],
+    "concepts": [
+      "authority of Scripture",
+      "divine authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e861-d1e157": {
+    "summary": "Henry's determination. The real question is whether it is reasonable to believe that God is the author of this science; once granted, belief on his supreme authority follows. Against Manichaeans who mocked belief without proof, he holds that we believe without being given a reason for the things believed, but not without reason for judging whom to believe. Following Augustine he gives four grounds: miracles, the unworldly content of the teaching, the lives of the simple who follow it, and the conversion of nearly the whole world by humble means, which philosophers could not achieve. As secondary causes act only in virtue of the first, certainty here comes from the divine power shining in the intermediaries, not from them.",
+    "claims": [
+      "Belief may precede a reason for the things believed, but it must be reasonable to judge the one who is believed trustworthy.",
+      "Miracles, the content of Christ's teaching, the lives of believers and the conversion of the world make it reasonable to believe that God is the author of Scripture.",
+      "Scripture is to be believed principally because of God's authority, and human mediators only insofar as divine power appears in them."
+    ],
+    "concepts": [
+      "divine authority",
+      "reasonableness of belief",
+      "miracles",
+      "motives of credibility",
+      "first and secondary causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e861-d1e110",
+        "vn58an-d1e861-d1e128",
+        "vn58an-d1e861-d1e138"
+      ]
+    }
+  },
+  "vn58an-d1e861-d1e355": {
+    "summary": "Reply to the first objection: some intermediaries limit the power of the first agent, and there belief has only their strength; others are themselves determined by the first, as a necessary major can determine an assertoric minor and yield a necessary conclusion. Human testimony is of the second kind: of itself it gives no certainty, but does so by the power of the first agent at work in it.",
+    "claims": [
+      "Human testimony gives no certainty of itself, but can produce belief by the power of the first agent working in it."
+    ],
+    "concepts": [
+      "human testimony",
+      "first and secondary causes",
+      "certainty",
+      "syllogism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e861-d1e110",
+        "vn58an-d1e861-d1e157"
+      ]
+    }
+  },
+  "vn58an-d1e861-d1e383": {
+    "summary": "Reply to the second objection: God is believed to be the author not because of bare human testimony, but because divine power shone in the witnesses, so that God testified to them and to himself in them. Later preachers, in whom no miracles appear, are believed because they preach only what the first left in writings that the agreement of all successors shows to be uncorrupted.",
+    "claims": [
+      "In the prophets and apostles God himself bore witness through his power.",
+      "Later preachers are believed because they preach only what is in Scriptures handed down uncorrupted."
+    ],
+    "concepts": [
+      "human testimony",
+      "miracles",
+      "transmission of Scripture",
+      "divine authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e861-d1e128",
+        "vn58an-d1e861-d1e157"
+      ]
+    }
+  },
+  "vn58an-d1e861-d1e399": {
+    "summary": "Reply to the third objection: God's authorship is not uncertain, since it is attested by what he did in the first preachers and in the universal Church up to the present. For this the Church would deserve belief even without the witness of Scripture, as Augustine shows from the consent of peoples, miracles, antiquity, the succession from Peter and the name 'catholic'.",
+    "claims": [
+      "God's authorship of Scripture is established by his works in the first preachers and in the universal Church.",
+      "The Church would deserve belief even without the testimony of Scripture."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "motives of credibility",
+      "miracles",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e861-d1e138",
+        "vn58an-d1e861-d1e157"
+      ]
+    }
+  }
+}

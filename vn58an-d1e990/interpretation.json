@@ -1,0 +1,144 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:39:07Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "e6613e384be920302701dcf208a2ff9000f2c304",
+    "generation_method": "hierarchical",
+    "source_file": "Badius1520a_vn58an-d1e990.xml"
+  },
+  "vn58an-d1e990": {
+    "summary": "Asks whether later teachers of theology must be trained in the secular sciences. Unlike the first, who founded the faith by authority and miracles, they have to bring believers to understand what they believe, and for this they need what the sciences of creatures teach, insofar as it belongs to or serves the faith. They need it also to refute errors, to make use of truths found there, and to keep Scripture from ridicule.",
+    "claims": [
+      "The main task of later teachers is to make the faith understood by reason.",
+      "They must know the secular sciences insofar as these belong to or serve the faith.",
+      "Questions that do not serve the faith have no place in theological schools."
+    ],
+    "concepts": [
+      "later teachers of theology",
+      "secular sciences",
+      "understanding of faith",
+      "belief and understanding",
+      "miracles"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "vn58an-d1e990-d1e110",
+        "vn58an-d1e990-d1e126",
+        "vn58an-d1e990-d1e138",
+        "vn58an-d1e990-d1e161",
+        "vn58an-d1e990-d1e461",
+        "vn58an-d1e990-d1e511"
+      ]
+    }
+  },
+  "vn58an-d1e990-d1e110": {
+    "summary": "First argument that later teachers too should be simple and not trained in worldly wisdom: the same cause holds for them as for the first, since the preservation of faith, like its beginning, must be ascribed to divine power, and later teachers too could credit their calling to their own standing.",
+    "claims": [],
+    "concepts": [
+      "later teachers of theology",
+      "secular sciences",
+      "preservation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e990-d1e126": {
+    "summary": "Second argument: the lesser task needs no more power than the greater. Founding the faith is greater than spreading it once founded, and founding it did not require learned teachers, so spreading it requires them still less.",
+    "claims": [],
+    "concepts": [
+      "later teachers of theology",
+      "foundation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e990-d1e138": {
+    "summary": "Argument to the contrary: Augustine and a gloss on Exodus tell those who leave the gentiles to take the liberal sciences with them for preaching the Gospel, and many later teachers, such as Dionysius and Victorinus, came trained in these sciences.",
+    "claims": [],
+    "concepts": [
+      "later teachers of theology",
+      "liberal arts",
+      "secular sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "vn58an-d1e990-d1e161": {
+    "summary": "Henry's determination. Knowledge of eternal things has three stages: believing, understanding and open vision. As the first teachers founded the science on authority and miracles, the later ones have to bring believers to understand what they believe, which is the work of reason, and so must know the secular sciences about creatures. Of these sciences some parts belong to what is to be believed and others help to explain and defend it, such as those on the soul; these the teacher must know, but not what does neither, such as the sizes of the sun and moon, which should not be raised in theological schools. Three reasons follow: to refute errors, to turn truths to the use of faith, and, now that miracles have ceased, to save teachers and Scripture from the scorn of the learned.",
+    "claims": [
+      "The main task of the later teachers is to make what is believed understood, as far as is possible in this life.",
+      "Later teachers of theology must be trained in the secular sciences where these concern matters of belief or help to explain and defend them.",
+      "Questions that neither belong to nor assist the faith, such as the measurements of the heavens, are out of place in theological schools."
+    ],
+    "concepts": [
+      "later teachers of theology",
+      "secular sciences",
+      "understanding of faith",
+      "belief and understanding",
+      "reason and authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e990-d1e110",
+        "vn58an-d1e990-d1e126",
+        "vn58an-d1e990-d1e138"
+      ]
+    }
+  },
+  "vn58an-d1e990-d1e461": {
+    "summary": "Reply to the first argument: the cause is not the same. The first teachers had to found the faith on divine authority with miracles, and had no need of reasoning; the later have to make what is believed known by clear reasons, and have no need of miracles. To the rejoinder that faith is still generated and kept by divine power alone, Henry replies that God still works inwardly by grace, but the outward sign is now the light of good works. Nor can the later teachers take credit, since what they say is certain only from the authority of the first. God having done his part in founding the faith, man must do his in making it clear.",
+    "claims": [
+      "The task of the first teachers was to found the faith by miracles, that of the later ones is to make it understood by clear reasons.",
+      "Good works should take the place of miracles in the later teachers.",
+      "What later teachers say is certain only from the authority of the first teachers, left in Scripture."
+    ],
+    "concepts": [
+      "later teachers of theology",
+      "miracles",
+      "good works",
+      "understanding of faith",
+      "preservation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e990-d1e110",
+        "vn58an-d1e990-d1e161"
+      ]
+    }
+  },
+  "vn58an-d1e990-d1e511": {
+    "summary": "Reply to the second argument: founding the faith was indeed greater than explaining or preserving it, and so required more power, but divine power, not human.",
+    "claims": [
+      "Founding the faith required greater divine, not greater human, power."
+    ],
+    "concepts": [
+      "foundation of faith",
+      "divine power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "vn58an-d1e990-d1e126"
+      ]
+    }
+  }
+}
